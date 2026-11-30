@@ -1,186 +1,728 @@
 <!doctype html>
-<html lang="en" data-theme="violet">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>RAPP Frontline · Freelance case study · Mohamed Dhia Beldi</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mohamed Dhia Beldi">
-<meta property="og:title" content="RAPP Frontline · Freelance case study · Mohamed Dhia Beldi">
-<meta property="og:description" content="RAPP Frontline: a brand and design system for dealership service teams. Colour named by its job, focus without the blue ring, and no decoration that pretends to mean something.">
-<meta property="og:url" content="https://dhiabeldi.github.io/case-rapp.html">
-<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer. Design systems, SaaS and B2B.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RAPP Frontline · Freelance case study · Mohamed Dhia Beldi">
-<meta name="twitter:description" content="RAPP Frontline: a brand and design system for dealership service teams. Colour named by its job, focus without the blue ring, and no decoration that pretends to mean something.">
-<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta name="description" content="RAPP Frontline: a brand and design system for dealership service teams. Colour named by its job, focus without the blue ring, and no decoration that pretends to mean something.">
+<title>RAPP Frontline · Case study · Dhia Beldi</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
-<link rel="stylesheet" href="v9.css?v=6">
-<link rel="stylesheet" href="calm.css?v=13">
-<link rel="stylesheet" href="lets-talk.css?v=4">
-<link rel="stylesheet" href="transitions.css?v=2">
-<script>/* v9.2 transitions.js: before the first paint, the language and how this page was reached */(function(d){try{var l=localStorage.getItem('portfolio-lang');if(l!=='en'&&l!=='fr')l=(navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en';d.lang=l}catch(e){}try{var h=JSON.parse(sessionStorage.getItem('tr-hand')||'null'),f=location.pathname.split('/').pop()||'index.html';if(h&&Date.now()-h.t<6000&&h.to===f){d.classList.add('tr-in','tr-in-'+h.kind);if(h.kind==='door')d.classList.add('cs-from-door')}}catch(e){}})(document.documentElement)</script>
-<link rel="expect" blocking="render" href="#tr-end">
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","round","public");</script></head>
-<body id="top" class="calm-case">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap nav-in">
-  <a class="brand" href="index.html"><span class="dot"></span>Dhia&nbsp;Beldi</a>
-  <nav class="nav-links" id="navlinks">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="projects.html" class="active">Projects</a>
-    <a href="contact.html">Contact</a>
-    <a class="nav-talk" href="contact.html#talk" data-talk="hire">Let's talk</a>
-  </nav>
-  <div class="nav-right">
-    <a class="nav-cv" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf" download>Download CV</a>
-    <a href="contact.html#talk" class="btn white sm" data-talk="hire">Let's talk <span class="arc">↗</span></a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  /* Case study v2 (27 Nov 2026). Pattern taken from the Behance cases Dhia picked (Axis, HeyLark, Talkie):
+     project overview grid, numbered problems, one architecture diagram, then big CLEAR screens, each with an outcome
+     headline and numbered callouts ON the screen saying exactly what changed. Same branding as the new home page. */
+  :root{--bg:#0c0c0c;--panel:#151515;--ink:#f2f2f0;--muted:rgba(242,242,240,.62);--line:rgba(255,255,255,.1);--glass:rgba(255,255,255,.08);
+    --sel:#0d99ff;--comp:#9747ff;--red:#ff6b5e;--mint:#3ddc97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  a{color:inherit}
+  .cap{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.94}
+  .mint{color:var(--mint)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+  section{padding:15vh 0}
+  .stitle{font-size:clamp(38px,5vw,78px);margin-bottom:18px}
+  .lead{font-size:clamp(16px,1.25vw,19px);line-height:1.55;color:rgba(242,242,240,.8);max-width:60ch}
+  .lead b{color:var(--ink);font-weight:600}
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .chip{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 "Inter Tight";padding:7px 11px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .chip.live{background:var(--sel);border-color:var(--sel);color:#fff}
+  .chip.live:before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}80%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+  .back{position:fixed;top:16px;left:16px;z-index:30;font:600 13px/1 "Inter Tight";padding:9px 13px;border-radius:99px;background:rgba(12,12,12,.75);border:1px solid var(--line);text-decoration:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:28px;height:52px;padding:0 10px 0 22px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);white-space:nowrap}
+  .dock .name{font-size:19px;font-weight:500;letter-spacing:-.02em;text-decoration:none}
+  .dock nav{display:flex;gap:20px}.dock nav a{font-size:15px;color:var(--muted);text-decoration:none}.dock nav a:hover{color:var(--ink)}
+  .dock .cv{height:34px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:500}
+
+  /* hero */
+  .hero{padding:13vh 0 14vh}
+  body{padding-bottom:96px}
+  .meta{font:500 12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:18px}
+  .meta b{color:var(--ink)}
+  .htitle{font-size:clamp(44px,5.4vw,88px)}
+  .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:start;margin-bottom:7vh}
+  .over{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+  .over div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .over div:nth-child(odd){padding-right:16px}
+  .over small{display:block;font:600 11px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:7px}
+  .over b{font-size:15.5px;font-weight:600}
+
+  /* stage: a clear, straight screen on its own panel */
+  .stage{position:relative;background:var(--panel);border:1px solid #232323;border-radius:20px;padding:clamp(14px,3vw,40px)}
+  .screen{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#fff}
+  .screen img{display:block;width:100%;height:auto}
+  .screen.crop{aspect-ratio:var(--ar)}
+  .screen.crop img{height:100%;object-fit:cover;object-position:top}
+  .pin{position:absolute;left:var(--x);top:var(--y);z-index:3;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--mint);color:#06120c;
+    font:700 13px/30px "Inter Tight";text-align:center;box-shadow:0 0 0 5px rgba(61,220,151,.28),0 6px 16px rgba(0,0,0,.35);transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .stage.in .pin{transform:scale(1)}
+  .pin.hl{box-shadow:0 0 0 9px rgba(61,220,151,.4),0 6px 16px rgba(0,0,0,.35)}
+  .legend{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:16px 28px;margin-top:22px}
+  .legend li{list-style:none;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15.5px;line-height:1.45;color:rgba(242,242,240,.82);cursor:default;transition:color .2s}
+  .legend li b{color:var(--ink);font-weight:600}
+  .legend li i{font-style:normal;width:30px;height:30px;border-radius:50%;background:rgba(61,220,151,.14);border:1.5px solid var(--mint);color:var(--mint);font:700 13px/27px "Inter Tight";text-align:center}
+  .legend li:hover{color:var(--ink)}
+
+  /* problem list */
+  .pains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .pain{border:1px solid rgba(255,107,94,.35);background:rgba(255,107,94,.05);border-radius:14px;padding:18px}
+  .pain b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--red);line-height:1}
+  .pain p{margin-top:10px;font-size:15px;line-height:1.45}
+  .olds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .old{position:relative;border-radius:10px;overflow:hidden;border:2px solid #e5484d;background:#fff}
+  .old img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;filter:grayscale(1) contrast(.92)}
+  .old span{position:absolute;left:8px;bottom:8px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:#e5484d;color:#fff}
+  .oldcap{margin-top:8px;font-size:13.5px;color:var(--muted)}
+  .bt{font:600 clamp(20px,2vw,28px)/1.15 "Inter Tight";letter-spacing:-.02em;margin:0 0 6px}
+  .bt b{font-weight:700;color:var(--red)}
+
+  /* architecture: one product, many clients */
+  .arch{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;gap:18px;align-items:center;margin-top:30px}
+  .abox{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02)}
+  .abox h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .abox.core{border-color:var(--mint);background:rgba(61,220,151,.05)}
+  .abox.core h4{color:var(--mint)}
+  .mods{display:flex;flex-wrap:wrap;gap:6px}
+  .mods span{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;background:#1d1d1d;border:1px solid #2c2c2c}
+  .arrow{font-size:28px;color:var(--mint)}
+  .client{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:#1a1a1a;margin-top:8px;font-size:13.5px;font-weight:600}
+  .client i{width:22px;height:22px;border-radius:6px}
+
+  /* feature blocks */
+  .feat{padding:13vh 0 0}
+  .fhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;margin-bottom:26px}
+  .fno{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+  .ftitle{font:700 clamp(26px,2.7vw,42px)/1.12 "Inter Tight";letter-spacing:-.03em}
+  .fdesc{margin-top:10px;font-size:clamp(15px,1.15vw,18px);line-height:1.5;color:rgba(242,242,240,.75);max-width:62ch}
+  .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,40px)}
+  .phone{border:7px solid #0a0a0a;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:375/760}
+  .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+
+  /* system */
+  .sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:24px}
+  .rules{display:grid;gap:12px;margin-top:6px}
+  .rules li{list-style:none;position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+  .rules li:before{content:"";position:absolute;left:0;top:.3em;width:15px;height:15px;border-radius:4px;background:rgba(61,220,151,.16);box-shadow:inset 0 0 0 1.5px var(--mint)}
+  .rules li:after{content:"";position:absolute;left:5px;top:calc(.3em + 3px);width:4px;height:7px;border:solid var(--mint);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .seg{display:inline-flex;position:relative;padding:4px;border-radius:99px;background:#f1f1f1;margin:4px 0 10px}
+  .seg button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 18px;border-radius:99px;color:#666;transition:color .25s}
+  .seg button.on{color:#fff}
+  .seg button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .seg.b i{transform:translateX(100%)}
+  .hint{font:600 12px/1 "Inter Tight";color:var(--mint);display:flex;gap:6px;align-items:center}
+  .store{--brand:#5cc6e2;font-family:Poppins,"Inter Tight",sans-serif;background:#f3f5f7;border-radius:14px;padding:18px;color:#111;transition:background .4s}
+  .store.b{--brand:#f2994a;background:#f7f4f0}
+  .stop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .slogo{font-weight:600;font-size:18px;color:var(--brand);transition:color .4s}
+  .ssearch{flex:1;margin:0 14px;height:34px;border-radius:99px;border:1.5px solid #cfd6dc;display:flex;align-items:center;padding:0 14px;font-size:12px;color:#888}
+  .sbanner{border-radius:12px;padding:20px;color:#fff;background:var(--brand);transition:background .4s;display:flex;justify-content:space-between;align-items:center}
+  .sbanner b{font-size:18px}.sbanner span{background:#fff;color:#111;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:600}
+  .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .sgrid div{background:#fff;border-radius:10px;padding:10px;font-size:11.5px;font-weight:600}
+  .sgrid div i{display:block;height:54px;border-radius:7px;background:#eceff2;margin-bottom:8px}
+  .sgrid div em{display:block;margin-top:8px;font-style:normal;text-align:center;border-radius:7px;padding:6px 0;background:var(--brand);transition:background .4s}
+  .smods{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .smods span{font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;background:#fff;border:1px solid #dde3e8;transition:opacity .3s}
+  .smods span.off{opacity:.35;text-decoration:line-through}
+
+  /* result */
+  .res{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border-top:1px solid var(--line)}
+  .num{padding:26px 18px 20px 0}
+  .num + .num{padding-left:22px;border-left:1px solid var(--line)}
+  .num b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(50px,6vw,96px);line-height:.9;color:var(--mint)}
+  .num > span{display:block;margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.4}
+  .notm{margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .notm .chip{border-style:dashed}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .who div{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.02)}
+  .who h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me h4{color:var(--mint)}
+  .who li{list-style:none;font-size:15.5px;line-height:1.5;padding:2px 0}
+  details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+  summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font:600 16px/1 "Inter Tight"}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-size:22px;color:var(--mint);transition:transform .3s}
+  details[open] summary:after{transform:rotate(45deg)}
+  details .in2{padding:0 20px 20px}
+  .next{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:12vh 5vw 22vh;max-width:1240px;margin:0 auto;text-decoration:none}
+  .next small{display:block;font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:14px}
+  .next .cap{font-size:clamp(48px,7vw,110px)}
+  .next .ar{font-size:44px;color:var(--mint);transition:transform .3s}
+  .next:hover .ar{transform:translate(6px,-6px)}
+
+  /* hover states for everything clickable */
+  details{transition:border-color .25s,background .25s}
+  details:hover{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.04)}
+  summary{transition:color .2s}
+  summary:hover{color:var(--mint)}
+  summary:hover:after{transform:scale(1.25)}
+  details[open] summary:hover:after{transform:rotate(45deg) scale(1.25)}
+  .back{transition:border-color .2s,background .2s,transform .2s}
+  .back:hover{border-color:var(--mint);background:rgba(61,220,151,.1);transform:translateX(-2px)}
+  .dock .name{transition:color .2s}.dock .name:hover{color:var(--mint)}
+  .dock nav a{transition:color .2s}
+  .dock .cv{transition:background .2s,transform .2s}.dock .cv:hover{background:var(--mint);transform:translateY(-1px)}
+  .next{transition:background .3s}.next:hover{background:rgba(61,220,151,.04)}
+  .next:hover .cap{color:var(--mint)}.next .cap{transition:color .3s}
+  .legend li{border-radius:10px;padding:6px;margin:-6px;transition:background .2s,color .2s}
+  .legend li:hover{background:rgba(61,220,151,.06)}
+  .seg button{transition:color .25s,background .2s}
+
+  /* clear back button: solid pill, arrow in a mint circle */
+  .back{display:inline-flex!important;align-items:center;gap:9px;font:600 14px/1 "Inter Tight"!important;padding:6px 16px 6px 6px!important;
+    background:#1e1e1e!important;border:1px solid rgba(255,255,255,.28)!important;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .back .bk{width:28px;height:28px;border-radius:50%;background:var(--mint);color:#06120c;display:grid;place-items:center;font-size:15px;font-weight:700;transition:transform .2s}
+  .back:hover{background:var(--mint)!important;color:#06120c;border-color:var(--mint)!important}
+  .back:hover .bk{background:#06120c;color:var(--mint);transform:translateX(-2px)}
+
+  /* v3 additions */
+  .stat{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:600 12px/1 "Inter Tight";color:var(--muted);padding:7px 11px;border:1px dashed var(--line);border-radius:99px}
+  .stat .live{font-weight:700;color:#06120c;background:var(--mint);padding:3px 7px;border-radius:99px}
+  .duo{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:center}
+  .screen.phone1{border-radius:22px;border:6px solid #0a0a0a}
+  .blurnote{position:absolute;right:10px;top:10px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.75);color:#fff}
+  .dsnums,.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--line)}
+  .dsnums div,.proc div{padding:18px 16px 4px 0}
+  .dsnums div + div,.proc div + div{padding-left:18px;border-left:1px solid var(--line)}
+  .dsnums b,.proc b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,68px);line-height:.9;color:var(--mint)}
+  .dsnums span,.proc span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.4}
+  .clab2{font:600 12.5px/1.3 "Inter Tight";color:var(--muted);margin-bottom:14px}
+  /* next case card: clear limits, whole card clickable */
+  .next{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:center;max-width:1240px;margin:0 auto 22vh!important;
+    padding:clamp(22px,3.5vw,44px)!important;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:#141414;position:relative;overflow:hidden;
+    transition:border-color .3s,background .3s,transform .3s!important}
+  .next:hover{border-color:var(--mint);background:#122019!important;transform:translateY(-3px)}
+  .next .ntext .cap{font-size:clamp(48px,6vw,96px)}
+  .next .nsub{display:block;margin-top:14px;font-size:15px;color:var(--muted)}
+  .next .nimg{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:16/10;background:#fff}
+  .next .nimg img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+  .next:hover .nimg img{transform:scale(1.04)}
+  .next .nbtn{position:absolute;left:clamp(22px,3.5vw,44px);bottom:clamp(22px,3.5vw,44px);display:inline-flex;align-items:center;gap:8px;font:600 14px/1 "Inter Tight";
+    padding:11px 16px;border-radius:99px;background:var(--ink);color:#111;transition:background .25s}
+  .next:hover .nbtn{background:var(--mint)}
+  .next .ar{display:none}
+  @media (max-width:900px){.duo{grid-template-columns:1fr}.duo .phone1{max-width:240px;margin:0 auto}
+    .dsnums,.proc{grid-template-columns:1fr}.dsnums div + div,.proc div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .next{grid-template-columns:1fr;padding-bottom:80px!important}}
+
+  /* token -> role -> component anatomy */
+  .tk{padding:clamp(18px,3vw,36px)}
+  .tkcols{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:16px;align-items:start}
+  .tkcol h4,.dsmap h5{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
+  .tok{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;border:1px solid transparent;font:600 13px/1.2 ui-monospace,Consolas,monospace;color:rgba(242,242,240,.75);transition:background .25s,border-color .25s,color .25s,opacity .25s;opacity:.55}
+  .tok i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-style:normal}
+  .tok i.num{display:grid;place-items:center;font:700 10.5px/1 "Inter Tight";color:var(--ink);background:#222}
+  .tok em{font-style:normal;font:500 11.5px/1 "Inter Tight";color:var(--muted)}
+  .tok.on{opacity:1;color:var(--ink);background:rgba(61,220,151,.08);border-color:rgba(61,220,151,.5)}
+  .tkarrow{align-self:center;color:var(--mint);font-size:22px;padding-top:30px}
+  .tkcomp{display:flex;flex-direction:column}
+  .qtywrap{background:#f7f7f7;border-radius:14px;padding:38px 20px;display:grid;place-items:center}
+  .qty{--b:#e5e7eb;display:flex;align-items:center;gap:8px;padding:8px;border:1.5px solid var(--b);border-radius:8px;background:#fff;font-family:Poppins,sans-serif;transition:border-color .25s,box-shadow .25s,opacity .25s;width:200px;justify-content:space-between}
+  .qty button{width:34px;height:34px;border-radius:6px;border:0;font:600 18px/1 Poppins,sans-serif;background:#f3f4f6;color:#1c1c1c;cursor:default}
+  .qty .plus{background:#63cae5;color:#fff}
+  .qty .qv{font:600 16px/1 Poppins,sans-serif;color:#1c1c1c}
+  .qty.hover{--b:#d1d5db}.qty.hover .plus{background:#74d6e9}
+  .qty.focus{--b:#63cae5;box-shadow:0 0 0 3px rgba(99,202,229,.25)}
+  .qty.disabled{background:#f3f4f6}.qty.disabled .qv{color:#9ca3af}.qty.disabled button{background:#e5e7eb;color:#9ca3af}
+  .qty.error{--b:#ef4444}.qty.error .qv{color:#ef4444}
+  .qstates{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .qstates button{border:1px solid var(--line);background:transparent;color:var(--muted);font:600 12.5px/1 "Inter Tight";padding:8px 12px;border-radius:99px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .qstates button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
+  .qstates button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+  .qnote{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .dsmap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .dsmap div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dsmap div:hover{border-color:rgba(61,220,151,.45)}
+  .dsmap p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.78)}
+  @media (max-width:900px){.tkcols{grid-template-columns:1fr}.tkarrow{transform:rotate(90deg);justify-self:center;padding:0}.dsmap{grid-template-columns:1fr 1fr}}
+
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4vh}
+  .trio figure{margin:0}
+  .trio .screen{transition:transform .35s,box-shadow .35s}
+  .trio figure:hover .screen{transform:translateY(-4px)}
+  .trio figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+  .trio figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:900px){.trio{grid-template-columns:1fr}}
+
+  /* Zentry: phones, marquee, decisions */
+  .phones{display:flex;justify-content:center;align-items:flex-start;gap:clamp(18px,4vw,56px);flex-wrap:wrap}
+  .screen.phone{width:min(300px,40vw);border-radius:30px;border:6px solid #1d1d1d;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+  .screen.phone img{display:block;width:100%;height:auto}
+  .hphones{display:flex;justify-content:center;gap:clamp(10px,2vw,26px);margin-top:6vh;perspective:1400px}
+  .hphones .screen.phone{width:min(210px,18vw);animation:hfl 7s ease-in-out infinite}
+  .hphones .screen.phone:nth-child(odd){transform:translateY(28px)}
+  .hphones .screen.phone:nth-child(2){animation-delay:-1.4s}.hphones .screen.phone:nth-child(3){animation-delay:-2.8s}
+  .hphones .screen.phone:nth-child(4){animation-delay:-4.2s}.hphones .screen.phone:nth-child(5){animation-delay:-5.6s}
+  @keyframes hfl{0%,100%{translate:0 0}50%{translate:0 -12px}}
+  .stat .test{background:rgba(245,166,35,.16);color:#f5b544;border:1px solid rgba(245,166,35,.45);border-radius:99px;padding:3px 9px;font-weight:700;margin-right:6px}
+  .marq{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .mtrack{display:flex;gap:22px;width:max-content;padding:20px 0 40px;animation:mq 70s linear infinite}
+  .marq:hover .mtrack{animation-play-state:paused}
+  .mtrack .screen.phone{width:190px;flex:none;border-width:5px;border-radius:24px;transition:transform .3s}
+  .mtrack .screen.phone:hover{transform:translateY(-6px)}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  .decs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .dec{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dec:hover{border-color:rgba(61,220,151,.45)}
+  .dno{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .dec h3{font:700 21px/1.25 "Inter Tight";color:var(--ink);margin:10px 0 16px}
+  .dopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dopts div,.dcall{border-radius:10px;padding:12px;background:rgba(255,255,255,.035)}
+  .dec small{display:block;font:600 11.5px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:7px}
+  .dec p{font-size:14.5px;line-height:1.45;color:rgba(242,242,240,.82)}
+  .dcall{margin-top:10px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.35)}
+  .dcall small{color:var(--mint)}
+  .dcall p{color:var(--ink)}
+  .dtrade{margin-top:12px}
+  .dtrade b{color:var(--ink);font-weight:600;margin-right:4px}
+  .stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .stores a{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font:600 14px/1 "Inter Tight";transition:border-color .2s,background .2s,color .2s}
+  .stores a:hover{border-color:var(--mint);background:rgba(61,220,151,.08);color:var(--mint)}
+  @media (max-width:900px){.decs{grid-template-columns:1fr}.hphones .screen.phone:nth-child(n+4){display:none}.hphones .screen.phone{width:28vw}.screen.phone{width:min(300px,78vw)}.dopts{grid-template-columns:1fr}}
+
+  /* RAPP */
+  .rhero{display:grid;grid-template-columns:1fr 1.25fr;gap:4vw;align-items:center;margin-top:6vh}
+  .rlogo2 img{display:block;width:100%;height:auto;animation:hfl 7s ease-in-out infinite}
+  .rhero .screen{animation:hfl 7s ease-in-out -3s infinite}
+  .screen.tallscreen{max-width:560px;margin:0 auto}
+  .rstage{background:var(--pg,#F7F7F7);border-radius:14px;padding:34px 20px;display:grid;place-items:center;transition:background .35s}
+  .rcard{width:100%;max-width:270px;background:var(--bs);border:1px solid var(--bd);border-radius:8px;padding:16px;font-family:Sora,sans-serif;transition:background .35s,border-color .35s}
+  .rrow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .rrow b{font:600 16px/24px Sora,sans-serif;color:var(--tp);transition:color .35s}
+  .rchip{display:inline-flex;align-items:center;gap:4px;padding:0 8px;height:24px;border-radius:9999px;background:var(--sb);color:var(--stx);font:600 12px/1 Sora,sans-serif;transition:background .35s,color .35s}
+  .rchip i{width:6px;height:6px;border-radius:50%;background:var(--sdot)}
+  .rsub{margin:4px 0 16px;font:400 14px/24px Sora,sans-serif;color:var(--ts);transition:color .35s}
+  .rbtns{display:flex;gap:8px}
+  .rbtn,.rghost{height:40px;padding:0 16px;border-radius:8px;font:600 14px/1 Sora,sans-serif;cursor:default;transition:background .35s,color .35s,border-color .35s}
+  .rbtn{background:var(--ap);color:var(--of);border:0;box-shadow:inset 0 0 0 2px var(--ap)}
+  .rghost{background:transparent;color:var(--tp);border:0}
+  .tok b.sn{font:inherit;color:inherit}
+  #tk .tok{opacity:1}
+  @media (max-width:900px){.rhero{grid-template-columns:1fr}}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:3px}
+
+  @media (max-width:900px){
+    section{padding:10vh 0}
+    .wrap{padding:0 16px}
+    .hgrid,.sys{grid-template-columns:1fr;gap:28px}
+    .pains{grid-template-columns:1fr 1fr}
+    .olds{grid-template-columns:1fr}
+    .arch{grid-template-columns:1fr}.arch .arrow{transform:rotate(90deg);justify-self:center}
+    .legend{grid-template-columns:1fr!important}
+    .fhead{grid-template-columns:1fr;gap:6px}
+    .phones{gap:10px}.phone{border-width:4px;border-radius:18px}
+    .nums{grid-template-columns:1fr 1fr}.num:nth-child(3){padding-left:0;border-left:0}.num{border-bottom:1px solid var(--line)}
+    .who{grid-template-columns:1fr}
+    .pin{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:11px;line-height:24px}
+    .dock{gap:14px;padding:0 6px 0 16px;height:48px;bottom:14px}.dock .name{font-size:16px}.dock nav{gap:12px}.dock nav a{font-size:14px}
+    .next{padding:10vh 16px 20vh}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.pin{transform:scale(1)}}
+</style>
+<style>
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+  .loop div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .loop div:hover{border-color:rgba(61,220,151,.45)}
+  .loop b{display:block;font-size:14.5px;margin-bottom:8px}
+  .loop p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.75)}
+  .mvbtn{font:600 16px/1 Poppins,sans-serif;color:#fff;background:#10C395;border:1.5px solid transparent;border-radius:8px;padding:16px 26px;cursor:default;transition:background .2s,box-shadow .2s,color .2s}
+  .mvbtn.hover{background:#0EAF84}.mvbtn.active{background:#0C9B73}
+  .mvbtn.focus{box-shadow:0 0 0 3px #fff,0 0 0 5px #7972FD}
+  .mvbtn.disabled{background:#F3F4F6;color:#9CA3AF}
+  .ltog2{position:relative;display:inline-flex;padding:4px;border-radius:99px;background:#f1f1f1;margin-bottom:16px}
+  .ltog2 i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .ltog2.ar i{transform:translateX(100%)}
+  .ltog2 button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 20px;border-radius:99px;color:#666;transition:color .25s,background .2s}
+  .ltog2 button.on{color:#fff}.ltog2 button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .lflip{position:relative}.lflip .top{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
+  .lflip.ar .top{opacity:1}
+  @media (max-width:900px){.loop{grid-template-columns:1fr 1fr}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style id="dock-fix">
+  /* dock: one height, one centre line, even gaps (30 Nov) */
+  .dock{display:flex;align-items:center;gap:18px;height:56px;padding:0 10px 0 24px;background:rgba(18,18,18,.84);border-color:rgba(255,255,255,.12)}
+  .dock .name{display:inline-flex;align-items:center;height:36px;font-size:18px;line-height:1;font-weight:600}
+  .dock nav{display:flex;align-items:center;gap:4px}
+  .dock nav a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:15px;line-height:1;color:var(--muted);text-decoration:none;transition:color .2s,background .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+  .dock nav a.here{color:var(--ink);background:rgba(255,255,255,.1)}
+  .dock nav a.cv{height:36px;padding:0 18px;margin-left:6px;background:var(--ink);color:var(--bg)!important;font-weight:600}
+  .dock nav a.cv:hover,.dock nav a.cv.here{background:#3ddc97;color:#06140d!important}
+  .dock nav a.cv.here{box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+  @media (max-width:720px){
+    .dock{gap:8px;height:50px;padding:0 6px 0 16px}
+    .dock .name{font-size:15px;height:32px}
+    .dock nav{gap:0}
+    .dock nav a{height:32px;padding:0 10px;font-size:13.5px}
+    .dock nav a.cv{height:32px;padding:0 13px;margin-left:4px}
+  }
+  @media (max-width:360px){.dock .name{display:none}.dock{padding-left:8px}}
+</style>
+<style id="short-fix">
+  /* shorter pages (30 Nov): tighter sections */
+  section{padding:9vh 0}
+  .hero{padding:11vh 0 8vh}
+  .stitle{margin-bottom:12px}
+  .feat{padding:7vh 0 0}
+  .next{padding:7vh 5vw 14vh}
+  /* feature switcher: one stage per project, tabs swap the feature in place */
+  .fsw{margin-top:28px}
+  .ftabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+  .ftabs::-webkit-scrollbar{display:none}
+  .ftab{position:relative;flex:none;display:inline-flex;align-items:center;gap:10px;max-width:320px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.025);color:rgba(242,242,240,.62);font:600 14px/1.25 "Inter Tight";text-align:left;cursor:pointer;overflow:hidden;transition:color .2s,border-color .2s,background .2s}
+  .ftab b{font:700 12px/1 "Inter Tight";color:var(--muted)}
+  .ftab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ftab:hover{color:var(--ink);border-color:rgba(255,255,255,.28)}
+  .ftab.on{color:var(--ink);border-color:var(--mint);background:rgba(61,220,151,.07)}
+  .ftab.on b{color:var(--mint)}
+  .ftab i{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--mint)}
+  .ftab.on.run i{animation:fprog var(--dur,9s) linear forwards}
+  @keyframes fprog{to{width:100%}}
+  .fstack{display:grid}
+  .fstack>.feat{grid-area:1/1;padding-top:6px;opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+  .fstack>.feat.on{opacity:1;visibility:visible;transition:opacity .45s}
+  .fstack>.feat .rv{opacity:1;transform:none}
+  .fstack>.feat.on .pin{transform:scale(1)}
+  .fnav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font:600 13.5px/1 "Inter Tight";color:var(--muted)}
+  .fnav button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 14px/1 "Inter Tight";padding:11px 16px;border-radius:99px;cursor:pointer;transition:border-color .2s,color .2s}
+  .fnav button:hover{border-color:var(--mint);color:var(--mint)}
+  @media (max-width:900px){
+    section{padding:7vh 0}
+    .phones{flex-wrap:nowrap!important;gap:12px!important}
+    .phones .screen.phone{width:calc(50% - 6px)!important;border-width:4px!important;border-radius:20px!important}
+    .ftab{max-width:240px;padding:10px 12px;font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){.ftab.on.run i{animation:none;width:100%}}
+</style>
+<style id="title-fix">
+  /* titles sized to stay on one line (30 Nov) */
+  .stitle{font-size:clamp(28px,3.4vw,54px);text-wrap:balance}
+  .ftitle{font-size:clamp(20px,1.9vw,30px);text-wrap:balance}
+  .htitle{font-size:clamp(40px,4.6vw,76px)}
+  .next .ntext .cap{font-size:clamp(36px,4.6vw,72px);white-space:nowrap}
+  .dec h3,.sent h2{text-wrap:balance}
+</style>
+<style id="lead-numbers">
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 6px;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid var(--line)}
+  .kpis div{padding:16px 18px 16px 0}.kpis div+div{padding-left:18px;border-left:1px solid var(--line)}
+  .kpis b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,3.4vw,50px);line-height:1;color:#3ddc97}
+  .kpis span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:rgba(242,242,240,.72)}
+  @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){padding-left:0;border-left:0}.kpis div:nth-child(n+3){border-top:1px solid var(--line)}}
+  .decs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .dec{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dec:hover{border-color:rgba(61,220,151,.45)}
+  .dno{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .dec h3{font:700 21px/1.25 "Inter Tight";color:var(--ink);margin:10px 0 16px;text-wrap:balance}
+  .dopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dopts div,.dcall{border-radius:10px;padding:12px;background:rgba(255,255,255,.035)}
+  .dec small{display:block;font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:7px}
+  .dec p{font-size:14.5px;line-height:1.45;color:rgba(242,242,240,.82)}
+  .dcall{margin-top:10px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.35)}
+  .dcall small{color:#3ddc97}.dcall p{color:var(--ink)}
+  .dtrade{margin-top:12px}.dtrade b{color:var(--ink);font-weight:600;margin-right:4px}
+  @media (max-width:900px){.decs{grid-template-columns:1fr}.dopts{grid-template-columns:1fr}}
+</style>
+<style id="a11y-fix">
+  .pchip,.lbl b,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i,.stat,.legend li{font-size:max(12px,1em)}
+  .pchip,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i{font-size:12px}
+  .skip{position:fixed;left:16px;top:-60px;z-index:100;padding:12px 16px;border-radius:10px;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight",sans-serif;text-decoration:none;transition:top .2s}
+  .skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://dhiabeldi.github.io/case-rapp.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhia Beldi">
+<meta property="og:title" content="RAPP Frontline · Case study · Dhia Beldi">
+<meta property="og:description" content="A logo redraw and a design system for dealership service teams, light and dark, delivered as coded tokens.">
+<meta property="og:url" content="https://dhiabeldi.github.io/case-rapp.html">
+<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAPP Frontline · Case study · Dhia Beldi">
+<meta name="twitter:description" content="A logo redraw and a design system for dealership service teams, light and dark, delivered as coded tokens.">
+<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta name="theme-color" content="#0c0c0c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dock" aria-label="Main">
+  <a class="name" href="index.html">Dhia Beldi</a>
+  <nav><a href="projects.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></nav>
+</header>
+
+<a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>All work</a>
+
+<header class="hero" id="main"><div class="wrap">
+  <div class="meta rv"><b>RAPP Frontline</b> · freelance · dealership service platform · case 4 of 4</div>
+  <div class="hgrid">
+    <h1 class="cap htitle rv">One system,<br><span class="mint">every bay.</span></h1>
+    <div class="rv">
+      <p class="lead">RAPP Frontline helps car dealerships run their service lane. They had a wordmark and nothing else. In 3 weeks I redrew the logo and built <b>a design system their developers can ship from directly</b>, on a desktop, a workshop tablet and a phone.</p>
+      <div class="over" style="margin-top:22px">
+        <div><small>My role</small><b>Product designer, freelance, alone</b></div>
+        <div><small>Timeline</small><b>October 2026 · 3 weeks</b></div>
+        <div><small>Client</small><b>Decided at every step</b></div>
+        <div><small>Platforms</small><b>Desktop, workshop tablet, phone</b></div>
+        <div><small>Delivered as</small><b>HTML docs + coded tokens</b></div>
+        <div><small>Scope</small><b>Logo, brand rules, DS</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="kpis rv"><div><b>3</b><span>weeks, logo to design system</span></div><div><b>52</b><span>components: 15 + 20 + 17</span></div><div><b>59</b><span>contrast pairs checked</span></div><div><b>Code</b><span>tokens.css, not a picture</span></div></div>
+  <div class="rhero rv">
+    <div class="rlogo2"><img src="assets/hero-proof/rapp-logo-white.png" alt="RAPP Frontline logo"></div>
+    <div class="screen"><img src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same repair order card, menu and status chips in light and dark mode"></div>
   </div>
 </div></header>
 
-<main id="main" class="calm">
-<!-- 28 Oct 2026: freelance case added from Desktop/RAPP/case study (case-study.md). Client permission not yet confirmed in writing; Dhia chose to publish. -->
-<div class="wrap">
-  <div class="cs7-top"><a class="cs7-back" href="index.html#work">All work</a></div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">The problem</h2>
+  <p class="lead rv">A car comes in, a repair order opens, a technician gets the work, and used cars go through reconditioning until they are ready to sell. Every one of those steps lives on a screen that did not have rules yet.</p>
+  <div class="pains">
+    <div class="pain rv"><b>01</b><p>A wordmark, but no brand rules: no colour, no type, no spacing.</p></div>
+    <div class="pain rv"><b>02</b><p>A black-only brand, while a product needs colour to say ready, waiting or blocked.</p></div>
+    <div class="pain rv"><b>03</b><p>Developers needed something to build from directly, not a picture to copy.</p></div>
+    <div class="pain rv"><b>04</b><p>Three screens to serve: the office desk, a tablet in the workshop, a phone.</p></div>
+  </div>
+</div></section>
 
-  <!-- 1 · header -->
-  <section class="cs7-sec cs7-hero" aria-labelledby="cs-title">
-    <p class="c-kick"><span>Freelance · dealership service platform</span></p>
-    <h1 id="cs-title">RAPP Frontline</h1>
-    <p class="cs7-lede">A brand and design system for dealership service teams, built so their developers could ship from it directly, on a desktop, a workshop tablet and a phone.</p>
-    <dl class="cs7-facts">
-      <div><dt>My role</dt><dd>Product designer, freelance</dd></div>
-      <div><dt>Timeline</dt><dd>October 2026, 3 weeks</dd></div>
-      <div><dt>Scope</dt><dd>Logo, brand guidelines, design system</dd></div>
-      <div><dt>Status</dt><dd><span class="c-status wip">Design system in final review</span></dd></div>
-    </dl>
-    <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-rapp/rapp-01-logo-before-after.webp" alt="The RAPP Frontline wordmark before and after the redraw, white on black: the same letters with sharper cuts in the R and the A and a cleaner P" width="1600" height="458"></div></figure>
-  </section>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">The logo: <span class="mint">recognition over novelty</span></h2>
+  <p class="lead rv">I showed three new directions. The client liked one, then asked to see a version of the logo they already had. That told me what mattered most: recognition. So I redrew the existing wordmark instead of replacing it.</p>
+  <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-01-logo-before-after.webp" alt="The RAPP Frontline wordmark before and after the redraw" loading="lazy"><span class="pin" style="--x:57%;--y:22%">1</span><span class="pin" style="--x:74%;--y:22%">2</span><span class="pin" style="--x:91%;--y:22%">3</span><span class="pin" style="--x:55%;--y:72%">4</span></div>
+  <ul class="legend" style="--n:4"><li><i>1</i><span><b>Sharper cuts</b> in the R</span></li><li><i>2</i><span><b>The A</b>, cut to match</span></li><li><i>3</i><span><b>A cleaner P</b>, one cap line, one baseline</span></li><li><i>4</i><span><b>Even spacing</b> in FRONTLINE</span></li></ul></div>
+</div></section>
 
-  <!-- evidence at a glance -->
-  <section class="cs7-sec">
-    <h2>The problem</h2>
-    <p class="cs7-muted">RAPP Frontline helps car dealerships run their service lane. A car comes in, a repair order opens, a technician gets the work, and used cars go through reconditioning until they are ready to sell. The client had a wordmark, but no brand rules and no design system. Their developers needed something they could build from directly, on a desktop in the office, on a tablet in the workshop and on a phone.</p>
-  </section>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">The system, <span class="mint">in four layers</span></h2>
+  <p class="lead rv">Built from scratch on an 8 px grid, in light and dark, and handed to developers as one HTML file plus tokens.css and tokens.json. No Figma library: the code is the source.</p>
+  <div class="arch rv">
+    <div class="abox"><h4>Foundations · 9</h4><div class="mods"><span>Sora</span><span>8 px grid</span><span>Colour roles</span><span>Radius</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox"><h4>Atoms · 15</h4><div class="mods"><span>Button</span><span>Input</span><span>Status chip</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox core"><h4>Molecules · 20</h4><div class="mods"><span>Card</span><span>Menu</span><span>Form row</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox"><h4>Organisms · 17</h4><div class="mods"><span>Recon board</span><span>Workload</span><span>Notifications</span></div></div>
+  </div>
+</div></section>
 
-  <!-- who did what -->
-  <section class="cs7-sec">
-    <h2>Where it stands</h2>
-    <dl class="cs7-stats">
-      <div><dt>15</dt><dd>Atoms</dd></div>
-      <div><dt>20</dt><dd>Molecules</dd></div>
-      <div><dt>15</dt><dd>Organisms</dd></div>
-      <div><dt>59</dt><dd>Contrast pairs checked, light and dark</dd></div>
-    </dl>
-    <p class="cs7-muted">The logo and brand package is delivered. The design system is in final review: developers get one HTML file with the whole system, plus tokens.css and tokens.json. Next: test the recon board on a workshop tablet with technicians, and measure time to frontline before and after.</p>
-    <!-- CLIENT QUOTE SLOT: add the client's approved quote here (blockquote + name, role, company exactly as approved) when it arrives. -->
-  </section>
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="cap stitle rv">Components <span class="mint">that do real work</span></h2>
+  <p class="lead rv">The parts of the system that carry the product. Each one shows every state, in light and dark.</p>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">Every used car, on one board</h3><p class="fdesc">Reconditioning is where money waits: every day a car is not on the lot costs the dealer. One list shows each car in its five steps, how long it has been stuck against the goal, the blocker in words, and one button to move it on.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-05-recon-board.webp" alt="Recon board with seven cars in five steps" loading="lazy"><span class="pin" style="--x:3.5%;--y:17%">1</span><span class="pin" style="--x:25%;--y:40%">2</span><span class="pin" style="--x:60%;--y:41.5%">3</span><span class="pin" style="--x:18%;--y:44.5%">4</span><span class="pin" style="--x:82%;--y:41.6%">5</span><span class="pin" style="--x:85%;--y:91%">6</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Time to frontline</b>: the number the dealer watches</span></li><li><i>2</i><span><b>Five steps</b>, the late one in red</span></li><li><i>3</i><span><b>Days in the step</b> against the goal</span></li><li><i>4</i><span><b>The blocker, in words</b>: waiting for parts</span></li><li><i>5</i><span><b>Next: Detail</b>, one click, with Undo</span></li><li><i>6</i><span><b>Frontline-ready</b>, the only green on the board</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Who has time, at a glance</h3><p class="fdesc">Unassigned jobs come first, oldest due on top. Each technician gets a column with hours booked against hours available. Drag a job onto someone and both columns recalculate.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-06-technician-workload.webp" alt="Technician workload columns" loading="lazy"><span class="pin" style="--x:12%;--y:7%">1</span><span class="pin" style="--x:38%;--y:12%">2</span><span class="pin" style="--x:57%;--y:12%">3</span><span class="pin" style="--x:15%;--y:46%">4</span><span class="pin" style="--x:88%;--y:27%">5</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Unassigned</b>, oldest due first</span></li><li><i>2</i><span><b>6.5 of 8 h</b>, 1.5 h free</span></li><li><i>3</i><span><b>1.5 h over</b>, said in red</span></li><li><i>4</i><span><b>Due 15:00</b>, red when it is close</span></li><li><i>5</i><span><b>No jobs yet. Drop one here.</b> The empty state is an instruction</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">A form that says what is missing</h3><p class="fdesc">Opening a repair order is the first thing a service advisor does with a customer at the desk. The form names what is left, in plain words, and keeps the keyboard in charge.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="stage rv" data-pins><div class="screen tallscreen"><img src="assets/case-rapp/rapp-08-form-layout.webp" alt="New repair order form with errors" loading="lazy"><span class="pin" style="--x:59%;--y:4.7%">1</span><span class="pin" style="--x:79%;--y:14%">2</span><span class="pin" style="--x:52%;--y:32%">3</span><span class="pin" style="--x:70%;--y:26.7%">4</span><span class="pin" style="--x:80%;--y:47%">5</span><span class="pin" style="--x:50%;--y:87%">6</span><span class="pin" style="--x:70%;--y:95.6%">7</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Fix 2 fields</b>, each one a link</span></li><li><i>2</i><span><b>1 of 2 required</b>, per section</span></li><li><i>3</i><span><b>The error says what to do</b>, not what went wrong</span></li><li><i>4</i><span><b>Optional</b> is the label, not required</span></li><li><i>5</i><span><b>16 / 17</b>: a VIN has 17 characters</span></li><li><i>6</i><span><b>Two big choices</b> instead of a dropdown</span></li><li><i>7</i><span><b>Ctrl + Enter</b> to create</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Notifications that say something</h3><p class="fdesc">Early versions had a coloured icon on every notification. They looked designed and said nothing. Now an icon appears only when something needs action, and related updates fold into one line.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-07-notification-panel.webp" alt="Notification panel and empty state" loading="lazy"><span class="pin" style="--x:20.5%;--y:23.7%">1</span><span class="pin" style="--x:22.5%;--y:41.5%">2</span><span class="pin" style="--x:30%;--y:47.5%">3</span><span class="pin" style="--x:57%;--y:28.5%">4</span><span class="pin" style="--x:31%;--y:75%">5</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>For me</b>, with a count</span></li><li><i>2</i><span><b>1 more update on RO 48213</b>, folded</span></li><li><i>3</i><span><b>30 min past its promised time</b>: the only clock icon</span></li><li><i>4</i><span><b>You are all caught up</b>, and what we will tell you</span></li><li><i>5</i><span><b>Declined</b>, the only red</span></li></ul></div>
+  </div>
+</div></section>
 
-  <!-- the problem -->
-  <section class="cs7-sec">
-    <h2>Evidence at a glance</h2>
-    <dl class="cs7-tldr"><div><dt>Status</dt><dd>Logo and brand package delivered, design system in final review</dd></div><div><dt>Team</dt><dd>Designed alone, with the client deciding at each step; their developers build</dd></div><div><dt>My role</dt><dd>Logo, brand guidelines, design system, HTML documentation and coded tokens</dd></div><div><dt>What is validated</dt><dd>The client's pick at every step, 59 contrast pairs checked in light and dark, a visible keyboard focus on every clickable element</dd></div><div><dt>What is not measured</dt><dd>Usage and time to frontline: there is no usage data yet</dd></div></dl>
-  </section>
-
-  <!-- what I delivered -->
-  <section class="cs7-sec">
-    <h2>What I delivered</h2>
-    <ul class="cs7-list">
-      <li>A refined logo and brand guidelines, handed off as a ready-to-use package: logo files, favicons, social and print examples.</li>
-      <li>A design system built from scratch: foundations, 15 basic elements, 20 combined components and 15 full sections, in light and dark mode, delivered as HTML documentation and coded design tokens (the named colours and sizes developers use directly).</li>
-    </ul>
-  </section>
-
-  <!-- the logo -->
-  <section class="cs7-sec">
-    <h2>The logo: recognition over novelty</h2>
-    <p class="cs7-muted">I started with research: competitors' marks and the references the client and I collected. I showed three new directions. The client liked one, then asked to see a version of the logo they already had. That told me what mattered most to them: recognition. So I redrew the existing wordmark instead of replacing it. Sharper cuts in the R and the A, a cleaner P, one cap line and one baseline, even spacing in FRONTLINE. The brand stays full black, with no supporting colours.</p>
-    <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-rapp/rapp-02-logo-final.webp" alt="The final RAPP Frontline wordmark in black" width="1600" height="502" loading="lazy"></div></figure>
-  </section>
-
-  <!-- three decisions -->
-  <section class="cs7-sec">
-    <h2>Three decisions that shaped the system</h2>
-    <div>
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 1</span>
-          <h3>Colour named by its job, so dark mode came for free</h3>
-          <p class="cs7-muted">The brand is black and white, but a product needs colour to mean something: ready, waiting, blocked. I kept a small functional set and named every colour by what it does: text/primary, bg/surface, bg/raised. Components only use those names. When the client asked for dark mode halfway through, no component changed. Each role got a dark value, and the build checks 59 contrast pairs in both themes.</p>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same repair order card, menu and status chips in light and dark mode, built from the same colour roles" width="1120" height="500" loading="lazy"></div><figcaption class="c-cap">Light and dark from the same tokens.</figcaption></figure>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">From token <span class="mint">to component</span></h2>
+  <p class="lead rv">The real tokens from the handoff. Components only use the roles, never a hex value, so switching the theme changes the values and not one component.</p>
+  <div class="tk stage rv" id="tk">
+    <div class="tkcols">
+      <div class="tkcol"><h4>1 · Roles</h4>
+        <span class="tok on" data-r="bg-surface"><i></i>bg/surface<em></em></span>
+        <span class="tok on" data-r="text-primary"><i></i>text/primary<em></em></span>
+        <span class="tok on" data-r="text-secondary"><i></i>text/secondary<em></em></span>
+        <span class="tok on" data-r="border-default"><i></i>border/default<em></em></span>
+        <span class="tok on" data-r="action-primary"><i></i>action/primary<em></em></span>
+        <span class="tok on" data-r="status-bg"><i></i><span><b class="sn">status/blocked</b>-bg</span><em></em></span>
+        <span class="tok on" data-r="status-text"><i></i><span><b class="sn">status/blocked</b>-text</span><em></em></span>
       </div>
-
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 2</span>
-          <h3>Focus without the blue ring</h3>
-          <p class="cs7-muted">The client did not want a blue outline. Removing focus would break the product for keyboard users, so focus became a 2 px line inside the element: black in light mode, white in dark. I checked every focusable element in the documentation: no outline anywhere, and every one still shows where you are.</p>
-        </div>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol"><h4>2 · Fixed for both themes</h4>
+        <span class="tok on"><i class="num">8</i>radius-sm<em>8 px</em></span>
+        <span class="tok on"><i class="num">16</i>space-2<em>16 px</em></span>
+        <span class="tok on"><i class="num">4</i>space-half<em>4 px, the only half step</em></span>
+        <span class="tok on"><i class="num">Aa</i>font-family-sans<em>Sora</em></span>
+        <span class="tok on"><i class="num">2</i>focus line<em>2 px, inside</em></span>
       </div>
-
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 3</span>
-          <h3>No decoration that pretends to mean something</h3>
-          <p class="cs7-muted">Early versions had coloured stripes on cards and a coloured icon on every notification. They looked designed but said nothing. I removed them. Severity is written as a word (Urgent, Recommended, Good), and colour only appears when something needs action.</p>
-        </div>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol tkcomp"><h4>3 · Component</h4>
+        <div class="rstage" id="rstage"><div class="rcard">
+          <div class="rrow"><b>RO 48213</b><span class="rchip" id="rchip"><i></i><span>Blocked</span></span></div>
+          <p class="rsub">VW Golf 8 · promised 16:00</p>
+          <div class="rbtns"><button type="button" class="rbtn" tabindex="-1" aria-hidden="true">Save</button><button type="button" class="rghost" tabindex="-1" aria-hidden="true">Cancel</button></div>
+        </div></div>
+        <div class="qstates" role="group" aria-label="Theme"><button type="button" class="on" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></div>
+        <div class="qstates" role="group" aria-label="Status" style="margin-top:6px"><button type="button" data-st="ready">Ready</button><button type="button" data-st="waiting">Waiting</button><button type="button" class="on" data-st="blocked">Blocked</button></div>
+        <p class="qnote">59 contrast pairs checked, in light and dark</p>
       </div>
     </div>
-  </section>
+  </div>
+</div></section>
 
-  <!-- two components -->
-  <section class="cs7-sec">
-    <h2>Two components that do real work</h2>
-    <h3 class="cs7-sub">Recon board</h3>
-    <p class="cs7-muted">Every used car in reconditioning on one list: a five-step track, days in the step against the goal, the blocker in words, and one button to move the car to the next step, with Undo.</p>
-    <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-rapp/rapp-05-recon-board.webp" alt="Recon board: seven cars, each with a five-step track, days in the step against the goal, the blocker written in words and a Next button" width="1600" height="1040" loading="lazy"></div></figure>
-    <h3 class="cs7-sub">Technician workload</h3>
-    <p class="cs7-muted">Unassigned jobs first, then one column per technician with hours booked against hours available. Drag a job onto a technician and both columns recalculate.</p>
-    <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-rapp/rapp-06-technician-workload.webp" alt="Technician workload: unassigned jobs on the left, then one column per technician with booked hours against available hours" width="1600" height="629" loading="lazy"></div></figure>
-  </section>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Three decisions, <span class="mint">and what each one traded</span></h2>
+  <div class="decs">
+    <div class="dec rv"><div class="dno">Decision 1</div><h3>Colour named by its job</h3>
+      <div class="dopts"><div><small>Option A</small><p>Name colours by what they look like: grey-500, red-solid.</p></div><div><small>Option B</small><p>Name them by what they do: text/secondary, status/blocked.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Roles only in components. When dark mode arrived halfway through, no component changed.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Two layers to learn instead of one, documented with a rule in the README.</p></div>
+    <div class="dec rv"><div class="dno">Decision 2</div><h3>Focus without the blue ring</h3>
+      <div class="dopts"><div><small>Option A</small><p>Keep the browser's blue outline. Safe, but the client did not want it.</p></div><div><small>Option B</small><p>Remove it. Clean, but keyboard users lose their place.</p></div></div>
+      <div class="dcall"><small>My call</small><p>A 2 px line inside the element: black in light, white in dark.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Every focusable element had to be checked by hand, and was.</p></div>
+    <div class="dec rv"><div class="dno">Decision 3</div><h3>No decoration that pretends to mean something</h3>
+      <div class="dopts"><div><small>Option A</small><p>Coloured stripes on cards, an icon on every notification. It looks designed.</p></div><div><small>Option B</small><p>Plain surfaces, with colour only when something needs action.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Severity is a word (Urgent, Recommended, Good), colour only for action.</p></div>
+      <p class="dtrade"><b>The trade-off</b> The screens look quieter, so the few colours left have to be right.</p></div>
+  </div>
+</div></section>
 
-  <!-- how I worked -->
-  <section class="cs7-sec">
-    <h2>Who did what</h2>
-    <table class="wdw"><tbody><tr><th scope="row">Research</th><td>Me</td></tr><tr><th scope="row">Logo directions and redraw</th><td>Me</td></tr><tr><th scope="row">Design system, documentation and tokens</th><td>Me</td></tr><tr><th scope="row">Choices and feedback</th><td>The client</td></tr><tr><th scope="row">Product build</th><td>The client's developers</td></tr></tbody></table>
-  </section>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">How I <span class="mint">work</span></h2>
+  <p class="lead rv">Every change went through the same loop. Each options page is kept in the handoff as the record of why a choice was made.</p>
+  <div class="loop rv">
+    <div><b>1 · Look at real products</b><p>Dealership software, workshop tablets and mature design systems, before drawing anything.</p></div>
+    <div><b>2 · Three to five options</b><p>On one page, side by side, working in the browser instead of static frames.</p></div>
+    <div><b>3 · The client picks</b><p>The pick and its reason stay in the decision record.</p></div>
+    <div><b>4 · Build and check</b><p>Contrast in both themes, a visible focus on every clickable element, no raw hex in a component.</p></div>
+  </div>
+</div></section>
 
-  <!-- where it stands -->
-  <section class="cs7-sec">
-    <h2>How I worked</h2>
-    <p class="cs7-muted">Every change went through the same loop: look at how real products solve it, show three to five options, let the client pick, then build and check. Each options page is kept as the record of why a choice was made. I used AI-assisted code to turn the system into working HTML, so the client reviewed real interactions instead of static frames.</p>
-  </section>
+<section class="res"><div class="wrap">
+  <h2 class="cap stitle rv">The result</h2>
+  <div class="nums rv" id="nums">
+    <div class="num"><b data-to="15">15</b><span>Atoms</span></div>
+    <div class="num"><b data-to="20">20</b><span>Molecules</span></div>
+    <div class="num"><b data-to="17">17</b><span>Organisms</span></div>
+    <div class="num"><b data-to="59">59</b><span>Contrast pairs checked, light and dark</span></div>
+  </div>
+  <div class="notm rv"><span class="chip">Not measured yet</span>Usage and time to frontline. Next: test the recon board on a workshop tablet with technicians, and measure time to frontline before and after.</div>
+</div></section>
 
-  <!-- next -->
-  <section class="cs7-sec">
-    <a class="cs7-next" href="projects.html"><span>More work</span><strong>See all projects</strong></a>
-    <div class="cs7-end"><a href="index.html#work">All work</a><a href="projects.html">All projects</a><a href="contact.html">Contact</a></div>
-  </section>
-</div>
-</main>
-<footer class="footer"><div class="wrap footer-in">
-  <span>© 2026 Mohamed Dhia Beldi · Product Designer</span>
-  <span><a href="mailto:dhiabeldi@gmail.com">dhiabeldi@gmail.com</a> · <a href="tel:+21651997020">+216 51 997 020</a></span>
-  <a href="#top">Back to top ↑</a>
-</div></footer>
-<script src="i18n-fr.js?v=27"></script>
-<script src="i18n.js?v=3"></script>
-<script src="transitions.js?v=2"></script>
-<script src="lets-talk.js?v=10"></script>
-<div id="tr-end" hidden></div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Who did what</h2>
+  <div class="who rv">
+    <div class="me"><h4>Me · only designer</h4><ul><li>Research</li><li>Logo directions and the redraw</li><li>Brand rules</li><li>Design system, documentation and coded tokens</li></ul></div>
+    <div><h4>The client</h4><ul><li>The choice at every step, and feedback</li><li>Their developers: the product build</li></ul></div>
+  </div>
+</div></section>
+
+<a class="next" href="projects.html" aria-label="Back to all work">
+  <div class="ntext"><small>That was case 4 of 4</small><span class="cap">All work</span><span class="nsub">Back to the four products</span></div>
+  <div class="nimg"><img src="assets/case-rapp/rapp-02-logo-final.webp" alt="" style="object-fit:contain;background:#fff"></div>
+  <span class="nbtn">See all <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+</a>
+
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, sibs = [...el.parentElement.querySelectorAll(':scope > .rv')], i = Math.max(sibs.indexOf(el), 0);
+    setTimeout(() => el.classList.add('in'), reduce ? 0 : i * 110);
+    if (el.hasAttribute('data-pins')) el.querySelectorAll('.pin').forEach((p, k) => p.style.transitionDelay = (0.5 + k * 0.25) + 's');
+    if (el.id === 'nums' && !reduce) el.querySelectorAll('[data-to]').forEach(n => { const to = +n.dataset.to, t0 = performance.now();
+      const st = now => { const k = Math.min((now - t0) / 1200, 1); n.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(st); }; requestAnimationFrame(st); });
+    io.unobserve(el);
+  }), { threshold: 0.18 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-pins]').forEach(st => { const pins = [...st.querySelectorAll('.pin')];
+    st.querySelectorAll('.legend li').forEach((li, k) => { li.addEventListener('mouseenter', () => pins[k] && pins[k].classList.add('hl')); li.addEventListener('mouseleave', () => pins[k] && pins[k].classList.remove('hl')); }); });
+  /* real RAPP tokens, light and dark (handoff phase 2, tokens.css) */
+  const T = {
+    light: { 'bg-surface':'#FFFFFF', 'text-primary':'#141414', 'text-secondary':'#696969', 'border-default':'#8F8F8F', 'action-primary':'#000000', 'on-fill':'#FFFFFF', 'page':'#F7F7F7', 'focus':'#000000',
+      ready:['#E8F5EC','#14693A','#1B7D45'], waiting:['#FFF4D6','#7A4E00','#F0AA14'], blocked:['#FDECEC','#A3211D','#C92C28'] },
+    dark: { 'bg-surface':'#1C1C1C', 'text-primary':'#F2F2F2', 'text-secondary':'#A8A8A8', 'border-default':'#7F7F7F', 'action-primary':'#FFFFFF', 'on-fill':'#000000', 'page':'#141414', 'focus':'#FFFFFF',
+      ready:['#11301F','#86D9A8','#3DBE74'], waiting:['#3A2B06','#F5C451','#F0AA14'], blocked:['#401716','#FFA8A3','#F0605A'] }
+  };
+  let th = 'light', st = 'blocked';
+  const stage = document.getElementById('rstage'), chip = document.getElementById('rchip');
+  const paint = () => { const t = T[th], s = t[st];
+    const v = { '--bs':t['bg-surface'], '--tp':t['text-primary'], '--ts':t['text-secondary'], '--bd':t['border-default'], '--ap':t['action-primary'], '--of':t['on-fill'], '--pg':t.page, '--sb':s[0], '--stx':s[1], '--sdot':s[2] };
+    Object.entries(v).forEach(([k, x]) => stage.style.setProperty(k, x));
+    chip.querySelector('span').textContent = st[0].toUpperCase() + st.slice(1);
+    const vals = { 'bg-surface':t['bg-surface'], 'text-primary':t['text-primary'], 'text-secondary':t['text-secondary'], 'border-default':t['border-default'], 'action-primary':t['action-primary'], 'status-bg':s[0], 'status-text':s[1] };
+    document.querySelectorAll('#tk .tok[data-r]').forEach(el => { const x = vals[el.dataset.r]; el.querySelector('i').style.background = x; el.querySelector('em').textContent = x; const sn = el.querySelector('.sn'); if (sn) sn.textContent = 'status/' + st; });
+    document.querySelectorAll('[data-th]').forEach(b => b.classList.toggle('on', b.dataset.th === th));
+    document.querySelectorAll('[data-st]').forEach(b => b.classList.toggle('on', b.dataset.st === st)); };
+  let auto = reduce ? null : setInterval(() => { th = th === 'light' ? 'dark' : 'light'; paint(); }, 2600);
+  document.querySelectorAll('[data-th]').forEach(b => b.addEventListener('click', () => { clearInterval(auto); th = b.dataset.th; paint(); }));
+  document.querySelectorAll('[data-st]').forEach(b => b.addEventListener('click', () => { clearInterval(auto); st = b.dataset.st; paint(); }));
+  paint();
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>(() => { if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const l = new Lenis({ lerp: 0.12, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); })();</script>
+<script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
+  const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
+  const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
+<script id="short-fix-js">
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ARR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+  /* group consecutive .feat siblings (2 or more) into one switcher */
+  const groups = [];
+  document.querySelectorAll('.feat').forEach(f => {
+    const prev = f.previousElementSibling, g = groups[groups.length - 1];
+    if (g && g[g.length - 1] === prev) g.push(f); else groups.push([f]);
+  });
+  groups.filter(g => g.length > 1).forEach((feats, gi) => {
+    const sw = document.createElement('div'); sw.className = 'fsw';
+    const tabs = document.createElement('div'); tabs.className = 'ftabs'; tabs.setAttribute('role', 'tablist');
+    const stack = document.createElement('div'); stack.className = 'fstack';
+    const nav = document.createElement('div'); nav.className = 'fnav';
+    feats[0].before(sw); sw.append(tabs, stack, nav);
+    const btns = feats.map((f, i) => {
+      const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
+      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
+      b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
+      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      tabs.append(b); stack.append(f); return b;
+    });
+    nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
+    let cur = 0, auto = !reduce, timer = null, seen = false;
+    const DUR = 9000;
+    const show = (i, user) => {
+      cur = (i + feats.length) % feats.length;
+      feats.forEach((f, k) => f.classList.toggle('on', k === cur));
+      btns.forEach((b, k) => { b.classList.toggle('on', k === cur); b.setAttribute('aria-selected', k === cur); b.tabIndex = k === cur ? 0 : -1; b.classList.remove('run'); });
+      nav.querySelector('.fcount').textContent = (cur + 1) + ' of ' + feats.length;
+      const pins = feats[cur].querySelectorAll('.pin'); pins.forEach(p => { p.style.transition = 'none'; p.style.opacity = 0; p.style.transform = 'scale(.4)'; });
+      requestAnimationFrame(() => pins.forEach((p, k) => { p.style.transition = ''; p.style.transitionDelay = (0.15 + k * 0.12) + 's'; p.style.opacity = ''; p.style.transform = ''; }));
+      if (user) { auto = false; clearTimeout(timer); btns[cur].scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      else if (auto && seen) { void btns[cur].offsetWidth; btns[cur].style.setProperty('--dur', DUR + 'ms'); btns[cur].classList.add('run'); clearTimeout(timer); timer = setTimeout(() => show(cur + 1), DUR); }
+    };
+    btns.forEach((b, i) => {
+      b.addEventListener('click', () => show(i, true));
+      b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); const n = cur + (e.key === 'ArrowRight' ? 1 : -1); show(n, true); btns[cur].focus(); } });
+    });
+    nav.querySelector('.fnext').addEventListener('click', () => show(cur + 1, true));
+    sw.addEventListener('pointerenter', () => { if (auto) { clearTimeout(timer); btns[cur].classList.remove('run'); } });
+    sw.addEventListener('pointerleave', () => { if (auto && seen) show(cur); });
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
+    show(0);
+  });
+})();
+</script>
 </body>
 </html>

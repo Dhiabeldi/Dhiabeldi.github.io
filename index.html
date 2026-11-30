@@ -1,197 +1,1146 @@
 <!doctype html>
-<html lang="en" data-theme="violet">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>Mohamed Dhia Beldi · Product Designer</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mohamed Dhia Beldi">
-<meta property="og:title" content="Mohamed Dhia Beldi · Product Designer">
-<meta property="og:description" content="Product designer for B2B software. Only designer on three products: ZUMConnect, an ordering portal live on the Infor LN Marketplace; Zentry, two apps on the App Store and Google Play; and Mintveo, an analytics platform.">
-<meta property="og:url" content="https://dhiabeldi.github.io/">
-<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer. Design systems, SaaS and B2B.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mohamed Dhia Beldi · Product Designer">
-<meta name="twitter:description" content="Product designer for B2B software. Only designer on three products: ZUMConnect, an ordering portal live on the Infor LN Marketplace; Zentry, two apps on the App Store and Google Play; and Mintveo, an analytics platform.">
-<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta name="description" content="Product designer for B2B software. Only designer on three products: ZUMConnect, an ordering portal live on the Infor LN Marketplace; Zentry, two apps on the App Store and Google Play; and Mintveo, an analytics platform.">
+<title>Dhia Beldi, product designer</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
-<link rel="stylesheet" href="v9.css?v=6">
-<link rel="stylesheet" href="calm.css?v=13">
-<link rel="stylesheet" href="lets-talk.css?v=4">
-<link rel="stylesheet" href="transitions.css?v=2">
-<script>/* v9.2 transitions.js: before the first paint, the language and how this page was reached */(function(d){try{var l=localStorage.getItem('portfolio-lang');if(l!=='en'&&l!=='fr')l=(navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en';d.lang=l}catch(e){}try{var h=JSON.parse(sessionStorage.getItem('tr-hand')||'null'),f=location.pathname.split('/').pop()||'index.html';if(h&&Date.now()-h.t<6000&&h.to===f){d.classList.add('tr-in','tr-in-'+h.kind);if(h.kind==='door')d.classList.add('cs-from-door')}}catch(e){}})(document.documentElement)</script>
-<link rel="expect" blocking="render" href="#tr-end">
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","round","public");</script></head>
-<body id="top" class="home calm-home">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap nav-in">
-  <a class="brand" href="index.html"><span class="dot"></span>Dhia&nbsp;Beldi</a>
-  <nav class="nav-links" id="navlinks">
-    <a href="index.html" class="active">Home</a>
+  /* Section 01: hero + dock.
+     Logic from petesena.com (Dhia's pick): centred headline, floating tiles that drift out on scroll, glass dock.
+     v4 content (Dhia's idea): the tiles are a design-tool canvas: components he made, screens split into technical layers. */
+  :root{
+    --bg:#0c0c0c; --ink:#f2f2f0; --muted:rgba(242,242,240,.55);
+    --glass:rgba(255,255,255,.08); --line:rgba(255,255,255,.10);
+    --sel:#0d99ff; --green:#14ae5c; --comp:#9747ff; --red:#f24822;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;border:0;background:none;color:inherit;cursor:pointer}
+
+  .hero{height:160vh;position:relative}
+  /* canvas dot grid, like a design tool */
+  .stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+
+  .headline{position:relative;z-index:2;text-align:center;pointer-events:none;
+    font-size:clamp(30px,4.4vw,76px);line-height:1.06;letter-spacing:-.035em;padding:0 16px;
+    font-weight:500;color:rgba(242,242,240,.62)}
+  .headline b{font-weight:700;color:var(--ink)}
+  .headline span{display:block}
+  .headline .l2{opacity:0;transform:translateY(.35em);transition:opacity .5s ease,transform .5s ease}
+  .headline.on .l2{opacity:1;transform:none}
+
+  /* tile = frame label (like a design tool) + frame */
+  .tile{position:absolute;z-index:3;width:var(--w);left:var(--x);top:var(--y);opacity:0;will-change:transform,opacity}
+  .tile.in{animation:tileIn .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:var(--d)}
+  @keyframes tileIn{from{opacity:0}to{opacity:1}}
+  .lbl{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;line-height:1;margin-bottom:7px;color:var(--muted);white-space:nowrap}
+  .lbl b{font-weight:500;color:rgba(242,242,240,.85)}
+  .lbl.comp,.lbl.comp b{color:var(--comp)}
+  .lbl a{opacity:.7;transition:opacity .2s}
+  .lbl a:hover,.lbl a:focus-visible{opacity:1}
+  .frame{position:relative;display:block;width:100%;aspect-ratio:var(--ar);container-type:inline-size}
+  .frame.box{overflow:hidden;background:#1a1a1a}
+  .frame.box > img,.frame.box > video{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+  .sel{outline:1.5px solid var(--sel);outline-offset:0}
+  .sel:before,.sel:after{content:"";position:absolute;width:7px;height:7px;background:#fff;border:1.5px solid var(--sel);z-index:4}
+  .sel:before{left:-4px;top:-4px}.sel:after{right:-4px;bottom:-4px}
+  .size{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);font:500 10px/1 "Inter Tight";background:var(--sel);color:#fff;padding:3px 6px;border-radius:3px;white-space:nowrap}
+
+  /* desktop layout around the headline */
+  .t1{--x:4%;--y:7%;--w:22%;--ar:16/10}
+  .t2{--x:44.5%;--y:5%;--w:11%;--ar:1/1.05}
+  .t3{--x:73%;--y:8%;--w:21%;--ar:16/8.6}
+  .t4{--x:3%;--y:43%;--w:12.5%;--ar:16/10}
+  .t5{--x:85%;--y:43%;--w:12.5%;--ar:16/9}
+  .t6{--x:9%;--y:63%;--w:17%;--ar:517/410}
+  .t7{--x:70%;--y:63%;--w:20%;--ar:16/9.4}
+
+  /* 1. SCREEN AS TECHNICAL LAYERS (ZUMConnect dashboard) */
+  .layers{perspective:900px}
+  .stack{position:absolute;inset:16% 10% 0 6%;transform-style:preserve-3d;transform:rotateX(52deg) rotateZ(-32deg)}
+  .pl{position:absolute;inset:0;border-radius:3px;transform-style:preserve-3d}
+  .pl .tag{position:absolute;right:-4px;top:-4px;transform:translate(100%,-100%);font:600 9px/1 "Inter Tight";padding:3px 5px;border-radius:3px;white-space:nowrap;color:#fff}
+  .pl-grid{background:repeating-linear-gradient(90deg,rgba(242,72,34,.16) 0 calc(100%/12 - 4px),transparent calc(100%/12 - 4px) calc(100%/12));
+    outline:1px solid rgba(242,72,34,.5);animation:lg 6s ease-in-out infinite}
+  .pl-grid .tag{background:var(--red)}
+  .pl-wire{outline:1px dashed rgba(151,71,255,.8);animation:lw 6s ease-in-out infinite}
+  .pl-wire i{position:absolute;border:1px solid rgba(151,71,255,.9);background:rgba(151,71,255,.08);border-radius:2px}
+  .pl-wire .tag{background:var(--comp)}
+  .pl-ui{background:url(assets/case-zumconnect/zc-after-dashboard.webp) top left/cover;outline:1px solid var(--sel);animation:lu 6s ease-in-out infinite;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+  .pl-ui .tag{background:var(--sel)}
+  @keyframes lg{0%,15%,90%,100%{transform:translateZ(0)}40%,70%{transform:translateZ(-34px)}}
+  @keyframes lw{0%,15%,90%,100%{transform:translateZ(0);opacity:0}40%,70%{transform:translateZ(0);opacity:1}}
+  @keyframes lu{0%,15%,90%,100%{transform:translateZ(0)}40%,70%{transform:translateZ(34px)}}
+
+  /* 2. COMPONENT SET with variants (RAPP status) */
+  .cset{position:absolute;inset:0;border:1.5px dashed var(--comp);border-radius:6px;padding:9cqw 10cqw;display:flex;flex-direction:column;justify-content:space-between;background:rgba(151,71,255,.05)}
+  .var{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:4cqw;font:600 9cqw/1 "Inter Tight";padding:4cqw 7cqw;border-radius:99px;cursor:pointer}
+  .var i{width:5cqw;height:5cqw;border-radius:50%}
+  .var.on{outline:1.5px solid var(--sel);outline-offset:3px}
+  .prop{position:absolute;left:0;right:0;bottom:-22px;text-align:center;font:500 10px/1 "Inter Tight";color:var(--muted)}
+  .prop b{color:var(--ink);font-weight:600}
+
+  /* 3. COMPONENT WITH REDLINES (Zentry meeting card) */
+  .rl{position:absolute;inset:0;display:grid;place-items:center}
+  .mcard{position:relative;width:78%;border-radius:4.5cqw;padding:5.5cqw 6cqw;color:#fff;font-family:Roboto,sans-serif;
+    background:linear-gradient(120deg,#8e2a9e,#2459a6);display:flex;flex-direction:column;gap:2.6cqw}
+  .mcard b{font-weight:500;font-size:5.2cqw}
+  .mcard .pill{align-self:flex-start;font-size:3.8cqw;padding:.9cqw 3cqw;border-radius:99px;background:rgba(255,255,255,.2)}
+  .mcard small{font-size:3.4cqw;opacity:.8}
+  .red{position:absolute;background:var(--red);opacity:0;animation:redIn 5s ease-in-out infinite}
+  .red span{position:absolute;font:600 9px/1 "Inter Tight";background:var(--red);color:#fff;padding:2px 4px;border-radius:2px;white-space:nowrap}
+  .red.h{height:1px}.red.v{width:1px}
+  .r1{left:0;width:6cqw;top:50%}.r1 span{left:50%;top:-14px;transform:translateX(-50%)}
+  .r2{right:0;width:6cqw;top:50%}.r2 span{left:50%;top:-14px;transform:translateX(-50%)}
+  .r3{left:30%;top:0;height:5.5cqw}.r3 span{left:5px;top:50%;transform:translateY(-50%)}
+  .r4{left:30%;bottom:0;height:5.5cqw}.r4 span{left:5px;top:50%;transform:translateY(-50%)}
+  .r2,.r4{animation-delay:.15s}
+  @keyframes redIn{0%,20%,85%,100%{opacity:0}30%,75%{opacity:1}}
+  .al{position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(45deg,rgba(242,72,34,.18) 0 3px,transparent 3px 6px);opacity:0;animation:redIn 5s ease-in-out infinite;pointer-events:none;
+    -webkit-mask:linear-gradient(#000,#000) content-box exclude,linear-gradient(#000,#000);mask:linear-gradient(#000,#000) content-box exclude,linear-gradient(#000,#000);padding:inherit}
+
+  /* 4. Mintveo EN / AR frame */
+  .mv{cursor:pointer}
+  .mv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;transition:opacity .6s}
+  .mv .ar{opacity:0}
+  .mv.rtl .ar{opacity:1}.mv.rtl .en{opacity:0}
+  .t4 .lbl .ar-l{display:none}
+  .t4.rtl .lbl .ar-l{display:inline}.t4.rtl .lbl .en-l{display:none}
+
+  /* 6. bug + design-tool comment */
+  .bug img{object-position:center}
+  .pin{position:absolute;left:84%;top:52%;width:26px;height:26px;border-radius:50% 50% 50% 0;background:var(--sel);color:#fff;
+    display:grid;place-items:center;font:700 11px/1 "Inter Tight";box-shadow:0 4px 12px rgba(0,0,0,.35);transform:translate(-50%,-100%)}
+  .bubble{position:absolute;left:52%;top:18%;max-width:72%;background:#fff;color:#111;border-radius:10px 10px 10px 2px;padding:7px 9px;
+    font:500 11px/1.3 "Inter Tight";box-shadow:0 6px 20px rgba(0,0,0,.35);animation:bub 5s ease-in-out infinite}
+  .bubble b{display:block;font-weight:700;font-size:10px;margin-bottom:2px}
+  @keyframes bub{0%,10%,90%,100%{opacity:0;transform:translateY(4px)}20%,80%{opacity:1;transform:none}}
+  .hl{position:absolute;left:3%;top:56%;width:82%;height:11%;border:2px solid var(--red);border-radius:3px}
+
+  /* 7. RAPP variables: one component, two modes */
+  .rp{position:absolute;inset:0;padding:6cqw;display:flex;gap:4cqw;font-family:"Inter Tight";transition:background .45s,color .45s;background:#f3f3f3;color:#111;cursor:pointer}
+  .rp.dark{background:#0d0d0d;color:#f2f2f2}
+  .rp-card{flex:1.6;border-radius:3cqw;padding:5cqw;background:#fff;border:1px solid #e6e6e6;display:flex;flex-direction:column;gap:2.2cqw;transition:inherit}
+  .rp.dark .rp-card{background:#1b1b1b;border-color:#2a2a2a}
+  .rp-h{display:flex;align-items:center;justify-content:space-between;gap:2cqw;font-weight:700;font-size:4.6cqw;white-space:nowrap}
+  .rp-st{font-size:3.6cqw;font-weight:600;padding:.8cqw 2.4cqw;border-radius:99px;background:#fde8e8;color:#c62828}
+  .rp.dark .rp-st{background:#3a1616;color:#ff6b6b}
+  .rp-sub{font-size:3.8cqw;opacity:.6}
+  .rp-in{font-size:4cqw;border:1px solid #d6d6d6;border-radius:2cqw;padding:2.2cqw 3cqw;transition:inherit}
+  .rp.dark .rp-in{border-color:#3a3a3a}
+  .rp-warn{font-size:3.6cqw;color:#c62828;font-weight:600}
+  .rp.dark .rp-warn{color:#ff6b6b}
+  .rp-btns{display:flex;gap:3cqw;margin-top:auto}
+  .rp-btns span{font-size:3.8cqw;font-weight:600;padding:2cqw 4cqw;border-radius:2cqw}
+  .rp-btns .p{background:#111;color:#fff}
+  .rp.dark .rp-btns .p{background:#fff;color:#111}
+  .vars{flex:1;display:flex;flex-direction:column;gap:2cqw;font-size:3.4cqw}
+  .vars .vh{font-weight:700;font-size:3.6cqw;margin-bottom:1cqw}
+  .vars span{display:flex;align-items:center;gap:2cqw;opacity:.85}
+  .vars i{width:3.4cqw;height:3.4cqw;border-radius:1cqw;border:1px solid rgba(127,127,127,.35);transition:background .45s}
+  .mode{margin-top:auto;align-self:flex-start;font-weight:600;font-size:3.6cqw;padding:1.4cqw 3cqw;border-radius:1.6cqw;background:rgba(127,127,127,.18)}
+  .v-bg{background:#fff}.rp.dark .v-bg{background:#1b1b1b}
+  .v-tx{background:#111}.rp.dark .v-tx{background:#f2f2f2}
+  .v-dg{background:#c62828}.rp.dark .v-dg{background:#ff6b6b}
+  .v-br{background:#e6e6e6}.rp.dark .v-br{background:#2a2a2a}
+
+
+  /* 8. USER STORY sticky (the hero is its own deliverable) */
+  .t8{--x:40.5%;--y:65%;--w:19%}
+  .sticky{position:relative;background:#ffd84d;color:#1a1600;border-radius:3px;padding:14px 15px 13px;
+    box-shadow:0 14px 30px rgba(0,0,0,.45),0 2px 0 rgba(0,0,0,.08) inset;transform:rotate(-1.6deg);font-size:12.5px;line-height:1.38}
+  .sticky .us{font-weight:500}
+  .sticky .us b{font-weight:700}
+  .ac{list-style:none;margin-top:9px;padding-top:8px;border-top:1px dashed rgba(26,22,0,.3);display:grid;gap:4px;font-size:11.5px}
+  .ac li{display:flex;gap:7px;align-items:flex-start;opacity:.6;transition:opacity .3s}
+  .ac li i{flex:none;width:13px;height:13px;border:1.5px solid #1a1600;border-radius:3px;margin-top:1px;display:grid;place-items:center;font:700 9px/1 "Inter Tight";font-style:normal;color:#ffd84d;transition:background .25s}
+  .ac li.ok{opacity:1}
+  .ac li.ok i{background:#1a1600}
+  .ac li.ok i:after{content:"✓"}
+  .st{position:absolute;right:10px;top:-9px;font:700 10px/1 "Inter Tight";padding:4px 7px;border-radius:99px;background:#1a1600;color:#ffd84d;transition:background .3s,color .3s}
+  .st.done{background:#14ae5c;color:#fff}
+
+  /* multiplayer cursor */
+  .cursor{position:absolute;z-index:6;left:0;top:0;pointer-events:none;animation:cur 16s cubic-bezier(.45,0,.2,1) infinite}
+  .cursor svg{display:block;width:18px;height:18px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+  .cursor span{position:absolute;left:14px;top:14px;font:600 11px/1 "Inter Tight";background:#14ae5c;color:#fff;padding:4px 7px;border-radius:0 6px 6px 6px;white-space:nowrap}
+  @keyframes cur{
+    0%{transform:translate(18vw,24vh)} 18%{transform:translate(50vw,14vh)} 34%{transform:translate(84vw,22vh)}
+    50%{transform:translate(88vw,56vh)} 66%{transform:translate(78vw,80vh)} 82%{transform:translate(18vw,80vh)} 100%{transform:translate(18vw,24vh)}}
+
+
+  /* SECTION 02: ABOUT. Same canvas, scroll reveals the statement word by word (Pete Sena home pattern) */
+  .about{height:260vh;position:relative}
+  .about-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;padding:0 6vw;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  .about-in{position:relative;max-width:1080px;width:100%;display:grid}
+  .beat1,.facts{grid-area:1/1;align-self:center}
+  .beat1{position:relative;will-change:opacity,transform}
+  .ftitle{font-size:clamp(28px,3.4vw,54px);line-height:1.05;letter-spacing:-.035em;font-weight:500;color:rgba(242,242,240,.62);margin-bottom:44px}
+  .ftitle b{font-weight:700;color:var(--ink)}
+  .dots{display:inline-flex;margin-left:.02em}
+  .dots i{font-style:normal;display:inline-block;animation:dotUp 1.4s ease-in-out infinite}
+  .dots i:nth-child(2){animation-delay:.18s}.dots i:nth-child(3){animation-delay:.36s}
+  @keyframes dotUp{0%,60%,100%{transform:none;opacity:.35}30%{transform:translateY(-.18em);opacity:1;color:#14ae5c}}
+  @media (prefers-reduced-motion:reduce){.dots i{animation:none;opacity:1}}
+  .fkick{font-size:12px;color:var(--muted);margin-bottom:14px;display:flex;gap:10px;align-items:center}
+  .fkick i{width:6px;height:6px;border-radius:50%;background:#14ae5c;box-shadow:0 0 0 4px rgba(20,174,92,.18)}
+  .kicker{font-size:12px;color:var(--muted);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+  .kicker i{width:6px;height:6px;border-radius:50%;background:#14ae5c;box-shadow:0 0 0 4px rgba(20,174,92,.18)}
+  .stmt{font-size:clamp(24px,3.3vw,52px);line-height:1.36;letter-spacing:-.03em;font-weight:500}
+  .stmt .w{opacity:.18;transition:opacity .25s linear;position:relative}
+  .stmt b.w{font-weight:700}
+  .ann{position:absolute;left:0;top:-.78em;font:600 11px/1 "Inter Tight";letter-spacing:0;white-space:nowrap;padding:3px 6px;border-radius:3px;color:#fff;
+    opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s;pointer-events:none}
+  .w.lit .ann{opacity:1;transform:none}
+  .a-sel{background:var(--sel)}.a-comp{background:var(--comp)}.a-red{background:var(--red)}.a-code{background:#2b2b2b;font-family:ui-monospace,Consolas,monospace}
+  .stmt a.w{font-weight:700;color:inherit;text-decoration:none}
+  .stmt a.w:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+  .a-green{background:#14ae5c;pointer-events:auto}
+  .a-green:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#fff;margin-right:5px;vertical-align:1px;animation:livePulse 1.6s ease-out infinite}
+  @keyframes livePulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}80%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+  .w.live:after{outline-color:#14ae5c!important}
+  .w.box:after{content:"";position:absolute;inset:-.04em -.12em;outline:1.5px solid var(--sel);opacity:0;transition:opacity .3s}
+  .w.box.lit:after{opacity:1}
+  .w.dash:after{content:"";position:absolute;inset:-.04em -.12em;border:1.5px dashed var(--comp);border-radius:4px;opacity:0;transition:opacity .3s}
+  .w.dash.lit:after{opacity:1}
+  .a-cursor{position:absolute;left:0;top:0;z-index:4;pointer-events:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .3s;opacity:0}
+  .a-cursor svg{display:block;width:18px;height:18px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+  .a-cursor span{position:absolute;left:14px;top:14px;font:600 11px/1 "Inter Tight";background:#14ae5c;color:#fff;padding:4px 7px;border-radius:0 6px 6px 6px;white-space:nowrap}
+  /* facts strip: big numbers + one ruler underneath (Dhia's pick, round 2 option 5) + "next adventure" slot */
+  .facts{margin-top:0;opacity:0;pointer-events:none;transform:translateY(24px);transition:opacity .5s,transform .5s}
+  .facts.on{opacity:1;transform:none;pointer-events:auto}
+  .fcols{display:grid;grid-template-columns:repeat(4,1fr) 1.05fr;gap:0}
+  .fc{padding-right:16px;min-width:0}
+  .fbig{font-weight:700;letter-spacing:-.05em;line-height:.92;font-size:clamp(40px,5.2vw,84px);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .fbig small{font-size:.38em;font-weight:600;letter-spacing:-.02em;color:var(--muted);margin-left:3px}
+  .fcap{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.35}
+  .fcap b{color:var(--ink);font-weight:600}
+  .ghost{position:relative;display:block;border:1.5px dashed var(--comp);border-radius:10px;padding:12px 14px 12px;margin-top:-14px;background:rgba(151,71,255,.05);transition:background .25s,border-color .25s}
+  .ghost:hover,.ghost:focus-visible{background:rgba(151,71,255,.12);border-style:solid}
+  .ghost .fbig{color:rgba(242,242,240,.35)}
+  .ghost .caret{display:inline-block;width:.06em;height:.8em;background:var(--comp);margin-left:.06em;vertical-align:-.04em;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .ghost .gtag{position:absolute;left:-1px;top:-20px;font:600 11px/1 "Inter Tight";color:var(--comp);white-space:nowrap}
+  .ghost .go2{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:600;color:var(--ink)}
+  .fruler{position:relative;height:16px;margin-top:34px;border-top:1px solid rgba(255,255,255,.35);
+    background:repeating-linear-gradient(90deg,rgba(255,255,255,.3) 0 1px,transparent 1px 10px) top/100% 6px no-repeat}
+  .ffill{position:absolute;left:0;top:-1px;height:2px;width:0;background:var(--green)}
+  .fdash{position:absolute;left:79.3%;right:0;top:-1px;height:2px;background:repeating-linear-gradient(90deg,var(--comp) 0 6px,transparent 6px 11px);opacity:0;transition:opacity .4s}
+  .fdash.on{opacity:1}
+  .ftick{position:absolute;top:-7px;width:1px;height:14px;background:var(--sel)}
+  .ftick.nx{background:var(--comp)}
+  .fstamp{position:absolute;top:14px;font:500 11px/1 ui-monospace,Consolas,monospace;color:var(--muted);white-space:nowrap}
+  .fstamp.nx{color:var(--comp)}
+  .fcur{position:absolute;top:-15px;left:0;pointer-events:none;z-index:3}
+  .fcur>span{position:absolute;left:13px;top:12px;font:600 10px/1 "Inter Tight";background:var(--green);color:#fff;padding:3px 6px;border-radius:0 5px 5px 5px;white-space:nowrap}
+  .fcur .say{position:absolute;left:13px;top:32px;font:500 11.5px/1.3 "Inter Tight";background:#fff;color:#111;padding:6px 9px;border-radius:2px 9px 9px 9px;white-space:nowrap;
+    opacity:0;transform:translateY(4px);transition:opacity .35s,transform .35s;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .fcur.park .say{opacity:1;transform:none}
+  .me{position:absolute;right:0;top:-150px;width:128px;opacity:0;transform:translateY(12px) rotate(2deg);transition:opacity .5s,transform .5s}
+  .me.on{opacity:1;transform:rotate(2deg)}
+  .me .lbl{margin-bottom:6px}
+  .me img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 30%;display:block;outline:1.5px solid var(--sel)}
+  @media (max-width:720px){
+    .about-stage{padding:0 16px}
+    .me{position:relative;top:auto;right:auto;width:96px;margin-bottom:18px}
+    .facts{margin-top:18px}
+    .ftitle{font-size:28px;margin-bottom:24px}
+    .me{display:none}
+    .w.live .ann{left:auto;right:0}
+    .stmt{font-size:21px;line-height:1.62}
+    .kicker{margin-bottom:10px}
+    .fcols{grid-template-columns:1fr 1fr;row-gap:18px}
+    .fbig{font-size:34px}.fcap{font-size:12px;margin-top:6px}
+    .ghost{grid-column:1/-1;margin-top:10px;display:flex;align-items:center;gap:14px;padding:10px 12px}
+    .ghost .fcap{margin-top:0}
+    .fruler{display:none}
+    .ann{font-size:9.5px}
+  }
+  @media (prefers-reduced-motion:reduce){.stmt .w{opacity:1}.facts,.me{opacity:1;transform:none}.a-cursor{display:none}}
+
+
+
+  /* SECTION 03: PROJECTS. One chapter per project (from the BetterOne video Dhia sent): caps headline builds,
+     the FULL screen rises in a frame, real components (rebuilt in HTML) pop in with design-tool labels. */
+  .cap{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.94}
+  .mint{color:#3ddc97}
+  .pintro{position:relative;height:140vh}
+  .pintro .pist{position:sticky;top:0;height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  .pintro .w{display:block;overflow:hidden;font-size:clamp(56px,11vw,180px)}
+  .pintro .w span{display:inline-block;transform:translateY(105%);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+  .pintro .w.on span{transform:none}
+  .pc{position:relative;height:170vh}
+  .pst{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:4vw;align-items:center;padding:0 5vw;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  .ptext{position:relative;z-index:3}
+  .pmeta{font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:18px}
+  .pmeta b{color:var(--ink);font-weight:600}
+  .pt{font-size:clamp(40px,4.8vw,84px)}
+  .pt .ln{display:block;overflow:hidden}
+  .pt .ln > span{display:inline-block;transform:translateY(105%);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+  .pt .ln.on > span{transform:none}
+  .pfade{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+  .pfade.on{opacity:1;transform:none}
+  .pdesc{margin-top:18px;font-size:clamp(15px,1.15vw,18px);line-height:1.5;color:rgba(242,242,240,.78);max-width:42ch}
+  .pdesc b{color:var(--ink);font-weight:600}
+  .pdo{list-style:none;margin-top:14px;display:grid;gap:9px;max-width:44ch}
+  .pdo li{position:relative;padding-left:24px;font-size:clamp(14px,1.05vw,16px);line-height:1.4;color:var(--ink)}
+  .pdo li:before{content:"";position:absolute;left:0;top:.28em;width:14px;height:14px;border-radius:4px;background:rgba(61,220,151,.16);
+    box-shadow:inset 0 0 0 1.5px #3ddc97}
+  .pdo li:after{content:"";position:absolute;left:4.5px;top:calc(.28em + 3px);width:4px;height:7px;border:solid #3ddc97;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .pchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .pchip{font:600 11.5px/1 "Inter Tight";padding:6px 10px;border-radius:99px;display:inline-flex;gap:6px;align-items:center;color:#fff}
+  .pchip.out{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:500}
+  .pchip.live:before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:livePulse 1.6s ease-out infinite}
+  .k-blue{background:var(--sel)}.k-green{background:#14ae5c}.k-amber{background:#c98a00}.k-purple{background:var(--comp)}.k-red{background:var(--red)}
+  .pcase{display:inline-block;margin-top:22px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1.5px solid rgba(242,242,240,.3);padding-bottom:3px}
+  .pcase:hover{border-color:var(--ink)}
+  .pvis{position:relative;z-index:2;opacity:0;transform:translateY(40px) scale(.96);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .pvis.on{opacity:1;transform:none}
+  /* browser frame: the screen is shown in full, never cropped */
+  .bframe{position:relative;border-radius:10px;overflow:hidden;background:#fff;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .bbar{height:26px;background:#1c1c1c;display:flex;align-items:center;gap:6px;padding:0 10px}
+  .bbar i{width:8px;height:8px;border-radius:50%;background:#3a3a3a}
+  .bbar span{margin-left:10px;font:500 10.5px/1 "Inter Tight";color:#8a8a8a}
+  .bscreen{position:relative}
+  .bscreen img{display:block;width:100%;height:auto}
+  .bscreen .top{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left}
+  .wipe .top{clip-path:inset(0 0 0 var(--w,100%))}
+  .wline{position:absolute;top:0;bottom:0;left:var(--w,100%);width:2px;background:#3ddc97;box-shadow:0 0 12px #3ddc97}
+  .wtag{position:absolute;top:10px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.8);color:#fff}
+  .fadeL .top{opacity:var(--o,0);transition:opacity .5s}
+
+  /* ZUMConnect: inherited portal first (grey, red label), then it shrinks to a corner thumbnail and the redesign takes over */
+  .zstack{position:relative}
+  .zstack .inh{position:absolute;left:0;top:0;width:100%;z-index:3;transform-origin:left bottom;transition:width .8s cubic-bezier(.2,.8,.2,1),left .8s cubic-bezier(.2,.8,.2,1),top .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+  .zstack .inh img{display:block;width:100%;height:auto;filter:grayscale(1) contrast(.92) brightness(.95);border-radius:8px;border:2px solid #e5484d;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+  .ztitle{font:600 clamp(18px,1.7vw,26px)/1.1 "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+  .ztitle b{font-weight:700}
+  .zt-before{position:absolute;left:0;bottom:calc(100% + 14px);transition:font-size .6s,bottom .6s}
+  .zt-before b{color:#ff6b5e}
+  .zt-after{position:absolute;left:0;bottom:calc(100% + 14px);opacity:0;transform:translateY(8px);transition:opacity .5s .2s,transform .5s .2s}
+  .zt-after b{color:#3ddc97}
+  .zstack.swap .zt-before{font-size:12px;bottom:calc(100% + 8px)}
+  .zstack.swap .zt-after{opacity:1;transform:none}
+  .zstack .inh:after{content:"Not my design";position:absolute;right:12px;bottom:12px;font:700 11px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:#e5484d;color:#fff}
+  .zstack .zmain{opacity:0;transform:translateY(30px) scale(.97);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .zstack .zarrow{position:absolute;z-index:6;left:26%;bottom:-17%;display:flex;align-items:flex-end;gap:10px;font:700 clamp(18px,1.6vw,24px)/1 "Inter Tight";letter-spacing:-.02em;color:#3ddc97;opacity:0;transition:opacity .4s .5s;white-space:nowrap}
+  .zstack.swap .inh{width:32%;left:-7%;top:70%;transform:rotate(-4deg)}
+  .zstack.swap .inh:after{display:none}
+  .zstack.swap .zmain{opacity:1;transform:none}
+  .zstack.swap .zarrow{opacity:1}
+  @media (max-width:860px){.zstack.swap .inh{width:38%;left:-2%;top:78%}.zstack .zarrow{left:40%;bottom:-16%}}
+  /* clickable language switch (Mintveo) */
+  .ltog{position:relative;display:flex;padding:4px;border-radius:99px!important;background:#f1f1f1;width:150px}
+  .lthumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .ltog.ar .lthumb{transform:translateX(100%)}
+  .lt{position:relative;z-index:1;flex:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight",sans-serif;padding:9px 0;border-radius:99px;color:#666;transition:color .25s}
+  .lt.on{color:#fff}
+  .lt:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .lt:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+  .lhint{position:absolute;left:calc(100% + 14px);top:50%;transform:translateY(-35%);display:flex;align-items:center;gap:6px;font:600 11.5px/1 "Inter Tight";color:#3ddc97;white-space:nowrap}
+  .lhint svg{animation:tapHint 1.4s ease-in-out infinite}
+  @keyframes tapHint{0%,100%{transform:translate(0,0)}50%{transform:translate(-3px,-3px)}}
+  .ltog:not(.used){box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:ringHint 1.8s ease-out infinite}
+  @keyframes ringHint{0%{box-shadow:0 0 0 0 rgba(61,220,151,.55)}80%,100%{box-shadow:0 0 0 12px rgba(61,220,151,0)}}
+  .ltog.used + .lhint{opacity:0;transition:opacity .3s}
+  /* Zentry mosaic: 16 real screens from both apps, columns drift in opposite directions with scroll */
+  .zmos{position:relative;aspect-ratio:16/10.5;border-radius:14px;overflow:hidden;background:linear-gradient(120deg,#7a1c8c,#1c4f8f);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .zgrid{position:absolute;left:50%;top:50%;width:106%;display:grid;grid-template-columns:repeat(4,1fr);gap:3.2%;transform:translate(-50%,-50%) rotate(-10deg)}
+  .zcol{display:flex;flex-direction:column;gap:16px;will-change:transform;transition:transform .2s linear}
+  .zcol img{display:block;width:100%;height:auto;border-radius:18px;border:4px solid #111;box-shadow:0 16px 34px rgba(0,0,0,.35)}
+  .zlab{position:absolute;left:14px;top:14px;z-index:2;font:700 11.5px/1 "Inter Tight";padding:6px 10px;border-radius:99px;background:rgba(10,10,10,.72);color:#fff}
+  .zlab.z2{left:auto;right:14px}
+  /* Mintveo: one company, two projects (tabs + scroll) */
+  .pc.pc-long{height:220vh}
+  .plinks{display:flex;gap:20px;flex-wrap:wrap}
+  .mtabs{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:#1b1b1b;border:1px solid var(--line);margin-bottom:14px}
+  .mt{border:0;background:none;color:var(--muted);font:600 13px/1 "Inter Tight",sans-serif;padding:10px 15px;border-radius:99px;cursor:pointer;transition:background .25s,color .25s}
+  .mt.on{background:#f2f2f0;color:#111}
+  .mt:not(.on):hover{color:var(--ink);background:rgba(255,255,255,.07)}
+  .mt:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+  .mvstack{display:grid}
+  .mpane{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;pointer-events:none}
+  .mpane.on{opacity:1;transform:none;pointer-events:auto}
+  /* RAPP brand board */
+  .rboard{display:grid;gap:10px}
+  .rtile{position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+  .rtile img{display:block;width:100%;height:auto}
+  .rlogo{background:#fff;padding:3% 18%}
+  .rroles{background:#f3f3f3}
+  .rt{position:absolute;left:10px;top:10px;z-index:2;font:700 11px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.75);color:#fff}
+  .tokens{display:grid;grid-template-columns:repeat(5,auto);gap:10px;padding:10px 12px}
+  .tokens span{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;color:#555}
+  .tokens i{width:26px;height:26px;border-radius:7px;display:block}
+
+  /* v3: scroll only moves case to case; everything inside a case auto-plays. Visuals float loose, no boxes. */
+  .pintro{height:auto}
+  .pintro .pist{position:relative;height:100vh}
+  .pc,.pc.pc-long{height:auto}
+  .pst{position:relative;height:auto;min-height:100vh;padding:12vh 5vw}
+  .pvis{perspective:1600px}
+  .bbar{display:none}
+  .bframe{border:0;background:transparent;border-radius:10px;box-shadow:0 34px 90px rgba(0,0,0,.6);transform:rotateY(-6deg) rotateX(3deg)}
+  .bframe .bscreen{border-radius:10px;overflow:hidden}
+  .pvis.on .bframe,.pvis.on .rroles{animation:floaty 7s ease-in-out infinite}
+  @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -10px}}
+  .comp.on{animation:bob 5.5s ease-in-out infinite}
+  .comp.on:nth-of-type(2n){animation-duration:6.5s;animation-delay:-2s}
+  @keyframes bob{0%,100%{translate:0 0}50%{translate:0 -7px}}
+  /* Zentry: no container, screens drift on their own */
+  .zmos{background:none!important;box-shadow:none!important;border-radius:0!important;
+    -webkit-mask-image:linear-gradient(to bottom,transparent,#000 13%,#000 87%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 13%,#000 87%,transparent)}
+  .zcol{transition:none!important;animation:zup 46s linear infinite}
+  .zcol:nth-child(2n){animation-name:zdown;animation-duration:52s}
+  @keyframes zup{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+  @keyframes zdown{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+  .pc:not(.live) .zcol{animation-play-state:paused}
+  .pc[data-k=zn] .pvis{max-width:100%;overflow:visible}
+  .zmos{overflow:hidden;contain:paint;max-width:100%}
+  .pc[data-k=zn] .zmos{max-height:calc(100vh - 210px)}
+  /* RAPP: logo straight on the canvas, colour roles floating */
+  .rlogo{background:transparent!important;border:0!important;box-shadow:none!important;padding:2% 14%!important}
+  .rlogo img{width:100%;height:auto}
+  .rlogo .rt,.rroles .rt{display:none}
+  .rroles{border:0!important;border-radius:10px;box-shadow:0 34px 90px rgba(0,0,0,.6)}
+  @media (prefers-reduced-motion:reduce){.pvis.on .bframe,.pvis.on .rroles,.comp.on,.zcol{animation:none!important}}
+  /* phones (Zentry) */
+  .phones{display:flex;justify-content:center;align-items:flex-end;gap:5%;padding:6% 4% 0;border-radius:14px;background:linear-gradient(120deg,#7a1c8c,#1c4f8f);overflow:hidden;aspect-ratio:16/10.5;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .phone{width:31%;border:6px solid #111;border-bottom:0;border-radius:26px 26px 0 0;overflow:hidden;background:#111}
+  .phone img{display:block;width:100%;height:auto}
+  .phone:nth-child(2){transform:translateY(8%)}
+  /* components popping in with labels */
+  .comp{position:absolute;z-index:4;opacity:0;transform:translateY(14px) scale(.94);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1)}
+  .comp.on{opacity:1;transform:none}
+  .clab{position:absolute;left:0;top:-22px;display:inline-flex;align-items:center;gap:5px;font:600 10.5px/1 "Inter Tight";padding:4px 7px;border-radius:4px;color:#111;white-space:nowrap}
+  .clab:before{content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid currentColor;transform:rotate(-30deg)}
+  .cy{background:#ffd84d}.cb{background:#8fc3ff}.cp{background:#c8a6ff}.cg{background:#7be0b0}.cr{background:#ff9b8a}
+  .ccard{background:#fff;color:#111;border-radius:12px;padding:14px 16px;box-shadow:0 18px 44px rgba(0,0,0,.45);font-family:"Inter Tight";outline:1.5px solid var(--sel);outline-offset:3px}
+  .ccard small{display:block;font-size:11px;color:#777}
+  .ccard .bigv{font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:4px}
+  .ccard .bigv em{font-style:normal;font-size:12px;font-weight:600;color:#555;margin-left:4px;letter-spacing:0}
+  .ccard .up{font-size:11px;color:#1a9e6e;margin-top:4px}
+  .segbar{display:flex;height:7px;border-radius:4px;overflow:hidden;margin-top:10px}
+  .segbar i{display:block;height:100%}
+  .zbtn{margin-top:10px;background:#5cc6e2;border-radius:8px;text-align:center;font:600 12px/30px Poppins,"Inter Tight",sans-serif;color:#111}
+  .mcard2{width:250px;border-radius:14px;padding:14px 16px;color:#fff;font-family:Roboto,"Inter Tight",sans-serif;background:linear-gradient(120deg,#8e2a9e,#2459a6);box-shadow:0 18px 44px rgba(0,0,0,.45);outline:1.5px solid var(--sel);outline-offset:3px}
+  .mcard2 b{display:block;font-weight:500;font-size:15px}
+  .mcard2 span{display:inline-block;margin:7px 0;font-size:11px;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.2)}
+  .mcard2 small{display:block;font-size:11px;opacity:.8}
+  .stset{display:flex;flex-direction:column;gap:6px;border:1.5px dashed var(--comp);border-radius:10px;padding:12px;background:rgba(20,20,20,.9)}
+  .stset i{font-style:normal;font:600 11px/1 "Inter Tight";padding:5px 9px;border-radius:99px;align-self:flex-start}
+  .rrow{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;width:300px}
+  .rrow b{font-size:13.5px}
+  .rrow .nx{grid-row:span 2;font-size:11px;font-weight:600;border:1px solid #222;border-radius:6px;padding:6px 8px}
+  .rrow .pg{display:flex;gap:3px}.rrow .pg i{height:4px;width:28px;border-radius:2px;background:#111}.rrow .pg i.r{background:#e5484d}.rrow .pg i.o{background:#ddd}
+  .rrow .d{grid-column:1/-1;font-size:11px;color:#c62828;font-weight:600}
+  /* case list */
+  .clist{position:relative;padding:18vh 5vw 26vh;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  .clist h2{font-size:clamp(30px,3.6vw,58px);line-height:1.05;letter-spacing:-.035em;font-weight:500;color:rgba(242,242,240,.62);margin-bottom:40px}
+  .clist h2 b{font-weight:700;color:var(--ink)}
+  .crow{display:grid;grid-template-columns:64px minmax(0,1.1fr) minmax(0,1.6fr) auto 40px;gap:24px;align-items:center;padding:24px 4px;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;position:relative;transition:background .25s,padding .25s}
+  .crow:last-child{border-bottom:1px solid var(--line)}
+  .crow:hover,.crow:focus-visible{background:rgba(255,255,255,.04);padding-left:14px}
+  .crow .n{font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted)}
+  .crow .nm{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(26px,2.6vw,40px);line-height:1}
+  .crow .ds{font-size:14.5px;color:rgba(242,242,240,.72);line-height:1.45}
+  .crow .tg{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .crow .ar{font-size:22px;color:var(--muted);transition:transform .25s,color .25s;text-align:right}
+  .crow:hover .ar{transform:translate(4px,-4px);color:var(--ink)}
+  .cprev{position:fixed;z-index:15;left:0;top:0;width:300px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;pointer-events:none;opacity:0;transform:scale(.9);transition:opacity .2s,transform .2s;box-shadow:0 20px 50px rgba(0,0,0,.5);background:#fff center/cover no-repeat}
+  .cprev.on{opacity:1;transform:scale(1)}
+  @media (max-width:860px){
+    .pc{height:auto}
+    .pst{position:relative;height:auto;grid-template-columns:1fr;gap:34px;padding:90px 16px 70px}
+    .pt{font-size:46px}
+    .comp{transform-origin:left top}
+    .comp.on{transform:scale(.8)}
+    .comp.hide-m{display:none}
+    .crow{grid-template-columns:40px 1fr 28px;gap:10px 14px;padding:20px 2px}
+    .crow .ds,.crow .tg{grid-column:2/3}
+    .crow .tg{justify-content:flex-start}
+    .crow .ar{grid-row:1;grid-column:3}
+    .cprev{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){.pt .ln > span,.pintro .w span{transform:none}.pfade,.pvis,.comp{opacity:1;transform:none}}
+
+  /* DOCK */
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;
+    display:flex;align-items:center;gap:28px;height:52px;padding:0 10px 0 22px;
+    border-radius:999px;background:var(--glass);border:1px solid var(--line);
+    -webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);white-space:nowrap}
+  .dock .name{font-size:19px;font-weight:500;letter-spacing:-.02em}
+  .dock nav{display:flex;align-items:center;gap:20px}
+  .dock nav a{font-size:15px;color:var(--muted);transition:color .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink)}
+  .dock .cv{height:34px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:500}
+  .dock .cv:hover{opacity:.85}
+
+  /* hover states for everything clickable */
+  .dock .name{transition:color .2s}.dock .name:hover{color:#3ddc97}
+  .dock .cv{transition:background .2s,transform .2s,opacity .2s}.dock .cv:hover{background:#3ddc97;opacity:1;transform:translateY(-1px)}
+  .src a:hover{color:#3ddc97}
+  .cap a:hover{color:var(--ink)}
+  .pcase{transition:border-color .2s,color .2s}.pcase:hover{color:#3ddc97;border-color:#3ddc97}
+  .crow .nm{transition:color .25s}.crow:hover .nm{color:#3ddc97}
+  .t1 .frame,.t2 .frame,.t6 .frame,.t5 a.frame{transition:transform .3s}
+  .t5 a.frame:hover,.t6 a.frame:hover{transform:scale(1.02)}
+  .ghost .go2{transition:color .2s}.ghost:hover .go2{color:#3ddc97}
+  .mt,.lt{transition:background .25s,color .25s}
+  a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+  .next{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 16px 140px;color:var(--muted);font-size:15px;line-height:1.6;border-top:1px solid var(--line)}
+  .next b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:6px}
+  .src{position:fixed;top:14px;left:14px;z-index:30;font-size:12px;color:var(--muted);
+    background:rgba(12,12,12,.7);border:1px solid var(--line);border-radius:999px;padding:6px 12px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .src a{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+
+  /* PHONE */
+  @media (max-width:720px){
+    .t1{--x:6%;--y:9%;--w:54%}
+    .t2{--x:68%;--y:9%;--w:26%}
+    .t3{--x:40%;--y:27%;--w:56%}
+    .t4{--x:5%;--y:65%;--w:44%}
+    .t6{--x:58%;--y:64%;--w:37%}
+    .t5,.t7,.t4{display:none}
+    .t8{--x:4%;--y:63%;--w:52%}
+    .sticky{font-size:11px;padding:11px 12px 10px}
+    .ac{font-size:10px}
+    .lbl{font-size:10px;margin-bottom:5px}
+    .lbl a{display:none}
+    .size,.prop{display:none}
+    .cursor{display:none}
+    .dock{gap:14px;padding:0 6px 0 16px;height:48px;bottom:14px}
+    .dock .name{font-size:16px}
+    .dock nav{gap:12px}
+    .dock nav a{font-size:14px}
+    .dock .cv{height:32px;padding:0 12px}
+    .src{font-size:11px}
+    .bubble{font-size:9.5px;padding:5px 7px;left:14%;top:12%;max-width:82%}
+    .t3{--y:29%}
+  }
+  @media (max-width:340px){ .dock .name{display:none} .dock{padding-left:14px} }
+  @media (prefers-reduced-motion:reduce){
+    .tile{opacity:1!important;animation:none!important}
+    .headline .l2{opacity:1;transform:none}
+    .pl-grid,.pl-wire,.pl-ui,.red,.al,.bubble,.cursor{animation:none!important}
+    .pl-grid{transform:translateZ(-34px)}.pl-ui{transform:translateZ(34px)}.pl-wire,.red,.bubble{opacity:1}
+    .cursor{display:none}
+  }
+</style>
+<style>html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}</style>
+<style id="dock-fix">
+  /* dock: one height, one centre line, even gaps (30 Nov) */
+  .dock{display:flex;align-items:center;gap:18px;height:56px;padding:0 10px 0 24px;background:rgba(18,18,18,.84);border-color:rgba(255,255,255,.12)}
+  .dock .name{display:inline-flex;align-items:center;height:36px;font-size:18px;line-height:1;font-weight:600}
+  .dock nav{display:flex;align-items:center;gap:4px}
+  .dock nav a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:15px;line-height:1;color:var(--muted);text-decoration:none;transition:color .2s,background .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+  .dock nav a.here{color:var(--ink);background:rgba(255,255,255,.1)}
+  .dock nav a.cv{height:36px;padding:0 18px;margin-left:6px;background:var(--ink);color:var(--bg)!important;font-weight:600}
+  .dock nav a.cv:hover,.dock nav a.cv.here{background:#3ddc97;color:#06140d!important}
+  .dock nav a.cv.here{box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+  @media (max-width:720px){
+    .dock{gap:8px;height:50px;padding:0 6px 0 16px}
+    .dock .name{font-size:15px;height:32px}
+    .dock nav{gap:0}
+    .dock nav a{height:32px;padding:0 10px;font-size:13.5px}
+    .dock nav a.cv{height:32px;padding:0 13px;margin-left:4px}
+  }
+  @media (max-width:360px){.dock .name{display:none}.dock{padding-left:8px}}
+</style>
+<style id="short-home">
+  /* shorter home (30 Nov) */
+  .hero{height:150vh}
+  .about{height:190vh}
+  /* About starts under the hero, so the hero fades out over it: no blank screen between them */
+  .hero{z-index:2}
+  .about{margin-top:-100vh;z-index:1}
+  .hero .stage{background-color:var(--bg)}
+  .pintro .pist{height:62vh}
+  .pst{min-height:0;padding:8vh 5vw 15vh;overflow:visible}
+  .pc{overflow-x:clip}
+  .clist{padding:10vh 5vw 14vh}
+  .next{min-height:44vh;padding:60px 16px 120px}
+  @media (max-width:900px){.hero{height:135vh}.about{height:170vh}.pintro .pist{height:48vh}.pst{padding:56px 16px 48px}}
+</style>
+<style id="endcta">
+  .endcta{padding:16vh 5vw 22vh;text-align:center;border-top:1px solid var(--line);background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  .ek{font:700 13px/1 "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--comp, #9747ff)}
+  .et{font-size:clamp(64px,10vw,150px);line-height:.9;margin-top:14px}
+  .emailbig{display:inline-block;margin-top:26px;font:600 clamp(22px,3vw,40px)/1.1 "Inter Tight";color:var(--ink);text-decoration:none;border-bottom:2px solid rgba(255,255,255,.18);padding-bottom:6px;transition:color .2s,border-color .2s}
+  .emailbig:hover{color:#3ddc97;border-color:#3ddc97}
+  .ebtns{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .eb{display:inline-flex;align-items:center;gap:9px;padding:14px 20px;border-radius:99px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font:700 15.5px/1 "Inter Tight";transition:border-color .2s,color .2s,transform .2s,filter .2s}
+  .eb:hover{border-color:#3ddc97;color:#3ddc97;transform:translateY(-2px)}
+  .eb.p{background:#3ddc97;border-color:#3ddc97;color:#06140d}.eb.p:hover{color:#06140d;filter:brightness(1.07)}
+  .efoot{margin-top:22px;font-size:14.5px;color:var(--muted)}
+  @media (max-width:900px){.endcta{padding:12vh 16px 18vh}}
+</style>
+<style id="title-fix">
+  /* titles sized to stay on their intended lines (30 Nov) */
+  .pt{font-size:clamp(34px,3.8vw,64px)}
+  .pintro .w{font-size:clamp(44px,8.4vw,140px)}
+  .clist h2,.clist .cap{text-wrap:balance}
+  @media (max-width:900px){.pt{font-size:34px}}
+</style>
+<style id="a11y-fix">
+  .pchip,.lbl b,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i,.stat,.legend li{font-size:max(12px,1em)}
+  .pchip,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i{font-size:12px}
+  .skip{position:fixed;left:16px;top:-60px;z-index:100;padding:12px 16px;border-radius:10px;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight",sans-serif;text-decoration:none;transition:top .2s}
+  .skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://dhiabeldi.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhia Beldi">
+<meta property="og:title" content="Mohamed Dhia Beldi · Product Designer">
+<meta property="og:description" content="Product designer for B2B software. Only designer on ZUMConnect, Mintveo, Zentry and RAPP Frontline: products, design systems, and prototypes in code.">
+<meta property="og:url" content="https://dhiabeldi.github.io/">
+<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mohamed Dhia Beldi · Product Designer">
+<meta name="twitter:description" content="Product designer for B2B software. Only designer on ZUMConnect, Mintveo, Zentry and RAPP Frontline: products, design systems, and prototypes in code.">
+<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta name="theme-color" content="#0c0c0c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dock" aria-label="Main">
+  <a class="name" href="index.html">Dhia Beldi</a>
+  <nav>
+    <a href="projects.html">Work</a>
     <a href="about.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="projects.html">Projects</a>
     <a href="contact.html">Contact</a>
-    <a class="nav-talk" href="contact.html#talk" data-talk="hire">Let's talk</a>
+    <a class="cv" href="cv.html">CV</a>
   </nav>
-  <div class="nav-right">
-    <a class="nav-cv" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf" download>Download CV</a>
-    <a href="contact.html#talk" class="btn white sm" data-talk="hire">Let's talk <span class="arc">↗</span></a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
-  </div>
-</div></header>
+</header>
 
-<main id="main" class="calm">
-<!-- 19 Oct 2026, option E (annotated work): one line, three cases, decisions pinned on the real screens.
-     The old hero (hero-ring.js, hero-tex.js, hero-ring.css, matter.js, gsap, three.js) is no longer loaded here; the files stay. -->
-<!-- 21 Oct 2026, option B (Stephanie Duchemin notes): who I am on the left, what I do as a product designer on the right. -->
-<section class="he-intro wrap hx-b">
-  <div class="hx-left">
-    <div class="hx-hi"><img class="hx-photo" src="assets/hero/dhia-400.jpg" alt="Mohamed Dhia Beldi" width="400" height="400"><div><b>Mohamed Dhia Beldi</b>Product Designer · Tunis</div></div>
-    <h1 id="rh-h1">Product designer for B2B software.</h1>
-    <p class="he-lede">I design business tools people use every day. I am the only designer on three products: an ordering portal that is live with 2 client companies, two mobile apps, and an analytics platform. I take each one from first idea to final screen.</p>
-    <div class="c-btns">
-    <a class="c-btn pri" href="mailto:dhiabeldi@gmail.com">Email me</a>
-    <a class="c-btn" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf">CV (PDF)</a>
-    <a class="c-btn" href="https://www.linkedin.com/in/mohamed-dhia-beldi" rel="noopener">LinkedIn</a>
-  </div>
-  </div>
-  <aside class="hx-card ba" aria-label="ZUMConnect, before and after">
-    <div class="ba-frame" style="--p:50%">
-      <img src="assets/case-zumconnect/zc-after-dashboard.webp" alt="After: the account home I designed, with order counts, shipments and sales orders" width="1440" height="682">
-      <img class="ba-before" src="assets/case-zumconnect/zc-before-dashboard-1440.webp" alt="Before: the template portal I inherited" width="1440" height="682">
-      <span class="ba-tag l">Before</span><span class="ba-tag r">After</span>
-      <span class="ba-handle" aria-hidden="true"></span>
-      <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
-    </div>
-    <p class="ba-cap"><b>ZUMConnect.</b> The template I inherited, and the portal buyers use now. <a href="case-zumconnect.html">See how</a></p>
-  </aside>
-  <div class="hx-meta2"><ul class="pf-strip">
-    <li><a class="pf-card" href="case-zumconnect.html"><b>Live on Infor’s official marketplace</b><span>ZUMConnect, used by 2 client companies</span></a></li>
-    <li><a class="pf-card" href="https://apps.apple.com/us/app/zumzentry/id6754552392" rel="noopener"><b>On the App Store and Google Play</b><span>Zentry, 2 apps, in testing with users</span></a><a class="pf-sub" href="https://play.google.com/store/apps/details?id=com.zum.zentry" rel="noopener">Google Play</a></li>
-    <li><a class="pf-card" href="case-mintveo.html"><b>100+ screens designed alone</b><span>Mintveo analytics platform (English and Arabic)</span></a></li>
-    <li><b>Tunis</b><span>Open to relocation and remote</span></li>
-  </ul></div>
-</section>
 
-<section class="wrap he-skills" aria-label="Experience, tools and process">
-  <div class="hk-col">
-    <h2 class="hk-h">Experience</h2>
-    <p>In design since 2019: UI/UX intern, then graphic designer. Product designer since 2024.</p>
-  </div>
-  <div class="hk-col">
-    <h2 class="hk-h">Tools</h2>
-    <ul class="hk-tags"><li>Figma</li><li>FigJam and Miro</li><li>Claude Code</li><li>Jira</li><li>Adobe (Ps, Ai, Ae, Pr)</li><li>HTML and CSS</li></ul>
-  </div>
-  <div class="hk-col">
-    <h2 class="hk-h">How I work</h2>
-    <ol class="hk-steps"><li><b>Understand the need.</b> I start with the product owner and the business analyst: the business rule, and what the user came to do.</li><li><b>Map every case.</b> I draw the full flow, including what the screen shows when there is no data or something fails.</li><li><b>Design with shared parts.</b> I build every screen from one library of components, so the product stays consistent.</li><li><b>Check the release.</b> I review what the developers built against the design before it goes live.</li></ol>
-  </div>
-</section>
 
-<div class="wrap" id="work">
-  <!-- 4 Nov 2026: one lead case, the others as compact cards (peer feedback: the home page showed too much project detail;
-       Sarah Doody: one strong case study beats two average ones). ZUMConnect leads because it scored highest across
-       5 lenses (options/lead-case-20261104/lead-case-review.md) and is the one live, sold and used by real clients. -->
-  <article class="he-case he-lead" aria-labelledby="lead-h">
-    <div>
-      <p class="he-lab">Lead case study</p>
-      <p class="c-kick"><span>ZUM-IT · B2B ordering portal</span><span class="c-status live">Live on the Infor LN Marketplace</span></p>
-      <h2 id="lead-h"><a href="case-zumconnect.html">ZUMConnect: one ordering portal for every client</a></h2>
-      <p class="he-sub">A website where business customers place and track orders, connected to the company’s main business software (ERP). I redesigned it while it stayed live.</p>
-      <p class="he-one">The old portal showed raw system data on every page. <b>I reviewed 12 sections in writing, then rebuilt it one part at a time, so sales never stopped.</b></p>
-    </div>
-    <div class="he-body">
-      <div class="he-stage"><div class="he-frame">
-        <img src="assets/case-zumconnect/zc-orders-crop.webp" alt="ZUMConnect account view: order counts, baskets on the left and the sales orders table with a status column" width="1176" height="674" loading="lazy">
-      </div></div>
-      <div>
-        <ul class="hk-steps he-did">
-          <li><b>One product, set up per client.</b> Each feature is built once, and every client turns on only the ones it needs.</li>
-          <li><b>A shared design system.</b> A new client gets its own colours, logo and chosen features, not a new design.</li>
-          <li><b>A review loop with developers.</b> I walk them through the design, they build it, and I check the result before release.</li>
-        </ul>
-        <div class="wk-facts he-facts"><span><small>Clients</small>2, on one build</span><span><small>Active users</small>30+</span><span><small>New client set up in</small>About 4 working sessions</span><span><small>Team</small>Only designer, with 4+ developers</span></div>
-        <a class="c-btn pri he-go" href="case-zumconnect.html">Read the ZUMConnect case</a>
+<section class="hero" aria-label="Intro" id="main">
+  <div class="stage">
+
+    <!-- 1. Screen split into technical layers -->
+    <div class="tile t1" style="--d:.05s">
+      <div class="lbl"><span><b>ZUMConnect</b> / Dashboard · layers</span><a href="case-zumconnect.html">Case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+      <div class="frame layers" aria-label="ZUMConnect dashboard split into grid, component and content layers">
+        <div class="stack">
+          <div class="pl pl-grid"><span class="tag">Grid · 12 col</span></div>
+          <div class="pl pl-wire">
+            <i style="left:0;top:0;width:13%;height:100%"></i>
+            <i style="left:15%;top:2%;width:83%;height:8%"></i>
+            <i style="left:15%;top:14%;width:57%;height:34%"></i>
+            <i style="left:74%;top:14%;width:24%;height:34%"></i>
+            <i style="left:15%;top:52%;width:18%;height:16%"></i>
+            <i style="left:34.5%;top:52%;width:18%;height:16%"></i>
+            <i style="left:54%;top:52%;width:18%;height:16%"></i>
+            <i style="left:15%;top:72%;width:83%;height:26%"></i>
+            <span class="tag">Components</span>
+          </div>
+          <div class="pl pl-ui"><span class="tag">Screen</span></div>
+        </div>
       </div>
     </div>
-  </article>
 
-  <section class="he-more" aria-labelledby="more-h">
-    <h2 class="he-lab" id="more-h">More case studies</h2>
-    <div class="cc-grid">
-      <a class="cc" id="zentry" href="case-zentry.html">
-        <div class="cc-th ph" aria-hidden="true"><img src="assets/case-zentry/zn-home-crop.webp" alt="" width="660" height="1230" loading="lazy"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="" width="660" height="1428" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">ZUM-IT · visitor access</p>
-          <h3 class="cc-t">Zentry: visitor access apps for iOS and Android</h3>
-          <p class="cc-p"><em>A pass that knows its time.</em> Two apps, one for visitors and one for building staff. I designed both alone, from zero.</p>
-          <span class="cc-st live">App Store and Google Play · in testing</span>
+    <!-- 2. Component set with variants -->
+    <div class="tile t2" style="--d:.15s">
+      <div class="lbl comp"><span><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 8.5 12 5 8.5 8.5 12 12z"/><path d="M15.5 15.5 12 12l-3.5 3.5L12 19z"/><path d="M8.5 8.5 5 12l3.5 3.5L12 12z"/><path d="M15.5 8.5 12 12l3.5 3.5L19 12z"/></svg> Status</b> · 5 variants</span></div>
+      <div class="frame">
+        <div class="cset" id="cset">
+          <span class="var" data-v="Ready" style="background:#e6f6ee;color:#13734a"><i style="background:#22a06b"></i>Ready</span>
+          <span class="var" data-v="Waiting" style="background:#fff4df;color:#8a5a00"><i style="background:#f5a524"></i>Waiting</span>
+          <span class="var on" data-v="Blocked" style="background:#fde8e8;color:#c62828"><i style="background:#e5484d"></i>Blocked</span>
+          <span class="var" data-v="In progress" style="background:#e6efff;color:#1d4fd8"><i style="background:#3b82f6"></i>In progress</span>
+          <span class="var" data-v="Draft" style="background:#efefef;color:#555"><i style="background:#999"></i>Draft</span>
         </div>
-      </a>
-      <a class="cc" id="mintveo" href="case-mintveo.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-mintveo/mv-app-06-insights-overview.webp" alt="" width="1600" height="1000" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Mintveo · marketing analytics</p>
-          <h3 class="cc-t">Mintveo: marketing analytics platform</h3>
-          <p class="cc-p"><em>Decided for the analyst.</em> It shows marketers which channels bring sales and what to do next. I designed the brand, the design system and 100+ screens.</p>
-          <span class="cc-st">Pre-launch · sole designer</span>
+        <div class="prop">State = <b id="propV">Blocked</b></div>
+      </div>
+    </div>
+
+    <!-- 3. Component with redlines -->
+    <div class="tile t3" style="--d:.25s">
+      <div class="lbl comp"><span><b><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 8.5 12 5 8.5 8.5 12 12z"/><path d="M15.5 15.5 12 12l-3.5 3.5L12 19z"/><path d="M8.5 8.5 5 12l3.5 3.5L12 12z"/><path d="M15.5 8.5 12 12l3.5 3.5L19 12z"/></svg> Card / Meeting</b> · Zentry</span><a href="case-zentry.html" style="color:var(--muted)">Case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+      <div class="frame">
+        <div class="rl">
+          <div class="mcard sel">
+            <span class="al"></span>
+            <b>Strategic Alignment Session</b><span class="pill">Active</span><small>Nov 21, 10:00 · valid 09:45 to 10:15</small>
+            <span class="red h r1"><span>20</span></span><span class="red h r2"><span>20</span></span>
+            <span class="red v r3"><span>18</span></span><span class="red v r4"><span>18</span></span>
+            <span class="size">Fill × Hug · Auto layout</span>
+          </div>
         </div>
-      </a>
-      <a class="cc" id="campaign-enhancer" href="case-campaign-enhancer.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-campaign-enhancer/ce-04-overview.webp" alt="" width="1600" height="1000" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Mintveo · attribution</p>
-          <h3 class="cc-t">Campaign Enhancer: which ad really made the sale</h3>
-          <p class="cc-p"><em>Locked until it’s true.</em> It counts each order once, then suggests where to move the budget. Ten versions, built as a working prototype.</p>
-          <span class="cc-st">Working prototype</span>
-        </div>
-      </a>
-      <a class="cc" id="rapp" href="case-rapp.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-rapp/rapp-05-recon-board.webp" alt="" width="1600" height="1040" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Freelance · dealership service platform</p>
-          <h3 class="cc-t">RAPP Frontline: brand and design system for car dealerships</h3>
-          <p class="cc-p"><em>Colour named by its job.</em> Logo, brand guidelines and 50 ready-made screen parts in 3 weeks, in light and dark mode.</p>
-          <span class="cc-st">Design system in review</span>
-        </div>
+      </div>
+    </div>
+
+    <!-- 4. Mintveo EN / AR -->
+    <div class="tile t4" id="t4" style="--d:.35s">
+      <div class="lbl"><span><b>Mintveo</b> / <span class="en-l">Overview · EN</span><span class="ar-l">Overview · AR, RTL</span></span></div>
+      <div class="frame box sel mv" id="mv" role="button" tabindex="0" aria-label="Switch English and Arabic">
+        <img class="en" src="assets/case-mintveo/tr-02-overview.webp" alt="Mintveo overview in English">
+        <img class="ar" src="assets/case-mintveo/tr-07-overview-ar.webp" alt="Mintveo overview in Arabic, right to left">
+      </div>
+    </div>
+
+    <!-- 5. Prototype -->
+    <div class="tile t5" style="--d:.45s">
+      <div class="lbl"><span><b>Campaign Enhancer</b> / Prototype <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span></div>
+      <a class="frame box" href="case-mintveo.html" aria-label="Campaign Enhancer case">
+        <video src="assets/case-campaign-enhancer/ce-promo-15s.mp4" poster="assets/case-campaign-enhancer/ce-promo-15s-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
       </a>
     </div>
-  </section>
 
-  <p class="he-also">See <a href="projects.html">all projects</a> and <a href="screens.html">every screen</a>.</p>
-</div>
-</main>
-<footer class="footer"><div class="wrap footer-in">
-  <span>© 2026 Mohamed Dhia Beldi · Product Designer</span>
-  <span><a href="mailto:dhiabeldi@gmail.com">dhiabeldi@gmail.com</a> · <a href="tel:+21651997020">+216 51 997 020</a></span>
-  <a href="#top">Back to top ↑</a>
-</div></footer>
-<script>/* 26 Oct: before/after plays on its own (all Before, wipe, all After, wipe back) until the visitor drags; still if reduced motion */
-document.querySelectorAll('.ba-frame').forEach(function(f){var r=f.querySelector('.ba-range'),on=true,seen=true,t0=null;
-function set(v){r.value=v;f.style.setProperty('--p',v+'%')}
-r.addEventListener('input',function(){on=false;f.classList.add('ba-user');set(r.value)});
-['pointerdown','touchstart','focus'].forEach(function(e){r.addEventListener(e,function(){on=false;f.classList.add('ba-user')},{passive:true})});
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){set(50);return}
-if('IntersectionObserver'in window){new IntersectionObserver(function(es){seen=es[0].isIntersecting}).observe(f)}else seen=true;
-function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
-var C=9000;function tick(ts){if(on){if(t0===null)t0=ts;if(seen){var s=((ts-t0)%C)/1000,v;
-if(s<1.8)v=100;else if(s<3.6)v=100-100*ease((s-1.8)/1.8);else if(s<6.3)v=0;else if(s<8.1)v=100*ease((s-6.3)/1.8);else v=100;set(Math.round(v*10)/10)}
-}}set(100);var iv=setInterval(function(){if(!on){clearInterval(iv);return}tick(performance.now())},33)})</script>
-<script src="i18n-fr.js?v=27"></script>
-<script src="i18n.js?v=3"></script>
-<script src="transitions.js?v=2"></script>
-<script src="lets-talk.js?v=10"></script>
-<div id="tr-end" hidden></div>
+    <!-- 6. Bug + comment -->
+    <div class="tile t6" style="--d:.55s">
+      <div class="lbl"><span><b>ZUMConnect</b> / Old checkout</span><a href="case-zumconnect.html">Case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+      <a class="frame box bug" href="case-zumconnect.html" aria-label="ZUMConnect case: the old checkout total">
+        <img src="assets/hero-proof/zc-bug-crop.webp" alt="Old ZUMConnect checkout showing a total of 2.20E+29 EUR">
+        <span class="hl"></span>
+        <span class="pin">D</span>
+        <span class="bubble"><b>Dhia</b>The total says 2.20E+29 EUR.</span>
+      </a>
+    </div>
+
+    <!-- 7. Variables: one component, two modes -->
+    <div class="tile t7" style="--d:.65s">
+      <div class="lbl"><span><b>RAPP</b> / Colour roles · 2 modes</span><a href="case-rapp.html">Case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+      <div class="frame box">
+        <div class="rp" id="rp" role="button" tabindex="0" aria-label="Switch light and dark mode">
+          <div class="rp-card">
+            <div class="rp-h">RO 48213 <span class="rp-st">● Blocked</span></div>
+            <div class="rp-sub">VW Golf 8 · promised 16:00</div>
+            <div class="rp-in">Brake pads late</div>
+            <div class="rp-warn">Parts late by 2 days</div>
+            <div class="rp-btns"><span class="p">Save</span><span>Cancel</span></div>
+          </div>
+          <div class="vars">
+            <div class="vh">Variables</div>
+            <span><i class="v-bg"></i>surface</span>
+            <span><i class="v-tx"></i>text</span>
+            <span><i class="v-dg"></i>danger</span>
+            <span><i class="v-br"></i>border</span>
+            <div class="mode" id="mode">Mode: Light</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 8. User story: the hero is the deliverable -->
+    <div class="tile t8" style="--d:.8s">
+      <div class="lbl"><span><b>FigJam</b> / User story #01</span></div>
+      <div class="sticky">
+        <span class="st" id="st">In progress</span>
+        <p class="us"><b>As a recruiter</b> with 40 tabs open, <b>I want</b> to see how this designer works in 10 seconds, <b>so that</b> I can close the other 39.</p>
+        <ul class="ac" id="ac">
+          <li><i></i>Sees real components, not mockups</li>
+          <li><i></i>Sees the layers behind a screen</li>
+          <li><i></i>Gets the CV in one click</li>
+          <li data-scroll><i></i>Scrolls down for the work</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cursor" aria-hidden="true">
+      <svg viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#14ae5c" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+      <span>Dhia</span>
+    </div>
+
+    <h1 class="headline" id="headline">
+      <span>Product designer for <b>B2B software.</b></span>
+      <span class="l2">Only designer on <b>four products.</b></span>
+    </h1>
+  </div>
+</section>
+
+<section class="about" id="about" aria-label="About">
+  <div class="about-stage">
+    <div class="about-in">
+      <div class="beat1" id="beat1">
+      <div class="me" id="me">
+        <div class="lbl"><span><b>Dhia</b> / Tunis</span></div>
+        <img src="assets/hero/dhia-400.jpg" alt="Dhia Beldi">
+      </div>
+      <p class="stmt" id="stmt">I'm Dhia, a product designer in Tunis, and the only designer on <b data-k="box" data-ann="Live on Infor LN" data-c="sel">ZUMConnect,</b> <b>Zentry</b> and <a href="https://mintveo.com" target="_blank" rel="noopener" data-k="box live" data-ann="Live product · mintveo.com ↗" data-c="green">Mintveo.</a> I start with the <b data-k="dash" data-ann="&#9670; Design system" data-c="comp">system,</b> then prototype in code.</p>
+      </div>
+      <div class="facts" id="facts">
+        <h2 class="ftitle">My journey, <b>so far<span class="dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></b></h2>
+        <div class="fcols">
+          <div class="fc"><div class="fbig"><span data-to="2019" data-from="2000">2019</span></div><div class="fcap">Starts in <b>design</b></div></div>
+          <div class="fc"><div class="fbig"><span data-to="30">30</span><small>+</small></div><div class="fcap"><b>ZUMConnect</b> users, 2 clients</div></div>
+          <div class="fc"><div class="fbig"><span data-to="100">100</span><small>+</small></div><div class="fcap"><b>Mintveo</b> screens, EN + AR</div></div>
+          <div class="fc"><div class="fbig"><span data-to="3">3</span><small>wks</small></div><div class="fcap"><b>RAPP</b> brand + design system</div></div>
+          <a class="fc ghost" href="contact.html" aria-label="Next adventure: your team. Contact Dhia">
+            <span class="gtag"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.94 14.06 12 20l2.06-5.94L20 12l-5.94-2.06L12 4 9.94 9.94 4 12z"/></svg> Next adventure</span>
+            <div class="fbig">You<i class="caret"></i></div>
+            <div class="fcap"><b>Your product</b>, slot still open<br><span class="go2">Let's talk <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></div>
+          </a>
+        </div>
+        <div class="fruler">
+          <div class="ffill"></div><div class="fdash"></div>
+          <span class="ftick" style="left:0"></span><span class="ftick" style="left:19.8%"></span><span class="ftick" style="left:39.6%"></span><span class="ftick" style="left:59.4%"></span><span class="ftick nx" style="left:79.3%"></span>
+          <span class="fstamp" style="left:0">2019</span><span class="fstamp" style="left:19.8%">2024 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> now</span><span class="fstamp" style="left:39.6%">2024 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> now</span><span class="fstamp" style="left:59.4%">2024 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> now</span><span class="fstamp nx" style="left:79.3%">next <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> ?</span>
+          <div class="fcur" id="fcur"><svg width="16" height="16" viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#14ae5c" stroke="#fff" stroke-width="1.2"/></svg><span>Dhia</span><em class="say" style="font-style:normal">Saving this spot for you</em></div>
+        </div>
+      </div>
+      <div class="a-cursor" id="acur" aria-hidden="true">
+        <svg viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#14ae5c" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        <span>Dhia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="work"></div>
+<section class="pintro" id="pintro"><div class="pist"><div><span class="w cap"><span>Four products.</span></span><span class="w cap mint"><span>One designer.</span></span></div></div></section>
+<section class="pc" data-k="zum">
+  <div class="pst">
+    <div class="ptext">
+      <div class="pmeta pfade"><b>01 / 04</b> · ZUMConnect · B2B ordering portal</div>
+      <h3 class="cap pt"><span class="ln"><span>One portal.</span></span><span class="ln mint"><span>Every client.</span></span></h3>
+      <p class="pdesc pfade">A B2B ordering portal live on the <b>Infor LN marketplace</b>, used by 2 client companies and 30+ people.</p><ul class="pdo pfade"><li>Took over an old portal and redesigned it end to end, as the only designer</li><li>Built the design system first, then every screen from it</li><li>Made client setup self-serve: a new client goes live in about 4 working sessions</li></ul>
+      <div class="pchips pfade"><span class="pchip k-blue live">Live on Infor LN</span><span class="pchip out">Web</span><span class="pchip out">30+ users</span></div>
+      <a class="pcase pfade" href="case-zumconnect.html">Open the case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    </div>
+    <div class="pvis">
+      <div class="zstack" id="zstack"><div class="inh"><div class="ztitle zt-before"><b>Before</b> · the portal I inherited</div><img src="assets/case-zumconnect/zc-before-dashboard.webp" alt="The old customer portal Dhia inherited, before his redesign" loading="lazy"></div><div class="zarrow"><svg width="64" height="34" viewBox="0 0 64 34" fill="none"><path d="M3 4 C 14 30, 40 32, 58 18" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round"/><path d="M50 14 L59 17 L54 25" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>I redesigned it</div><div class="ztitle zt-after"><b>After</b> · my redesign</div><div class="bframe zmain"><div class="bbar"><i></i><i></i><i></i><span>ZUMConnect · my redesign</span></div><div class="bscreen"><img src="assets/case-zumconnect/zc-after-dashboard.webp" alt="ZUMConnect dashboard, Dhia's redesign" loading="lazy"></div><span class="wtag" style="right:10px;top:36px;background:#14ae5c">My redesign</span></div></div>
+      <div class="comp" style="right:-4%;bottom:-14%"><span class="clab cy">Card / KPI</span><div class="ccard" style="width:190px"><small>Total Orders</small><div class="bigv">1,200</div><div class="up">↑ 15% from last month</div></div></div><div class="comp hide-m" style="right:-3%;top:-8%"><span class="clab cb">Card / Product</span><div class="ccard" style="width:210px;font-family:Poppins,'Inter Tight',sans-serif"><b style="font-size:13px">Volkswagen Golf 8 Life</b><small style="color:#1a9e6e;margin-top:3px">● Available</small><div style="font-weight:600;font-size:13px;margin-top:3px">Price: €27,300</div><div class="zbtn">Add to basket</div></div></div>
+    </div>
+  </div>
+</section>
+<section class="pc pc-long" data-k="mv">
+  <div class="pst">
+    <div class="ptext">
+      <div class="pmeta pfade"><b>02 / 04</b> · Mintveo · 2 projects</div>
+      <h3 class="cap pt"><span class="ln"><span>Which ad</span></span><span class="ln mint"><span>made the sale?</span></span></h3>
+      <p class="pdesc pfade">Mintveo answers what ad dashboards can't: <b>which ad made the sale</b>, and what to change this week. For stores on Salla, Zid, WooCommerce and Shopify.</p>
+      <ul class="pdo pfade"><li>Designed the brand, the design system and 100+ screens alone, in English and Arabic</li><li><b>Tracking and attribution:</b> every order counted once, credited to the ads that earned it</li><li><b>Campaign Enhancer:</b> keep, cut or scale calls on the real number, 10 versions as a working prototype</li></ul>
+      <div class="pchips pfade"><span class="pchip k-green live">Live · mintveo.com</span><span class="pchip out">2 projects</span><span class="pchip out">EN + AR</span></div>
+      <div class="plinks pfade"><a class="pcase" href="case-mintveo.html">Mintveo case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a class="pcase" href="case-mintveo.html">Campaign Enhancer case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+    </div>
+    <div class="pvis">
+      <div class="mtabs" id="mtabs" role="tablist" aria-label="Mintveo projects"><button type="button" class="mt on" data-pane="a" role="tab" aria-selected="true">1 · Tracking &amp; attribution</button><button type="button" class="mt" data-pane="b" role="tab" aria-selected="false">2 · Campaign Enhancer</button></div>
+      <div class="mvstack">
+        <div class="mpane on" data-pane="a"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span id="mvurl">mintveo · Tracking &amp; Attribution · Overview · EN</span></div><div class="bscreen fadeL" id="mvflip"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Mintveo Tracking and Attribution overview in English" loading="lazy"><img class="top" src="assets/case-mintveo/tr-07-overview-ar.webp" alt="Mintveo Tracking and Attribution overview in Arabic, right to left" loading="lazy"></div></div></div>
+        <div class="mpane" data-pane="b"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span>Campaign Enhancer · Attribution</span></div><div class="bscreen"><img src="assets/case-campaign-enhancer/ce-06-attribution.webp" alt="Campaign Enhancer attribution screen" loading="lazy"></div></div></div>
+      </div>
+      <div class="comp hide-m" data-pane="a" style="left:-3%;bottom:-13%"><div class="ccard ltog" id="ltog" role="group" aria-label="Switch the screen language"><i class="lthumb"></i><button type="button" class="lt on" id="mven" aria-pressed="true">EN</button><button type="button" class="lt" id="mvar" aria-pressed="false" lang="ar">عربي</button></div><div class="lhint"><svg width="14" height="14" viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#3ddc97" stroke="#fff" stroke-width="1.2"/></svg>Try it: switch the language</div></div><div class="comp" data-pane="a" style="right:-5%;bottom:-18%"><span class="clab cp">Card / Order journey</span><div class="ccard" style="width:270px;padding:12px 14px"><small>Order #1042 · journey</small><div style="display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin-top:8px;font-size:12px;font-weight:600"><span>Instagram ad <em style="font-style:normal;color:#888;font-weight:500">· first click</em></span><span>45%</span><span>WhatsApp <em style="font-style:normal;color:#888;font-weight:500">· reminder</em></span><span>20%</span><span style="color:#999;text-decoration:line-through">TikTok · view only</span><span style="color:#e5484d;font-size:10.5px">claim removed</span><span>Google search <em style="font-style:normal;color:#888;font-weight:500">· last click</em></span><span>35%</span></div><div style="margin-top:9px;font-size:11.5px;font-weight:700;color:#1a9e6e">Counted once. Credited across three touches.</div></div></div><div class="comp" data-pane="b" style="right:-4%;bottom:-15%"><span class="clab cr">Card / Claim vs real</span><div class="ccard" style="width:280px"><small>Platforms claim <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> measured on real orders</small><div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px"><span style="font-weight:700;font-size:20px">165,100</span><span style="font-weight:700;font-size:20px;color:#1a9e6e">63,830</span><span style="font-weight:700;font-size:20px;color:#e5484d">−61.3%</span></div><div class="segbar"><i style="width:39%;background:#1a9e6e"></i><i style="width:61%;background:#eee"></i></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="pc" data-k="zn">
+  <div class="pst">
+    <div class="ptext">
+      <div class="pmeta pfade"><b>03 / 04</b> · Zentry · visitor access</div>
+      <h3 class="cap pt"><span class="ln"><span>A pass that</span></span><span class="ln mint"><span>knows its time.</span></span></h3>
+      <p class="pdesc pfade">Visitor passes for office buildings: <b>a pass that only works in its time slot</b>.</p><ul class="pdo pfade"><li>Designed two apps alone: one for visitors, one for building staff</li><li>iOS and Android, from first sketch to final screen</li><li>Now in testing on the App Store and Google Play</li></ul>
+      <div class="pchips pfade"><span class="pchip k-amber">In testing</span><span class="pchip out">iOS</span><span class="pchip out">Android</span></div>
+      <a class="pcase pfade" href="case-zentry.html">Open the case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    </div>
+    <div class="pvis">
+      <div class="zmos" id="zmos"><div class="zgrid"><div class="zcol"><img src="assets/case-zentry/zn-app-02-welcome.webp" alt="Zentry visitor app: welcome" decoding="async"><img src="assets/case-zentry/zn-app-04-home.webp" alt="Zentry visitor app: home" decoding="async"><img src="assets/case-zentry/zn-app-06-meeting-creation.webp" alt="Zentry visitor app: meeting creation" decoding="async"><img src="assets/case-zentry/zn-app-03-access-pass.webp" alt="Zentry visitor app: access pass" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-stf-01-welcome.webp" alt="Zentry staff app: welcome" decoding="async"><img src="assets/case-zentry/zn-stf-02-login.webp" alt="Zentry staff app: login" decoding="async"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="Zentry staff app: qr scan" decoding="async"><img src="assets/case-zentry/zn-stf-04-home.webp" alt="Zentry staff app: home" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-app-05-search-recipient.webp" alt="Zentry visitor app: search recipient" decoding="async"><img src="assets/case-zentry/zn-app-07-meeting-list.webp" alt="Zentry visitor app: meeting list" decoding="async"><img src="assets/case-zentry/zn-app-08-meeting-info.webp" alt="Zentry visitor app: meeting info" decoding="async"><img src="assets/case-zentry/zn-app-01-loading.webp" alt="Zentry visitor app: loading" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-stf-05-meeting-list.webp" alt="Zentry staff app: meeting list" decoding="async"><img src="assets/case-zentry/zn-stf-06-meeting-info.webp" alt="Zentry staff app: meeting info" decoding="async"><img src="assets/case-zentry/zn-stf-07-profile.webp" alt="Zentry staff app: profile" decoding="async"><img src="assets/case-zentry/zn-stf-08-offices.webp" alt="Zentry staff app: offices" decoding="async"></div></div><span class="zlab">Visitor app · 8 screens</span><span class="zlab z2">Staff app · 8 screens</span></div>
+      <div class="comp" style="right:2%;bottom:-6%"><span class="clab cy">Card / Meeting</span><div class="mcard2"><b>Strategic Alignment Session</b><span>Active</span><small>Valid 09:45 to 10:15, then it expires</small></div></div>
+    </div>
+  </div>
+</section>
+<section class="pc" data-k="rapp">
+  <div class="pst">
+    <div class="ptext">
+      <div class="pmeta pfade"><b>04 / 04</b> · RAPP Frontline · brand and design system</div>
+      <h3 class="cap pt"><span class="ln"><span>Brand + system.</span></span><span class="ln mint"><span>In 3 weeks.</span></span></h3>
+      <p class="pdesc pfade">RAPP Frontline is software for car dealership service teams. I created its <b>brand and design system from zero</b>.</p>
+      <ul class="pdo pfade"><li>Refined the logo and wrote the brand guidelines</li><li>Colour roles named by their job, in light and dark</li><li>50 ready-made screen parts, delivered in 3 weeks</li></ul>
+      <div class="pchips pfade"><span class="pchip k-red">Brand + DS · 3 weeks</span><span class="pchip out">Light + dark</span><span class="pchip out">Freelance</span></div>
+      <a class="pcase pfade" href="case-rapp.html">Open the case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    </div>
+    <div class="pvis">
+      <div class="rboard">
+        <div class="rtile rlogo"><span class="rt">Logo</span><img src="assets/hero-proof/rapp-logo-white.png" alt="RAPP Frontline logo" loading="lazy"></div>
+        <div class="rtile rroles"><span class="rt">Colour roles · light + dark</span><img src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same RAPP component in light and dark mode, built from colour roles" loading="lazy"></div>
+      </div>
+      <div class="comp" style="right:-4%;top:-7%"><span class="clab cp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 8.5 12 5 8.5 8.5 12 12z"/><path d="M15.5 15.5 12 12l-3.5 3.5L12 19z"/><path d="M8.5 8.5 5 12l3.5 3.5L12 12z"/><path d="M15.5 8.5 12 12l3.5 3.5L19 12z"/></svg> Status · 5 variants</span><div class="stset"><i style="background:#e6f6ee;color:#13734a">● Ready</i><i style="background:#fff4df;color:#8a5a00">● Waiting</i><i style="background:#fde8e8;color:#c62828">● Blocked</i><i style="background:#e6efff;color:#1d4fd8">● In progress</i><i style="background:#efefef;color:#555">● Draft</i></div></div>
+      <div class="comp hide-m" style="left:-5%;bottom:-13%"><span class="clab cy">Tokens / Colour roles</span><div class="ccard tokens"><span><i style="background:#111"></i>text</span><span><i style="background:#fff;border:1px solid #ddd"></i>surface</span><span><i style="background:#c62828"></i>danger</span><span><i style="background:#13734a"></i>success</span><span><i style="background:#8a5a00"></i>warning</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="clist" id="cases" aria-label="All case studies">
+  <h2>Every case, <b>in detail.</b></h2>
+  <div class="crows"><a class="crow" href="case-zumconnect.html" data-img="assets/case-zumconnect/zc-after-dashboard.webp"><span class="n">01</span><span class="nm">ZUMConnect</span><span class="ds">B2B ordering portal, live on Infor LN. Design system and every screen.</span><span class="tg"><span class="pchip out">Live</span><span class="pchip out">Web</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-mintveo.html" data-img="assets/case-mintveo/tr-02-overview.webp"><span class="n">02</span><span class="nm">Mintveo</span><span class="ds">Marketing analytics: MMM, ad tracking and attribution, plus Campaign Enhancer. Brand, design system, 100+ screens in English and Arabic.</span><span class="tg"><span class="pchip out">Live</span><span class="pchip out">2 projects</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-zentry.html" data-img="assets/case-zentry/zn-01.webp"><span class="n">03</span><span class="nm">Zentry</span><span class="ds">Visitor access: two apps for iOS and Android, designed from zero.</span><span class="tg"><span class="pchip out">In testing</span><span class="pchip out">Mobile</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-rapp.html" data-img="assets/case-rapp/rapp-04-colour-roles-light-dark.webp"><span class="n">04</span><span class="nm">RAPP Frontline</span><span class="ds">Brand and design system for car dealership service teams, in 3 weeks.</span><span class="tg"><span class="pchip out">Brand</span><span class="pchip out">DS</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a></div>
+  <div class="cprev" id="cprev"></div>
+</section>
+
+<section class="endcta" aria-label="Contact">
+  <p class="ek">Next adventure: you</p>
+  <h2 class="cap et">Let's <span class="mint">talk.</span></h2>
+  <a class="emailbig" href="contact.html">dhiabeldi<span class="mint">@</span>gmail.com</a>
+  <div class="ebtns"><a class="eb p" href="contact.html">Send me a message <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="eb" href="cv.html">See my CV</a><a class="eb" href="https://www.linkedin.com/in/mohamed-dhia-beldi" target="_blank" rel="noopener">LinkedIn</a></div>
+  <p class="efoot">Tunis · GMT+1 · open to remote and relocation · I reply within a day</p>
+</section>
+
+
+<script>
+(() => {
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  scrollTo(0, 0);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 2. component set: selection walks the variants, click to pick */
+  const vars = [...document.querySelectorAll('.var')], propV = document.getElementById('propV');
+  let vi = 2, vAuto;
+  const pick = i => { vars.forEach(v => v.classList.remove('on')); vars[i].classList.add('on'); propV.textContent = vars[i].dataset.v; vi = i; };
+  if (!reduce) vAuto = setInterval(() => pick((vi + 1) % vars.length), 1500);
+  vars.forEach((v, i) => v.addEventListener('click', () => { clearInterval(vAuto); pick(i); }));
+
+  /* 4. Mintveo EN / AR */
+  const mv = document.getElementById('mv'), t4 = document.getElementById('t4');
+  const mvSet = () => t4.classList.toggle('rtl', mv.classList.toggle('rtl'));
+  let mvAuto = reduce ? null : setInterval(mvSet, 3000);
+  const mvFlip = () => { clearInterval(mvAuto); mvSet(); };
+  mv.addEventListener('click', mvFlip);
+  mv.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mvFlip(); } });
+
+  /* 7. RAPP modes */
+  const rp = document.getElementById('rp'), mode = document.getElementById('mode');
+  const rpSet = () => { const d = rp.classList.toggle('dark'); mode.textContent = 'Mode: ' + (d ? 'Dark' : 'Light'); };
+  let rpAuto = reduce ? null : setInterval(rpSet, 2600);
+  const rpFlip = () => { clearInterval(rpAuto); rpSet(); };
+  rp.addEventListener('click', rpFlip);
+  rp.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); rpFlip(); } });
+
+
+  /* 8. user story: criteria tick themselves, the last one ticks when the visitor scrolls */
+  const acs = [...document.querySelectorAll('#ac li')], st = document.getElementById('st');
+  const checkDone = () => { if (acs.every(l => l.classList.contains('ok'))) { st.innerHTML = 'Done <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'; st.classList.add('done'); } };
+  acs.filter(l => !l.hasAttribute('data-scroll')).forEach((l, i) => setTimeout(() => { l.classList.add('ok'); checkDone(); }, reduce ? 0 : 1600 + i * 900));
+  addEventListener('scroll', () => { if (scrollY > 40) { acs[3].classList.add('ok'); checkDone(); } }, { passive: true });
+
+  /* tiles: fade in, then drift outward on scroll (logic from the reference) */
+  const tiles = [...document.querySelectorAll('.tile')];
+  const hero = document.querySelector('.hero');
+  const h = document.getElementById('headline');
+  const stageEl = hero.querySelector('.stage');
+  const aboutStage = document.querySelector('.about-stage');
+  tiles.forEach(t => t.classList.add('in'));
+  /* once a tile has faded in, scroll owns its opacity (the CSS animation would otherwise hold it at 1) */
+  tiles.forEach(t => t.addEventListener('animationend', () => { t.style.animation = 'none'; if (typeof update === 'function') update(); }, { once: true }));
+  if (reduce) { h.classList.add('on'); document.querySelector('video').pause(); return; }
+
+  let dirs = [];
+  const measure = () => {
+    const cx = innerWidth / 2, cy = innerHeight / 2;
+    dirs = tiles.map(t => {
+      t.style.transform = 'none';
+      const r = t.getBoundingClientRect();
+      return { dx: (r.left + r.width / 2 - cx) / cx, dy: (r.top + r.height / 2 - cy) / cy };
+    });
+    update();
+  };
+  const update = () => {
+    const max = hero.offsetHeight - innerHeight;
+    const p = Math.min(Math.max(scrollY / max, 0), 1);
+    /* last third: tiles zoom past the camera and fade, the headline fades too,
+       so when the sticky stage lets go nothing is cut: only the dot grid hands over to About */
+    const f = Math.min(Math.max((p - 0.62) / 0.38, 0), 1), fe = f * f * (3 - 2 * f);
+    const s = 1 + p * 0.4 + fe * 0.9;
+    const spread = 1 + fe * 1.1;
+    tiles.forEach((t, i) => {
+      const d = dirs[i]; if (!d) return;
+      t.style.transform = `translate(${d.dx * p * innerWidth * 0.22 * spread}px, ${d.dy * p * innerHeight * 0.32 * spread}px) scale(${s})`;
+      t.style.opacity = 1 - fe;
+    });
+    h.style.opacity = 1 - fe;
+    stageEl.style.opacity = 1 - fe;
+    stageEl.style.visibility = fe >= 0.999 ? 'hidden' : '';
+    /* About's content comes in only once the hero is mostly gone, so the two texts never overlap */
+    if (aboutStage) { const a = Math.min(Math.max((fe - 0.8) / 0.2, 0), 1); aboutStage.style.opacity = a * a * (3 - 2 * a); }
+    h.style.transform = `scale(${1 + fe * 0.06})`;
+    h.classList.toggle('on', p > 0.12);
+  };
+  let ticking = false;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { update(); ticking = false; }); } }, { passive: true });
+  addEventListener('resize', measure);
+  measure();
+})();
+</script>
+
+<script>
+/* SECTION 02: About. Words light up with scroll, annotations pop on key words, the Dhia cursor follows the reading line */
+(() => {
+  const stmt = document.getElementById('stmt'), sec = document.getElementById('about');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const words = [];
+  [...stmt.childNodes].forEach(n => {
+    if (n.nodeType === 3) {
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(t => {
+        if (!t) return;
+        if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(t)); return; }
+        const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = t; frag.appendChild(sp); words.push(sp);
+      });
+      n.replaceWith(frag);
+    } else {
+      n.classList.add('w'); words.push(n);
+      if (n.dataset.k) n.classList.add(...n.dataset.k.split(" "));
+      if (n.dataset.ann) { const a = document.createElement('span'); a.className = 'ann a-' + (n.dataset.c || 'sel'); a.textContent = n.dataset.ann; n.appendChild(a); }
+    }
+  });
+  const factsBox = document.getElementById('facts'), beat1 = document.getElementById('beat1'), me = document.getElementById('me'), cur = document.getElementById('acur');
+  const inner = stmt.parentElement;
+  if (reduce) { words.forEach(w => w.classList.add('lit')); factsBox.classList.add('on'); factsBox.querySelectorAll('[data-to]').forEach(e => e.textContent = e.dataset.to); me.classList.add('on'); return; }
+
+  const ffill = factsBox.querySelector('.ffill'), fdash = factsBox.querySelector('.fdash'), fcur = document.getElementById('fcur');
+  const timersF = [];
+  const resetFacts = () => { timersF.forEach(clearTimeout); timersF.length = 0; factsBox.classList.remove('on'); fdash.classList.remove('on'); fcur.classList.remove('park');
+    ffill.style.transition = fcur.style.transition = 'none'; ffill.style.width = '0%'; fcur.style.left = '0%'; };
+  const countUp = el => { const to = +el.dataset.to, from = +(el.dataset.from || 0), t0 = performance.now(), d = 1300;
+    const st = now => { const k = Math.min((now - t0) / d, 1), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(from + (to - from) * e); if (k < 1) requestAnimationFrame(st); }; requestAnimationFrame(st); };
+  const playFacts = () => {
+    factsBox.classList.add('on'); factsBox.querySelectorAll('[data-to]').forEach(countUp);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      ffill.style.transition = 'width 1.8s cubic-bezier(.3,.6,.2,1)'; fcur.style.transition = 'left 2.6s cubic-bezier(.3,.6,.2,1)';
+      ffill.style.width = '79.3%'; fcur.style.left = '79.3%'; }));
+    timersF.push(setTimeout(() => fdash.classList.add('on'), 1500), setTimeout(() => fcur.classList.add('park'), 2700));
+  };
+  const N = words.length;
+  const update = () => {
+    const r = sec.getBoundingClientRect();
+    const p = Math.min(Math.max(-r.top / (sec.offsetHeight - innerHeight), 0), 1);
+    const q = Math.min(p / 0.42, 1) * N;
+    let last = null;
+    words.forEach((w, i) => {
+      const o = Math.min(Math.max(q - i, 0), 1);
+      w.style.opacity = (0.18 + 0.82 * o).toFixed(3);
+      w.classList.toggle('lit', o > 0.9);
+      if (o > 0.5) last = w;
+    });
+    me.classList.toggle('on', p > 0.06);
+    const out = Math.min(Math.max((p - 0.48) / 0.1, 0), 1);
+    beat1.style.opacity = (1 - out).toFixed(3); beat1.style.transform = `translateY(${-40 * out}px)`; beat1.style.pointerEvents = out > .5 ? 'none' : '';
+    if (p > 0.6 && !factsBox.classList.contains('on')) playFacts(); else if (p < 0.5 && factsBox.classList.contains('on')) resetFacts();
+    if (last && p < 0.48 && p > 0.01) {
+      const a = last.getBoundingClientRect(), b = inner.getBoundingClientRect();
+      cur.style.opacity = 1;
+      cur.style.transform = `translate(${a.right - b.left + 2}px, ${a.top - b.top + a.height * 0.55}px)`;
+    } else cur.style.opacity = 0;
+  };
+  let t = false;
+  addEventListener('scroll', () => { if (!t) { t = true; requestAnimationFrame(() => { update(); t = false; }); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+})();
+</script>
+
+
+<script>
+/* SECTION 03: Projects (v3). Scroll only takes you from case to case. When a case enters the screen,
+   everything in it plays by itself: headline, text, visual, components, then its own move. Leaving resets it. */
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const wait = (c, ms, fn) => c.timers.push(setTimeout(fn, reduce ? 0 : ms));
+  const clearAll = c => { c.timers.forEach(clearTimeout); c.timers = []; };
+
+  /* intro words */
+  const intro = document.getElementById('pintro'), iw = [...intro.querySelectorAll('.w')];
+  new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) iw.forEach((w, i) => setTimeout(() => w.classList.add('on'), reduce ? 0 : 150 + i * 380));
+    else if (!e.isIntersecting && e.intersectionRatio === 0) iw.forEach(w => w.classList.remove('on'));
+  }), { threshold: [0, 0.45] }).observe(intro);
+
+  /* Zentry: duplicate each column so the drift loops without a seam */
+  document.querySelectorAll('#zmos .zcol').forEach(col => { col.innerHTML += col.innerHTML; col.querySelectorAll('img').forEach((im, i) => { if (i >= 4) { im.alt = ''; im.setAttribute('aria-hidden', 'true'); } }); });
+
+  /* Mintveo: tabs + language */
+  const zs = document.getElementById('zstack'), mvf = document.getElementById('mvflip'), mvurl = document.getElementById('mvurl'),
+        mven = document.getElementById('mven'), mvar = document.getElementById('mvar'), ltog = document.getElementById('ltog');
+  const mtabs = [...document.querySelectorAll('#mtabs .mt')], mpanes = [...document.querySelectorAll('.mpane')];
+  let mvPane = 'a', mvTabManual = false, mvManual = false, mvShown = false, mvComps = [];
+  const showMvComps = () => mvComps.forEach(x => x.classList.toggle('on', mvShown && (!x.dataset.pane || x.dataset.pane === mvPane)));
+  function setPane(x) { mvPane = x; mpanes.forEach(m => m.classList.toggle('on', m.dataset.pane === x));
+    mtabs.forEach(t => { const on = t.dataset.pane === x; t.classList.toggle('on', on); t.setAttribute('aria-selected', on); }); showMvComps(); }
+  function setLang(ar) { if (!mvf) return; mvf.style.setProperty('--o', ar ? 1 : 0);
+    mvurl.textContent = 'mintveo · Tracking & Attribution · Overview · ' + (ar ? 'AR, right to left' : 'EN');
+    ltog.classList.toggle('ar', ar); mven.classList.toggle('on', !ar); mvar.classList.toggle('on', ar);
+    mven.setAttribute('aria-pressed', !ar); mvar.setAttribute('aria-pressed', ar); }
+  mtabs.forEach(t => t.addEventListener('click', () => { mvTabManual = true; setPane(t.dataset.pane); }));
+  [mven, mvar].forEach(b => b && b.addEventListener('click', () => { mvManual = true; ltog.classList.add('used'); setLang(b === mvar); }));
+
+  /* chapters */
+  const chs = [...document.querySelectorAll('.pc')].map(sec => ({ sec, k: sec.dataset.k, timers: [],
+    lns: [...sec.querySelectorAll('.pt .ln')], fades: [...sec.querySelectorAll('.pfade')], vis: sec.querySelector('.pvis'), comps: [...sec.querySelectorAll('.comp')] }));
+  const mvCh = chs.find(c => c.k === 'mv'); if (mvCh) mvComps = mvCh.comps;
+
+  const mvLoop = c => {           // project 1 (EN, then Arabic) -> project 2 -> back, until the visitor clicks
+    if (mvTabManual) return;
+    setPane('a'); if (!mvManual) setLang(false);
+    wait(c, 2800, () => { if (!mvManual && !mvTabManual) setLang(true); });
+    wait(c, 6200, () => { if (!mvTabManual) setPane('b'); });
+    wait(c, 12000, () => mvLoop(c));
+  };
+  const play = c => {
+    clearAll(c); c.sec.classList.add('live');
+    c.lns.forEach((l, i) => wait(c, 80 + i * 160, () => l.classList.add('on')));
+    c.fades.forEach((f, i) => wait(c, 380 + i * 110, () => f.classList.add('on')));
+    wait(c, 250, () => c.vis.classList.add('on'));
+    if (c.k === 'zum') {
+      wait(c, 1900, () => zs && zs.classList.add('swap'));
+      c.comps.forEach((x, i) => wait(c, 2700 + i * 300, () => x.classList.add('on')));
+    } else if (c.k === 'mv') {
+      wait(c, 1000, () => { mvShown = true; showMvComps(); });
+      wait(c, 900, () => mvLoop(c));
+    } else {
+      c.comps.forEach((x, i) => wait(c, 1100 + i * 300, () => x.classList.add('on')));
+    }
+  };
+  const reset = c => {
+    clearAll(c); c.sec.classList.remove('live');
+    [...c.lns, ...c.fades, ...c.comps].forEach(x => x.classList.remove('on')); c.vis.classList.remove('on');
+    if (c.k === 'zum' && zs) zs.classList.remove('swap');
+    if (c.k === 'mv') { mvShown = false; if (!mvTabManual) setPane('a'); if (!mvManual) setLang(false); }
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const c = chs.find(x => x.sec === e.target); if (!c) return;
+    if (e.intersectionRatio >= 0.3 && !c.sec.classList.contains('live')) play(c);
+    else if (e.intersectionRatio === 0 && c.sec.classList.contains('live')) reset(c);
+  }), { threshold: [0, 0.3] });
+  chs.forEach(c => io.observe(c.sec));
+
+  /* case list: preview image follows the cursor */
+  const pv = document.getElementById('cprev');
+  document.querySelectorAll('.crow').forEach(r => {
+    r.addEventListener('mouseenter', () => { pv.style.backgroundImage = `url(${r.dataset.img})`; pv.classList.add('on'); });
+    r.addEventListener('mouseleave', () => pv.classList.remove('on'));
+    r.addEventListener('mousemove', e => { pv.style.left = (e.clientX + 24) + 'px'; pv.style.top = (e.clientY - 90) + 'px'; });
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* smooth scroll (Lenis): the scroll-driven sections glide instead of stepping */
+(() => {
+  if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const lenis = new Lenis({ lerp: 0.12, smoothWheel: true });
+  const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+  requestAnimationFrame(raf);
+})();
+</script>
+<script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
+  const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
+  const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
 </body>
 </html>

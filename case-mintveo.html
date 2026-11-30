@@ -1,234 +1,698 @@
 <!doctype html>
-<html lang="en" data-theme="violet">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>Mintveo marketing analytics platform · Case study · Mohamed Dhia Beldi</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mohamed Dhia Beldi">
-<meta property="og:title" content="Mintveo · Case study · Mohamed Dhia Beldi">
-<meta property="og:description" content="Mintveo: Marketing Mix Modeling for ad agencies. Sole designer: brand, design system, analyst dashboards, attribution ('Real performance') and a recommendations engine.">
-<meta property="og:url" content="https://dhiabeldi.github.io/case-mintveo.html">
-<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer. Design systems, SaaS and B2B.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mintveo · Case study · Mohamed Dhia Beldi">
-<meta name="twitter:description" content="Mintveo: Marketing Mix Modeling for ad agencies. Sole designer: brand, design system, analyst dashboards, attribution ('Real performance') and a recommendations engine.">
-<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta name="description" content="Mintveo: Marketing Mix Modeling for ad agencies. Sole designer: brand, design system, analyst dashboards, attribution ('Real performance') and a recommendations engine.">
+<title>Mintveo, case study · Dhia Beldi</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
-<link rel="stylesheet" href="v9.css?v=6">
-<link rel="stylesheet" href="calm.css?v=13">
-<link rel="stylesheet" href="lets-talk.css?v=4">
-<link rel="stylesheet" href="transitions.css?v=2">
-<script>/* v9.2 transitions.js: before the first paint, the language and how this page was reached */(function(d){try{var l=localStorage.getItem('portfolio-lang');if(l!=='en'&&l!=='fr')l=(navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en';d.lang=l}catch(e){}try{var h=JSON.parse(sessionStorage.getItem('tr-hand')||'null'),f=location.pathname.split('/').pop()||'index.html';if(h&&Date.now()-h.t<6000&&h.to===f){d.classList.add('tr-in','tr-in-'+h.kind);if(h.kind==='door')d.classList.add('cs-from-door')}}catch(e){}})(document.documentElement)</script>
-<link rel="expect" blocking="render" href="#tr-end">
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","round","public");</script></head>
-<body id="top" class="calm-case">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap nav-in">
-  <a class="brand" href="index.html"><span class="dot"></span>Dhia&nbsp;Beldi</a>
-  <nav class="nav-links" id="navlinks">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="projects.html" class="active">Projects</a>
-    <a href="contact.html">Contact</a>
-    <a class="nav-talk" href="contact.html#talk" data-talk="hire">Let's talk</a>
-  </nav>
-  <div class="nav-right">
-    <a class="nav-cv" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf" download>Download CV</a>
-    <a href="contact.html#talk" class="btn white sm" data-talk="hire">Let's talk <span class="arc">↗</span></a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  /* Case study v2 (27 Nov 2026). Pattern taken from the Behance cases Dhia picked (Axis, HeyLark, Talkie):
+     project overview grid, numbered problems, one architecture diagram, then big CLEAR screens, each with an outcome
+     headline and numbered callouts ON the screen saying exactly what changed. Same branding as the new home page. */
+  :root{--bg:#0c0c0c;--panel:#151515;--ink:#f2f2f0;--muted:rgba(242,242,240,.62);--line:rgba(255,255,255,.1);--glass:rgba(255,255,255,.08);
+    --sel:#0d99ff;--comp:#9747ff;--red:#ff6b5e;--mint:#3ddc97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  a{color:inherit}
+  .cap{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.94}
+  .mint{color:var(--mint)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+  section{padding:15vh 0}
+  .stitle{font-size:clamp(38px,5vw,78px);margin-bottom:18px}
+  .lead{font-size:clamp(16px,1.25vw,19px);line-height:1.55;color:rgba(242,242,240,.8);max-width:60ch}
+  .lead b{color:var(--ink);font-weight:600}
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .chip{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 "Inter Tight";padding:7px 11px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .chip.live{background:var(--sel);border-color:var(--sel);color:#fff}
+  .chip.live:before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}80%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+  .back{position:fixed;top:16px;left:16px;z-index:30;font:600 13px/1 "Inter Tight";padding:9px 13px;border-radius:99px;background:rgba(12,12,12,.75);border:1px solid var(--line);text-decoration:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:28px;height:52px;padding:0 10px 0 22px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);white-space:nowrap}
+  .dock .name{font-size:19px;font-weight:500;letter-spacing:-.02em;text-decoration:none}
+  .dock nav{display:flex;gap:20px}.dock nav a{font-size:15px;color:var(--muted);text-decoration:none}.dock nav a:hover{color:var(--ink)}
+  .dock .cv{height:34px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:500}
+
+  /* hero */
+  .hero{padding:13vh 0 14vh}
+  body{padding-bottom:96px}
+  .meta{font:500 12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:18px}
+  .meta b{color:var(--ink)}
+  .htitle{font-size:clamp(44px,5.4vw,88px)}
+  .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:start;margin-bottom:7vh}
+  .over{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+  .over div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .over div:nth-child(odd){padding-right:16px}
+  .over small{display:block;font:600 11px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:7px}
+  .over b{font-size:15.5px;font-weight:600}
+
+  /* stage: a clear, straight screen on its own panel */
+  .stage{position:relative;background:var(--panel);border:1px solid #232323;border-radius:20px;padding:clamp(14px,3vw,40px)}
+  .screen{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#fff}
+  .screen img{display:block;width:100%;height:auto}
+  .screen.crop{aspect-ratio:var(--ar)}
+  .screen.crop img{height:100%;object-fit:cover;object-position:top}
+  .pin{position:absolute;left:var(--x);top:var(--y);z-index:3;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--mint);color:#06120c;
+    font:700 13px/30px "Inter Tight";text-align:center;box-shadow:0 0 0 5px rgba(61,220,151,.28),0 6px 16px rgba(0,0,0,.35);transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .stage.in .pin{transform:scale(1)}
+  .pin.hl{box-shadow:0 0 0 9px rgba(61,220,151,.4),0 6px 16px rgba(0,0,0,.35)}
+  .legend{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:16px 28px;margin-top:22px}
+  .legend li{list-style:none;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15.5px;line-height:1.45;color:rgba(242,242,240,.82);cursor:default;transition:color .2s}
+  .legend li b{color:var(--ink);font-weight:600}
+  .legend li i{font-style:normal;width:30px;height:30px;border-radius:50%;background:rgba(61,220,151,.14);border:1.5px solid var(--mint);color:var(--mint);font:700 13px/27px "Inter Tight";text-align:center}
+  .legend li:hover{color:var(--ink)}
+
+  /* problem list */
+  .pains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .pain{border:1px solid rgba(255,107,94,.35);background:rgba(255,107,94,.05);border-radius:14px;padding:18px}
+  .pain b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--red);line-height:1}
+  .pain p{margin-top:10px;font-size:15px;line-height:1.45}
+  .olds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .old{position:relative;border-radius:10px;overflow:hidden;border:2px solid #e5484d;background:#fff}
+  .old img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;filter:grayscale(1) contrast(.92)}
+  .old span{position:absolute;left:8px;bottom:8px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:#e5484d;color:#fff}
+  .oldcap{margin-top:8px;font-size:13.5px;color:var(--muted)}
+  .bt{font:600 clamp(20px,2vw,28px)/1.15 "Inter Tight";letter-spacing:-.02em;margin:0 0 6px}
+  .bt b{font-weight:700;color:var(--red)}
+
+  /* architecture: one product, many clients */
+  .arch{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;gap:18px;align-items:center;margin-top:30px}
+  .abox{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02)}
+  .abox h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .abox.core{border-color:var(--mint);background:rgba(61,220,151,.05)}
+  .abox.core h4{color:var(--mint)}
+  .mods{display:flex;flex-wrap:wrap;gap:6px}
+  .mods span{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;background:#1d1d1d;border:1px solid #2c2c2c}
+  .arrow{font-size:28px;color:var(--mint)}
+  .client{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:#1a1a1a;margin-top:8px;font-size:13.5px;font-weight:600}
+  .client i{width:22px;height:22px;border-radius:6px}
+
+  /* feature blocks */
+  .feat{padding:13vh 0 0}
+  .fhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;margin-bottom:26px}
+  .fno{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+  .ftitle{font:700 clamp(26px,2.7vw,42px)/1.12 "Inter Tight";letter-spacing:-.03em}
+  .fdesc{margin-top:10px;font-size:clamp(15px,1.15vw,18px);line-height:1.5;color:rgba(242,242,240,.75);max-width:62ch}
+  .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,40px)}
+  .phone{border:7px solid #0a0a0a;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:375/760}
+  .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+
+  /* system */
+  .sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:24px}
+  .rules{display:grid;gap:12px;margin-top:6px}
+  .rules li{list-style:none;position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+  .rules li:before{content:"";position:absolute;left:0;top:.3em;width:15px;height:15px;border-radius:4px;background:rgba(61,220,151,.16);box-shadow:inset 0 0 0 1.5px var(--mint)}
+  .rules li:after{content:"";position:absolute;left:5px;top:calc(.3em + 3px);width:4px;height:7px;border:solid var(--mint);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .seg{display:inline-flex;position:relative;padding:4px;border-radius:99px;background:#f1f1f1;margin:4px 0 10px}
+  .seg button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 18px;border-radius:99px;color:#666;transition:color .25s}
+  .seg button.on{color:#fff}
+  .seg button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .seg.b i{transform:translateX(100%)}
+  .hint{font:600 12px/1 "Inter Tight";color:var(--mint);display:flex;gap:6px;align-items:center}
+  .store{--brand:#5cc6e2;font-family:Poppins,"Inter Tight",sans-serif;background:#f3f5f7;border-radius:14px;padding:18px;color:#111;transition:background .4s}
+  .store.b{--brand:#f2994a;background:#f7f4f0}
+  .stop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .slogo{font-weight:600;font-size:18px;color:var(--brand);transition:color .4s}
+  .ssearch{flex:1;margin:0 14px;height:34px;border-radius:99px;border:1.5px solid #cfd6dc;display:flex;align-items:center;padding:0 14px;font-size:12px;color:#888}
+  .sbanner{border-radius:12px;padding:20px;color:#fff;background:var(--brand);transition:background .4s;display:flex;justify-content:space-between;align-items:center}
+  .sbanner b{font-size:18px}.sbanner span{background:#fff;color:#111;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:600}
+  .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .sgrid div{background:#fff;border-radius:10px;padding:10px;font-size:11.5px;font-weight:600}
+  .sgrid div i{display:block;height:54px;border-radius:7px;background:#eceff2;margin-bottom:8px}
+  .sgrid div em{display:block;margin-top:8px;font-style:normal;text-align:center;border-radius:7px;padding:6px 0;background:var(--brand);transition:background .4s}
+  .smods{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .smods span{font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;background:#fff;border:1px solid #dde3e8;transition:opacity .3s}
+  .smods span.off{opacity:.35;text-decoration:line-through}
+
+  /* result */
+  .res{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border-top:1px solid var(--line)}
+  .num{padding:26px 18px 20px 0}
+  .num + .num{padding-left:22px;border-left:1px solid var(--line)}
+  .num b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(50px,6vw,96px);line-height:.9;color:var(--mint)}
+  .num > span{display:block;margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.4}
+  .notm{margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .notm .chip{border-style:dashed}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .who div{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.02)}
+  .who h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me h4{color:var(--mint)}
+  .who li{list-style:none;font-size:15.5px;line-height:1.5;padding:2px 0}
+  details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+  summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font:600 16px/1 "Inter Tight"}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-size:22px;color:var(--mint);transition:transform .3s}
+  details[open] summary:after{transform:rotate(45deg)}
+  details .in2{padding:0 20px 20px}
+  .next{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:12vh 5vw 22vh;max-width:1240px;margin:0 auto;text-decoration:none}
+  .next small{display:block;font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:14px}
+  .next .cap{font-size:clamp(48px,7vw,110px)}
+  .next .ar{font-size:44px;color:var(--mint);transition:transform .3s}
+  .next:hover .ar{transform:translate(6px,-6px)}
+
+  /* hover states for everything clickable */
+  details{transition:border-color .25s,background .25s}
+  details:hover{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.04)}
+  summary{transition:color .2s}
+  summary:hover{color:var(--mint)}
+  summary:hover:after{transform:scale(1.25)}
+  details[open] summary:hover:after{transform:rotate(45deg) scale(1.25)}
+  .back{transition:border-color .2s,background .2s,transform .2s}
+  .back:hover{border-color:var(--mint);background:rgba(61,220,151,.1);transform:translateX(-2px)}
+  .dock .name{transition:color .2s}.dock .name:hover{color:var(--mint)}
+  .dock nav a{transition:color .2s}
+  .dock .cv{transition:background .2s,transform .2s}.dock .cv:hover{background:var(--mint);transform:translateY(-1px)}
+  .next{transition:background .3s}.next:hover{background:rgba(61,220,151,.04)}
+  .next:hover .cap{color:var(--mint)}.next .cap{transition:color .3s}
+  .legend li{border-radius:10px;padding:6px;margin:-6px;transition:background .2s,color .2s}
+  .legend li:hover{background:rgba(61,220,151,.06)}
+  .seg button{transition:color .25s,background .2s}
+
+  /* clear back button: solid pill, arrow in a mint circle */
+  .back{display:inline-flex!important;align-items:center;gap:9px;font:600 14px/1 "Inter Tight"!important;padding:6px 16px 6px 6px!important;
+    background:#1e1e1e!important;border:1px solid rgba(255,255,255,.28)!important;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .back .bk{width:28px;height:28px;border-radius:50%;background:var(--mint);color:#06120c;display:grid;place-items:center;font-size:15px;font-weight:700;transition:transform .2s}
+  .back:hover{background:var(--mint)!important;color:#06120c;border-color:var(--mint)!important}
+  .back:hover .bk{background:#06120c;color:var(--mint);transform:translateX(-2px)}
+
+  /* v3 additions */
+  .stat{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:600 12px/1 "Inter Tight";color:var(--muted);padding:7px 11px;border:1px dashed var(--line);border-radius:99px}
+  .stat .live{font-weight:700;color:#06120c;background:var(--mint);padding:3px 7px;border-radius:99px}
+  .duo{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:center}
+  .screen.phone1{border-radius:22px;border:6px solid #0a0a0a}
+  .blurnote{position:absolute;right:10px;top:10px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.75);color:#fff}
+  .dsnums,.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--line)}
+  .dsnums div,.proc div{padding:18px 16px 4px 0}
+  .dsnums div + div,.proc div + div{padding-left:18px;border-left:1px solid var(--line)}
+  .dsnums b,.proc b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,68px);line-height:.9;color:var(--mint)}
+  .dsnums span,.proc span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.4}
+  .clab2{font:600 12.5px/1.3 "Inter Tight";color:var(--muted);margin-bottom:14px}
+  /* next case card: clear limits, whole card clickable */
+  .next{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:center;max-width:1240px;margin:0 auto 22vh!important;
+    padding:clamp(22px,3.5vw,44px)!important;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:#141414;position:relative;overflow:hidden;
+    transition:border-color .3s,background .3s,transform .3s!important}
+  .next:hover{border-color:var(--mint);background:#122019!important;transform:translateY(-3px)}
+  .next .ntext .cap{font-size:clamp(48px,6vw,96px)}
+  .next .nsub{display:block;margin-top:14px;font-size:15px;color:var(--muted)}
+  .next .nimg{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:16/10;background:#fff}
+  .next .nimg img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+  .next:hover .nimg img{transform:scale(1.04)}
+  .next .nbtn{position:absolute;left:clamp(22px,3.5vw,44px);bottom:clamp(22px,3.5vw,44px);display:inline-flex;align-items:center;gap:8px;font:600 14px/1 "Inter Tight";
+    padding:11px 16px;border-radius:99px;background:var(--ink);color:#111;transition:background .25s}
+  .next:hover .nbtn{background:var(--mint)}
+  .next .ar{display:none}
+  @media (max-width:900px){.duo{grid-template-columns:1fr}.duo .phone1{max-width:240px;margin:0 auto}
+    .dsnums,.proc{grid-template-columns:1fr}.dsnums div + div,.proc div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .next{grid-template-columns:1fr;padding-bottom:80px!important}}
+
+  /* token -> role -> component anatomy (real ZUMConnect variables) */
+  .tk{padding:clamp(18px,3vw,36px)}
+  .tkcols{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:16px;align-items:start}
+  .tkcol h4,.dsmap h5{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
+  .tok{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;border:1px solid transparent;font:600 13px/1.2 ui-monospace,Consolas,monospace;color:rgba(242,242,240,.75);transition:background .25s,border-color .25s,color .25s,opacity .25s;opacity:.55}
+  .tok i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-style:normal}
+  .tok i.num{display:grid;place-items:center;font:700 10.5px/1 "Inter Tight";color:var(--ink);background:#222}
+  .tok em{font-style:normal;font:500 11.5px/1 "Inter Tight";color:var(--muted)}
+  .tok.on{opacity:1;color:var(--ink);background:rgba(61,220,151,.08);border-color:rgba(61,220,151,.5)}
+  .tkarrow{align-self:center;color:var(--mint);font-size:22px;padding-top:30px}
+  .tkcomp{display:flex;flex-direction:column}
+  .qtywrap{background:#f7f7f7;border-radius:14px;padding:38px 20px;display:grid;place-items:center}
+  .qty{--b:#e5e7eb;display:flex;align-items:center;gap:8px;padding:8px;border:1.5px solid var(--b);border-radius:8px;background:#fff;font-family:Poppins,sans-serif;transition:border-color .25s,box-shadow .25s,opacity .25s;width:200px;justify-content:space-between}
+  .qty button{width:34px;height:34px;border-radius:6px;border:0;font:600 18px/1 Poppins,sans-serif;background:#f3f4f6;color:#1c1c1c;cursor:default}
+  .qty .plus{background:#63cae5;color:#fff}
+  .qty .qv{font:600 16px/1 Poppins,sans-serif;color:#1c1c1c}
+  .qty.hover{--b:#d1d5db}.qty.hover .plus{background:#74d6e9}
+  .qty.focus{--b:#63cae5;box-shadow:0 0 0 3px rgba(99,202,229,.25)}
+  .qty.disabled{background:#f3f4f6}.qty.disabled .qv{color:#9ca3af}.qty.disabled button{background:#e5e7eb;color:#9ca3af}
+  .qty.error{--b:#ef4444}.qty.error .qv{color:#ef4444}
+  .qstates{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .qstates button{border:1px solid var(--line);background:transparent;color:var(--muted);font:600 12.5px/1 "Inter Tight";padding:8px 12px;border-radius:99px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .qstates button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
+  .qstates button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+  .qnote{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .dsmap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .dsmap div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dsmap div:hover{border-color:rgba(61,220,151,.45)}
+  .dsmap p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.78)}
+  @media (max-width:900px){.tkcols{grid-template-columns:1fr}.tkarrow{transform:rotate(90deg);justify-self:center;padding:0}.dsmap{grid-template-columns:1fr 1fr}}
+
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4vh}
+  .trio figure{margin:0}
+  .trio .screen{transition:transform .35s,box-shadow .35s}
+  .trio figure:hover .screen{transform:translateY(-4px)}
+  .trio figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+  .trio figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:900px){.trio{grid-template-columns:1fr}}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:3px}
+
+  @media (max-width:900px){
+    section{padding:10vh 0}
+    .wrap{padding:0 16px}
+    .hgrid,.sys{grid-template-columns:1fr;gap:28px}
+    .pains{grid-template-columns:1fr 1fr}
+    .olds{grid-template-columns:1fr}
+    .arch{grid-template-columns:1fr}.arch .arrow{transform:rotate(90deg);justify-self:center}
+    .legend{grid-template-columns:1fr!important}
+    .fhead{grid-template-columns:1fr;gap:6px}
+    .phones{gap:10px}.phone{border-width:4px;border-radius:18px}
+    .nums{grid-template-columns:1fr 1fr}.num:nth-child(3){padding-left:0;border-left:0}.num{border-bottom:1px solid var(--line)}
+    .who{grid-template-columns:1fr}
+    .pin{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:11px;line-height:24px}
+    .dock{gap:14px;padding:0 6px 0 16px;height:48px;bottom:14px}.dock .name{font-size:16px}.dock nav{gap:12px}.dock nav a{font-size:14px}
+    .next{padding:10vh 16px 20vh}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.pin{transform:scale(1)}}
+</style>
+<style>
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+  .loop div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .loop div:hover{border-color:rgba(61,220,151,.45)}
+  .loop b{display:block;font-size:14.5px;margin-bottom:8px}
+  .loop p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.75)}
+  .mvbtn{font:600 16px/1 Poppins,sans-serif;color:#fff;background:#10C395;border:1.5px solid transparent;border-radius:8px;padding:16px 26px;cursor:default;transition:background .2s,box-shadow .2s,color .2s}
+  .mvbtn.hover{background:#0EAF84}.mvbtn.active{background:#0C9B73}
+  .mvbtn.focus{box-shadow:0 0 0 3px #fff,0 0 0 5px #7972FD}
+  .mvbtn.disabled{background:#F3F4F6;color:#9CA3AF}
+  .ltog2{position:relative;display:inline-flex;padding:4px;border-radius:99px;background:#f1f1f1;margin-bottom:16px}
+  .ltog2 i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .ltog2.ar i{transform:translateX(100%)}
+  .ltog2 button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 20px;border-radius:99px;color:#666;transition:color .25s,background .2s}
+  .ltog2 button.on{color:#fff}.ltog2 button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .lflip{position:relative}.lflip .top{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
+  .lflip.ar .top{opacity:1}
+  @media (max-width:900px){.loop{grid-template-columns:1fr 1fr}}
+</style>
+<style id="dock-fix">
+  /* dock: one height, one centre line, even gaps (30 Nov) */
+  .dock{display:flex;align-items:center;gap:18px;height:56px;padding:0 10px 0 24px;background:rgba(18,18,18,.84);border-color:rgba(255,255,255,.12)}
+  .dock .name{display:inline-flex;align-items:center;height:36px;font-size:18px;line-height:1;font-weight:600}
+  .dock nav{display:flex;align-items:center;gap:4px}
+  .dock nav a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:15px;line-height:1;color:var(--muted);text-decoration:none;transition:color .2s,background .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+  .dock nav a.here{color:var(--ink);background:rgba(255,255,255,.1)}
+  .dock nav a.cv{height:36px;padding:0 18px;margin-left:6px;background:var(--ink);color:var(--bg)!important;font-weight:600}
+  .dock nav a.cv:hover,.dock nav a.cv.here{background:#3ddc97;color:#06140d!important}
+  .dock nav a.cv.here{box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+  @media (max-width:720px){
+    .dock{gap:8px;height:50px;padding:0 6px 0 16px}
+    .dock .name{font-size:15px;height:32px}
+    .dock nav{gap:0}
+    .dock nav a{height:32px;padding:0 10px;font-size:13.5px}
+    .dock nav a.cv{height:32px;padding:0 13px;margin-left:4px}
+  }
+  @media (max-width:360px){.dock .name{display:none}.dock{padding-left:8px}}
+</style>
+<style id="short-fix">
+  /* shorter pages (30 Nov): tighter sections */
+  section{padding:9vh 0}
+  .hero{padding:11vh 0 8vh}
+  .stitle{margin-bottom:12px}
+  .feat{padding:7vh 0 0}
+  .next{padding:7vh 5vw 14vh}
+  /* feature switcher: one stage per project, tabs swap the feature in place */
+  .fsw{margin-top:28px}
+  .ftabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+  .ftabs::-webkit-scrollbar{display:none}
+  .ftab{position:relative;flex:none;display:inline-flex;align-items:center;gap:10px;max-width:320px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.025);color:rgba(242,242,240,.62);font:600 14px/1.25 "Inter Tight";text-align:left;cursor:pointer;overflow:hidden;transition:color .2s,border-color .2s,background .2s}
+  .ftab b{font:700 12px/1 "Inter Tight";color:var(--muted)}
+  .ftab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ftab:hover{color:var(--ink);border-color:rgba(255,255,255,.28)}
+  .ftab.on{color:var(--ink);border-color:var(--mint);background:rgba(61,220,151,.07)}
+  .ftab.on b{color:var(--mint)}
+  .ftab i{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--mint)}
+  .ftab.on.run i{animation:fprog var(--dur,9s) linear forwards}
+  @keyframes fprog{to{width:100%}}
+  .fstack{display:grid}
+  .fstack>.feat{grid-area:1/1;padding-top:6px;opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+  .fstack>.feat.on{opacity:1;visibility:visible;transition:opacity .45s}
+  .fstack>.feat .rv{opacity:1;transform:none}
+  .fstack>.feat.on .pin{transform:scale(1)}
+  .fnav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font:600 13.5px/1 "Inter Tight";color:var(--muted)}
+  .fnav button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 14px/1 "Inter Tight";padding:11px 16px;border-radius:99px;cursor:pointer;transition:border-color .2s,color .2s}
+  .fnav button:hover{border-color:var(--mint);color:var(--mint)}
+  @media (max-width:900px){
+    section{padding:7vh 0}
+    .phones{flex-wrap:nowrap!important;gap:12px!important}
+    .phones .screen.phone{width:calc(50% - 6px)!important;border-width:4px!important;border-radius:20px!important}
+    .ftab{max-width:240px;padding:10px 12px;font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){.ftab.on.run i{animation:none;width:100%}}
+</style>
+<style id="title-fix">
+  /* titles sized to stay on one line (30 Nov) */
+  .stitle{font-size:clamp(28px,3.4vw,54px);text-wrap:balance}
+  .ftitle{font-size:clamp(20px,1.9vw,30px);text-wrap:balance}
+  .htitle{font-size:clamp(40px,4.6vw,76px)}
+  .next .ntext .cap{font-size:clamp(36px,4.6vw,72px);white-space:nowrap}
+  .dec h3,.sent h2{text-wrap:balance}
+</style>
+<style id="lead-numbers">
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 6px;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid var(--line)}
+  .kpis div{padding:16px 18px 16px 0}.kpis div+div{padding-left:18px;border-left:1px solid var(--line)}
+  .kpis b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,3.4vw,50px);line-height:1;color:#3ddc97}
+  .kpis span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:rgba(242,242,240,.72)}
+  @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){padding-left:0;border-left:0}.kpis div:nth-child(n+3){border-top:1px solid var(--line)}}
+  .decs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .dec{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dec:hover{border-color:rgba(61,220,151,.45)}
+  .dno{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .dec h3{font:700 21px/1.25 "Inter Tight";color:var(--ink);margin:10px 0 16px;text-wrap:balance}
+  .dopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dopts div,.dcall{border-radius:10px;padding:12px;background:rgba(255,255,255,.035)}
+  .dec small{display:block;font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:7px}
+  .dec p{font-size:14.5px;line-height:1.45;color:rgba(242,242,240,.82)}
+  .dcall{margin-top:10px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.35)}
+  .dcall small{color:#3ddc97}.dcall p{color:var(--ink)}
+  .dtrade{margin-top:12px}.dtrade b{color:var(--ink);font-weight:600;margin-right:4px}
+  @media (max-width:900px){.decs{grid-template-columns:1fr}.dopts{grid-template-columns:1fr}}
+</style>
+<style id="a11y-fix">
+  .pchip,.lbl b,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i,.stat,.legend li{font-size:max(12px,1em)}
+  .pchip,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i{font-size:12px}
+  .skip{position:fixed;left:16px;top:-60px;z-index:100;padding:12px 16px;border-radius:10px;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight",sans-serif;text-decoration:none;transition:top .2s}
+  .skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://dhiabeldi.github.io/case-mintveo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhia Beldi">
+<meta property="og:title" content="Mintveo · Case study · Dhia Beldi">
+<meta property="og:description" content="Which ad made the sale? Tracking and attribution plus Campaign Enhancer, designed by the only designer.">
+<meta property="og:url" content="https://dhiabeldi.github.io/case-mintveo.html">
+<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mintveo · Case study · Dhia Beldi">
+<meta name="twitter:description" content="Which ad made the sale? Tracking and attribution plus Campaign Enhancer, designed by the only designer.">
+<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta name="theme-color" content="#0c0c0c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dock" aria-label="Main">
+  <a class="name" href="index.html">Dhia Beldi</a>
+  <nav><a href="projects.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></nav>
+</header>
+
+
+<a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>All work</a>
+
+<header class="hero" id="main"><div class="wrap">
+  <div class="meta rv"><b>Mintveo</b> · marketing analytics: MMM, ad tracking and attribution · case 2 of 4</div>
+  <div class="hgrid">
+    <h1 class="cap htitle rv">Which ad<br><span class="mint">made the sale?</span></h1>
+    <div class="rv">
+      <p class="lead">Every ad platform claims the same sale. Mintveo tracks every order for stores on Salla, Zid, WooCommerce and Shopify, <b>credits it once</b>, and turns the gap into budget moves.</p>
+      <div class="over" style="margin-top:22px">
+        <div><small>My role</small><b>Founding product designer, the only one</b></div>
+        <div><small>Status</small><b>Live · mintveo.com</b></div>
+        <div><small>Team</small><b>Me, 1 developer, 1 PO</b></div>
+        <div><small>Since</small><b>October 2025</b></div>
+        <div><small>Platform</small><b>Web · English + Arabic</b></div>
+        <div><small>Scope</small><b>Brand, DS, 100+ screens, site</b></div>
+      </div>
+    </div>
   </div>
+  <div class="kpis rv"><div><b>100+</b><span>screens, the only designer</span></div><div><b>13</b><span>versions shipped, each with a change report</span></div><div><b>2</b><span>languages, English and Arabic</span></div><div><b>Live</b><span>mintveo.com</span></div></div>
+  <div class="stage rv"><div class="screen"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Mintveo Tracking and Attribution overview"></div></div>
 </div></header>
 
-<main id="main" class="calm">
-<!-- 26 Oct 2026: shortened after Ben O'Hear's feedback (full version: versions/_backups/case-mintveo.before-short-20261026.html).
-     The "How the work runs" steps were cut; its two screens moved into "What I found". -->
-<div class="wrap">
-  <div class="cs7-top"><a class="cs7-back" href="index.html#work">All work</a></div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">The problem</h2>
+  <p class="lead rv">Ad platforms grade their own homework. A shopper sees a Snapchat ad, clicks a TikTok ad, then buys from Google: three platforms report the same order as their own sale.</p>
+  <div class="pains">
+    <div class="pain rv"><b>01</b><p>Four dashboards add up to more than the store ever sold.</p></div>
+    <div class="pain rv"><b>02</b><p>In the demo store, platforms claim <strong style="color:#ff6b5e">165,100 SAR</strong> that trace back to 63,830.</p></div>
+    <div class="pain rv"><b>03</b><p>A click, a post or a creator link leaves no trace in the store, so nobody knows what led to an order.</p></div>
+    <div class="pain rv"><b>04</b><p>Owners need to know what to fix and where to move money, not one more chart.</p></div>
+  </div>
+</div></section>
 
-  <!-- 1 · header -->
-  <section class="cs7-sec cs7-hero" aria-labelledby="cs-title">
-    <p class="c-kick"><span>Mintveo · marketing analytics · case 2 of 3</span></p>
-    <h1 id="cs-title">Mintveo analytics</h1>
-    <p class="cs7-lede">Companies spend heavily on ads but cannot tell which spend worked. As Mintveo's only designer, I shaped the brand, the system and 100+ screens that tell an analyst what to do next.</p>
-    <dl class="cs7-facts">
-      <div><dt>My role</dt><dd>Founding Product Designer, sole designer</dd></div>
-      <div><dt>Team</dt><dd>Me, 1 developer, 1 PO</dd></div>
-      <div><dt>Timeline</dt><dd>Since Oct 2025</dd></div>
-      <div><dt>Status</dt><dd><span class="c-status wip">Pre-launch</span></dd></div>
-    </dl>
-    <figure class="c-shot"><img src="assets/case-mintveo/mv-app-06-insights-overview.webp" alt="Mintveo Channels Overview: media-driven sales split into eight channel groups, each with its ROI and a written recommendation" width="1600" height="1000"></figure>
-  </section>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">One company, <span class="mint">two projects</span></h2>
+  <p class="lead rv">I am the only designer on both. Tracking &amp; Attribution answers which ad made the sale. Campaign Enhancer answers what to change this week.</p>
+  <div class="arch rv">
+    <div class="abox"><h4>1 · Count</h4><div class="mods"><span>Store orders</span><span>Mintveo Links</span><span>Every click</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox core"><h4>2 · Credit · Tracking &amp; Attribution</h4><div class="mods"><span>Claims vs real</span><span>Attribution</span><span>Customer Journey</span><span>Next Moves</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox"><h4>3 · Act · Campaign Enhancer</h4><div class="mods"><span>Fix first</span><span>Money moves</span><span>Keep, cut, scale</span></div></div>
+  </div>
+</div></section>
 
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="cap stitle rv">Project 1 · <span class="mint">Tracking &amp; Attribution</span></h2>
+  <p class="lead rv">The store's own orders are the truth. Every screen starts from them and puts the ad platforms' claims next to them. I redesigned the UI of every page, from onboarding to the activity log, and designed Attribution and Customer Journey end to end. Screens below are from the live demo store.</p>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">Connected in three steps, with nothing hidden</h3><p class="fdesc">Connecting ad accounts is where trust is won or lost. The screen spots which platforms the store already uses and says plainly what Mintveo reads and what it never touches.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-01-connect.webp" alt="Connect your ad platforms, step 1 of 3" loading="lazy"><span class="pin" style="--x:2.5%;--y:12%">1</span><span class="pin" style="--x:76.8%;--y:25%">2</span><span class="pin" style="--x:23.2%;--y:58%">3</span><span class="pin" style="--x:60.4%;--y:58%">4</span><span class="pin" style="--x:23.8%;--y:96%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Three steps</b>: ad platforms, all set, your numbers</span></li><li><i>2</i><span><b>Found on your store</b>, so the right ones come first</span></li><li><i>3</i><span><b>What Mintveo reads</b>: spend, clicks, campaign names</span></li><li><i>4</i><span><b>What it never does</b>: touch orders, message customers, see payments</span></li><li><i>5</i><span><b>One platform is enough</b> to continue</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Real sales next to what the platforms claim</h3><p class="fdesc">The overview opens on the store, not on the ads. Platform numbers stay visible, one line under the real total, and the first moves wait on the right.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Overview with store sales and Next Moves" loading="lazy"><span class="pin" style="--x:16.5%;--y:26%">1</span><span class="pin" style="--x:16.5%;--y:34%">2</span><span class="pin" style="--x:50.6%;--y:42%">3</span><span class="pin" style="--x:66%;--y:51%">4</span><span class="pin" style="--x:60%;--y:14%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Store sales</b> from real orders: 862,264 SAR</span></li><li><i>2</i><span><b>Ad platforms claim</b> 1,061,360, one line below</span></li><li><i>3</i><span><b>By source</b> or <b>sales vs claims</b>, one switch</span></li><li><i>4</i><span><b>2 fixes, 9 money moves</b>, ready to open</span></li><li><i>5</i><span><b>Tracked days only</b>, so earlier days never mix in</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">Every sale credited once</h3><p class="fdesc">Four platforms claim 165,100 SAR. The store traced 63,830 to ads. One table shows both, per platform, as a neutral ratio: not an accusation, a fact to act on.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-03-claims.webp" alt="Ad platform claims vs real sales table" loading="lazy"><span class="pin" style="--x:44%;--y:15%">1</span><span class="pin" style="--x:56%;--y:15%">2</span><span class="pin" style="--x:87%;--y:15%">3</span><span class="pin" style="--x:17.5%;--y:39%">4</span><span class="pin" style="--x:83%;--y:57%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Sales claimed</b> by each platform</span></li><li><i>2</i><span><b>Real sales</b> traced to real orders</span></li><li><i>3</i><span><b>2.5× the real</b>: the gap in plain words</span></li><li><i>4</i><span><b>Untracked campaigns</b> stay out of ROAS, and the screen says why</span></li><li><i>5</i><span><b>Role in the journey</b>: who starts sales, who closes them</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Every order, with the path that led to it</h3><p class="fdesc">I designed Customer Journey so an owner can open any order and see each touch before it, in time order. Where a step cannot be proven, the screen says so.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-04-journey.webp" alt="Order detail with the path to the order" loading="lazy"><span class="pin" style="--x:36.8%;--y:24%">1</span><span class="pin" style="--x:36.8%;--y:33%">2</span><span class="pin" style="--x:15%;--y:42%">3</span><span class="pin" style="--x:67.8%;--y:16%">4</span><span class="pin" style="--x:15%;--y:88%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>The first click</b>: a Snapchat ad, 7 minutes before</span></li><li><i>2</i><span><b>This order</b>, with the basket</span></li><li><i>3</i><span><b>The customer</b>: new or repeat, city, device, browser</span></li><li><i>4</i><span><b>Show everything</b> or only ads</span></li><li><i>5</i><span><b>Nothing is guessed</b>: what was matched, and how</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle">A tracked link for every ad, post and creator</h3><p class="fdesc">Most sales had no trail because the links had none. Mintveo Links gives each ad, newsletter and creator its own link, then shows the orders each one brings.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-05-links.webp" alt="Mintveo Links with clicks, orders and sales per link" loading="lazy"><span class="pin" style="--x:36.6%;--y:21%">1</span><span class="pin" style="--x:76.5%;--y:21%">2</span><span class="pin" style="--x:17%;--y:33%">3</span><span class="pin" style="--x:41.6%;--y:44%">4</span><span class="pin" style="--x:91%;--y:58%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>People who clicked</b>, robots left out</span></li><li><i>2</i><span><b>Sales from links</b>: paid, organic, creators</span></li><li><i>3</i><span><b>Needs a look</b>: a link with no clicks in 4 days</span></li><li><i>4</i><span><b>Paid, organic, influencers</b>, one tab each</span></li><li><i>5</i><span><b>Working</b> or not, per link</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">06</span><div><h3 class="ftitle">Fix first, then move money</h3><p class="fdesc">A budget move on broken tracking moves money on a wrong number. Next Moves always lists the fixes first, and each card carries its reason and the steps to do it.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-06-nextmoves.webp" alt="Next Moves with fixes and money moves" loading="lazy"><span class="pin" style="--x:17.8%;--y:22%">1</span><span class="pin" style="--x:18.4%;--y:37%">2</span><span class="pin" style="--x:29%;--y:50%">3</span><span class="pin" style="--x:45.4%;--y:39%">4</span><span class="pin" style="--x:86%;--y:80%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>2 fixes, 9 money moves</b>, counted up top</span></li><li><i>2</i><span><b>Fix first</b>, always on top</span></li><li><i>3</i><span><b>Money moves</b> after, with the amount</span></li><li><i>4</i><span><b>The why</b> in one paragraph, then how to do it</span></li><li><i>5</i><span><b>Open in Snapchat Ads Manager</b>: the next step is one click</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">07</span><div><h3 class="ftitle">Every screen in English and Arabic</h3><p class="fdesc">Arabic is my first language, so I check each mirrored page as a reader: the sidebar moves to the right, the chart reads right to left, numbers and product names keep their own direction.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="stage rv">
+      <div class="ltog2" id="ltog2" role="group" aria-label="Screen language"><i></i><button type="button" class="on" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button></div>
+      <div class="screen lflip" id="lflip"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Overview in English"><img class="top" src="assets/case-mintveo/tr-07-overview-ar.webp" alt="Overview in Arabic, right to left"></div>
+    </div>
+  </div>
+  <div class="trio rv">
+    <figure><div class="screen"><img src="assets/case-mintveo/tr-08-campaigns.webp" alt="Campaigns page" loading="lazy"></div><figcaption><b>Campaigns</b> · tracking status per campaign</figcaption></figure>
+    <figure><div class="screen"><img src="assets/case-mintveo/tr-09-products.webp" alt="Product analysis page" loading="lazy"></div><figcaption><b>Product analysis</b> · which products the ads really sell</figcaption></figure>
+    <figure><div class="screen"><img src="assets/case-mintveo/tr-10-activity.webp" alt="Activity log page" loading="lazy"></div><figcaption><b>Activity log</b> · every change, with an undo</figcaption></figure>
+  </div>
+</div></section>
 
-  <!-- 26 Oct 2026: evidence at a glance (other-AI audit) -->
-  <section class="cs7-sec">
-    <h2>In 30 seconds</h2>
-    <dl class="cs7-tldr">
-      <div><dt>The problem</dt><dd>Four ad platforms claim the same sale, so the next budget is set on numbers that cannot all be true.</dd></div>
-      <div><dt>My role</dt><dd>The only designer, from user story to released screen, with one PO and one developer.</dd></div>
-      <div><dt>The key decision</dt><dd>A ready-made dashboard that leads to a clear next step, instead of a builder where users arrange their own charts.</dd></div>
-      <div><dt>Where it is</dt><dd>Pre-launch, presented to agencies and brands. 100+ screens, 13 versions, English and Arabic.</dd></div>
-    </dl>
-  </section>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">Project 2 · <span class="mint">Campaign Enhancer</span></h2>
+  <p class="lead rv">The campaign side of Mintveo: live campaigns graded on the real number, with clear calls to keep, cut or scale while the budget is still running.</p>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">08</span><div><h3 class="ftitle">Locked until it is true</h3><p class="fdesc">A model needs data before it can be trusted. Attribution opens at 100 tracked sales and 7 days, and the screen says exactly what is left.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="stage rv" data-pins><div class="screen crop" style="--ar:1600/500"><img src="assets/case-campaign-enhancer/ce-05-gate.webp" alt="Attribution gate with one condition left"><span class="pin" style="--x:23%;--y:38%">1</span><span class="pin" style="--x:42%;--y:37%">2</span><span class="pin" style="--x:76%;--y:54%">3</span><span class="pin" style="--x:76%;--y:74%">4</span><span class="pin" style="--x:87%;--y:70%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Counting live</b> from day one</span></li><li><i>2</i><span><b>One condition left: 3 more days</b>, not a vague "not yet"</span></li><li><i>3</i><span><b>Tracked sales</b> 264 of 100, met</span></li><li><i>4</i><span><b>Days of tracking</b> 4 of 7</span></li><li><i>5</i><span><b>Attribution</b> opens in 3 days</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">09</span><div><h3 class="ftitle">Neutral claims, never accusations</h3><p class="fdesc">Platforms can under-claim too, so over, under and match are three equal cases. Each figure is a pair: what Mintveo measured, and what the platform reports.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-campaign-enhancer/ce-08-adcard.webp" alt="Ad card with paired figures"><span class="pin" style="--x:43%;--y:41%">1</span><span class="pin" style="--x:59%;--y:47%">2</span><span class="pin" style="--x:42%;--y:64%">3</span><span class="pin" style="--x:39%;--y:89%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Mintveo above</b>, the platform claim below</span></li><li><i>2</i><span><b>= or ≠</b>, never red</span></li><li><i>3</i><span><b>From real orders</b>: value, returns, average order</span></li><li><i>4</i><span><b>16 ads</b>, drag the card or use the arrow keys</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">10</span><div><h3 class="ftitle">One tap to act, with the reason on the card</h3><p class="fdesc">Fix the tracking first, then move money. A move is only safe when the evidence travels with it, so every card carries its data and asks to confirm.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/case-campaign-enhancer/ce-10-deck.webp" alt="Recommendation card deck"><span class="pin" style="--x:35%;--y:31%">1</span><span class="pin" style="--x:33%;--y:38%">2</span><span class="pin" style="--x:37%;--y:53%">3</span><span class="pin" style="--x:59%;--y:70%">4</span><span class="pin" style="--x:35%;--y:79%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Money</b> or <b>Fix</b>, one tag</span></li><li><i>2</i><span><b>The move in one line</b>: trim TikTok 30%</span></li><li><i>3</i><span><b>What the data shows</b>, on the card</span></li><li><i>4</i><span><b>Dismiss or apply</b></span></li><li><i>5</i><span><b>Swipe</b>, 6 recommendations in a deck</span></li></ul></div>
+  </div>
+</div></section>
 
-
-  <!-- 27 Oct 2026: who did what (audit round 2) -->
-  <section class="cs7-sec">
-    <h2>Where it is</h2>
-    <dl class="cs7-stats">
-      <div><dt>100+</dt><dd>Screens designed, sole designer</dd></div>
-      <div><dt>10+</dt><dd>Dashboards across 3 roles</dd></div>
-      <div><dt>13</dt><dd>Versions shipped, each with a change report</dd></div>
-      <div><dt>2</dt><dd>Languages, English and Arabic</dd></div>
-    </dl>
-    <p class="cs7-muted">No paying client yet, so this case is about scope and judgment, not performance numbers. The whole interface mirrors in Arabic, including channel names and numbers that keep their own direction.</p>
-    <!-- 27 Oct 2026: English and Arabic side by side (audit round 2) -->
-    <figure class="cs7-fig enar">
-      <div class="cs7-grid g2">
-        <div><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-01-workspaces.webp" alt="Workspaces in English, sidebar on the left" width="1600" height="1000" loading="lazy"></div><p class="enar-k">English</p></div>
-        <div><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-ar-02-workspaces.webp" alt="The same Workspaces screen in Arabic, sidebar on the right" width="1600" height="1000" loading="lazy"></div><p class="enar-k">Arabic</p></div>
-        <div><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-06-insights-overview.webp" alt="Channels Overview in English" width="1600" height="1000" loading="lazy"></div><p class="enar-k">English</p></div>
-        <div><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-ar-01-insights.webp" alt="Channels Overview in Arabic, mirrored right to left" width="1600" height="1000" loading="lazy"></div><p class="enar-k">Arabic</p></div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">The system <span class="mint">behind it</span></h2>
+  <p class="lead rv">I made the Mintveo brand and design system, and both projects are built on it. One rule carries the brand: <b>mint means action, and only action</b>. In charts, rose is what the platforms claimed.</p>
+  <div class="tk stage rv" id="tk" style="margin-top:24px">
+    <div class="tkcols">
+      <div class="tkcol"><h4>1 · Base</h4>
+        <span class="tok" data-t="p"><i style="background:#10C395"></i>mv-primary<em>#10C395</em></span>
+        <span class="tok" data-t="ph"><i style="background:#0EAF84"></i>mv-primary-hover<em>#0EAF84</em></span>
+        <span class="tok" data-t="pa"><i style="background:#0C9B73"></i>mv-primary-active<em>#0C9B73</em></span>
+        <span class="tok" data-t="g1"><i style="background:#F3F4F6"></i>mv-gray-100<em>#F3F4F6</em></span>
+        <span class="tok" data-t="g4"><i style="background:#9CA3AF"></i>mv-gray-400<em>#9CA3AF</em></span>
+        <span class="tok" data-t="sp"><i class="num">16</i>sp-s<em>16 px</em></span>
+        <span class="tok" data-t="r"><i class="num">8</i>r-s<em>8 px</em></span>
       </div>
-      <figcaption class="c-cap"><b>The same screens in English and Arabic.</b> In Arabic the page reads right to left: the sidebar moves to the right and the layout mirrors, while numbers, percentages and the channel bar stay easy to read.</figcaption>
-    </figure>
-    <figure class="cs7-fig"><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-site-home.webp" alt="The mintveo.com homepage" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap"><b>The marketing website, live.</b> I designed and built <a href="https://mintveo.com" rel="noopener">mintveo.com</a> with Claude Code.</figcaption></figure>
-    <p class="cs7-note">The demo workspace uses a demo dataset, not a paying client's. Mintveo's second project, <a href="case-campaign-enhancer.html">Campaign Enhancer</a>, has its own case.</p>
-  </section>
-
-  <!-- 2 · in 30 seconds -->
-  <section class="cs7-sec">
-    <h2>Evidence at a glance</h2>
-    <dl class="cs7-tldr"><div><dt>Status</dt><dd>Pre-launch</dd></div><div><dt>Team</dt><dd>Sole designer, with one PO and one developer</dd></div><div><dt>My role</dt><dd>Brand, design system, 100+ screens and the marketing site</dd></div><div><dt>What is validated</dt><dd>Built and demoed with a demo dataset</dd></div><div><dt>What is not measured</dt><dd>Analyst usage and product results</dd></div></dl>
-  </section>
-
-  <!-- 3 · what I found -->
-  <section class="cs7-sec">
-    <h2>What I found</h2>
-    <div class="cs7-grid g2">
-      <div>
-        <h3>Three roles, one platform</h3>
-        <ul class="cs7-list">
-          <li><b>Analyst:</b> runs the model and decides the budget moves.</li>
-          <li><b>Manager:</b> oversees the workspace.</li>
-          <li><b>Client:</b> wants the outcome, not the machinery, so the client dashboard is its own screen.</li>
-        </ul>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol"><h4>2 · Roles</h4>
+        <span class="tok" data-t="on"><i style="background:#FFFFFF"></i>mv-on-primary<em>#FFFFFF</em></span>
+        <span class="tok" data-t="bd"><i style="background:#E5E7EB"></i>mv-border-default<em>#E5E7EB</em></span>
+        <span class="tok" data-t="bh"><i style="background:#D1D5DB"></i>mv-border-hover<em>#D1D5DB</em></span>
+        <span class="tok" data-t="bf"><i style="background:#7972FD"></i>mv-border-focus<em>#7972FD</em></span>
+        <span class="tok" data-t="font"><i class="num">Aa</i>fs-body-m · semibold<em>Poppins 16 / 600</em></span>
+        <span class="tok" data-t="dur"><i class="num">ms</i>dur-base<em>200 ms</em></span>
       </div>
-      <div>
-        <h3>What competitors do</h3>
-        <p class="cs7-muted">In my audit of competing platforms, every one used the same plot for everything, screen after screen. The demo workspace is a Saudi retail brand with 17 channels, including Noon Ads, Amazon.sa Ads and WhatsApp as a paid channel.</p>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol tkcomp"><h4>3 · Component</h4>
+        <div class="qtywrap"><button type="button" class="mvbtn" id="mvbtn" tabindex="-1" aria-hidden="true">Reduce budget</button></div>
+        <div class="qstates" role="group" aria-label="Component state">
+          <button type="button" class="on" data-s="default">Default</button><button type="button" data-s="hover">Hover</button><button type="button" data-s="active">Pressed</button><button type="button" data-s="focus">Focus</button><button type="button" data-s="disabled">Disabled</button>
+        </div>
+        <p class="qnote">Primary action · mint, because it acts</p>
       </div>
     </div>
-    <div class="cs7-grid g3">
-      <figure class="cs7-fig"><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-01-workspaces.webp" alt="Workspaces: one card per client with sector, key metric and model status" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap"><b>Workspaces.</b> One card per client, with where its model has got to.</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-04-data-upload.webp" alt="Data upload: every variable is a row with its own status" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap"><b>Data upload.</b> A half-finished upload is a visible state, not a failure.</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-app-04b-channel-list.webp" alt="The channel list with regional retail media channels" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap"><b>Channels.</b> 17 channels grouped into 8, so every later screen stays readable.</figcaption></figure>
-    </div>
-  </section>
+  </div>
+  <ul class="rules" style="margin-top:22px;max-width:900px">
+    <li><b>Mint is for actions only</b>, so the eye always knows what it can do</li>
+    <li><b>No drop shadows</b>, a flat page: the data has all the contrast</li>
+    <li><b>Hover is a mint outline</b>, the same everywhere</li>
+    <li><b>Built for two directions</b>: the whole app mirrors for Arabic from one set of components</li>
+  </ul>
+</div></section>
 
-  <!-- 4 · decisions -->
-  <section class="cs7-sec">
-    <h2>Five decisions</h2>
-    <div>
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 1</span>
-          <h3>A fixed dashboard, not a drag-and-drop builder</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>One fixed layout we take responsibility for: best performing, at risk, sales and channel mix.</dd></div>
-            <div><dt>Why</dt><dd>Customisation hands our job to the user. Having an opinion is the product.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-mintveo/mv-app-07-channel-deep-dive.webp" alt="Channel deep dive: four kinds of ROI for one channel and a recommendation" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap">One channel, four kinds of ROI, then a recommendation.</figcaption></figure>
-      </div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Four decisions, <span class="mint">and what each one traded</span></h2>
+  <div class="decs">
+    <div class="dec rv"><div class="dno">Decision 1</div><h3>A fixed dashboard, not a builder</h3>
+      <div class="dopts"><div><small>Option A</small><p>A drag-and-drop builder. Maximum freedom for every user.</p></div><div><small>Option B</small><p>One fixed layout that ends in a next step.</p></div></div>
+      <div class="dcall"><small>My call</small><p>One fixed layout we take responsibility for. Having an opinion is the product.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Less freedom for power users, so the analyst view stays one click away.</p></div>
+    <div class="dec rv"><div class="dno">Decision 2</div><h3>Tell the story before the dashboard</h3>
+      <div class="dopts"><div><small>Option A</small><p>Open straight on the dashboard after setup.</p></div><div><small>Option B</small><p>Show the gap first, in the merchant's own data.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Onboarding ends with a short story of the gap: the claims, the store, the difference.</p></div>
+      <p class="dtrade"><b>The trade-off</b> A few more seconds before the first dashboard, so honest numbers do not look like a broken tool.</p></div>
+    <div class="dec rv"><div class="dno">Decision 3</div><h3>A chart per data type</h3>
+      <div class="dopts"><div><small>Option A</small><p>One chart type everywhere, like every rival we audited.</p></div><div><small>Option B</small><p>A different plot for each kind of data.</p></div></div>
+      <div class="dcall"><small>My call</small><p>A chart per data type, each one checked with the PO.</p></div>
+      <p class="dtrade"><b>The trade-off</b> More chart types to design and keep consistent.</p></div>
+    <div class="dec rv"><div class="dno">Decision 4</div><h3>Figma for the system, AI for fast iteration</h3>
+      <div class="dopts"><div><small>Option A</small><p>Everything designed by hand in Figma.</p></div><div><small>Option B</small><p>Let AI generate the screens.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Brand, system and complex screens in Figma; fast iteration with AI after I taught it the system.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Time goes into rules and review, so the AI output stays on the system.</p></div>
+  </div>
+</div></section>
 
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 2</span>
-          <h3>Executives get a verdict: Invest, Keep or Kill</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>The executive screen ends in a decision per campaign, with the analyst view one click away to defend it.</dd></div>
-            <div><dt>Why</dt><dd>An executive wants the next move, not a chart.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-mintveo/mv-app-08-baseline-analysis.webp" alt="Baseline analysis: the share of sales that happens without media" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap">56% of these demo sales happen without media, so the screen says so before anyone claims credit.</figcaption></figure>
-      </div>
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">How I <span class="mint">work</span></h2>
+  <p class="lead rv">Brand, system and complex screens in Figma. Fast iteration with AI, after I taught it the design system, so my time goes to user stories and review.</p>
+  <div class="proc rv"><div><b>13</b><span>Platform versions, each with a change report</span></div><div><b>10</b><span>Campaign Enhancer versions, each frozen and handed over</span></div><div><b>4</b><span>Launch films made in code from the real screens</span></div></div>
+  <div class="loop rv">
+    <div><b>1 · The system sets the limits</b><p>Before every batch, the AI reads the token sheet and my rules: mint for actions only, no shadows, Poppins.</p></div>
+    <div><b>2 · It plans, I approve</b><p>The plan is where I catch an invented state or a control nobody could use.</p></div>
+    <div><b>3 · The data is locked</b><p>Each batch changes the interface only. The demo data is checked against the first version.</p></div>
+    <div><b>4 · I correct the drift</b><p>Once nine buttons drifted off the system. I added a 32 px size to the scale and moved them onto it.</p></div>
+  </div>
+  <div class="stage rv" style="margin-top:28px"><div class="clab2">Promo film, 15 s, made in code from the real prototype screens</div><div class="screen"><video src="assets/case-campaign-enhancer/ce-promo-15s.mp4" poster="assets/case-campaign-enhancer/ce-promo-15s-poster.jpg" muted loop playsinline controls preload="metadata" style="display:block;width:100%"></video></div></div>
+</div></section>
 
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 3</span>
-          <h3>Messy data checked in a conversation</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>A chatbot reads the upload and raises the problems worst first, in plain language.</dd></div>
-            <div><dt>Why</dt><dd>A 200-row error list stops people before they reach the model.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-mintveo/mv-app-05-data-review.webp" alt="Data review before modelling, with Edit data still available" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap">Edit data stays available right up to Start modelling.</figcaption></figure>
-      </div>
+<section class="res"><div class="wrap">
+  <h2 class="cap stitle rv">The result</h2>
+  <div class="nums rv" id="nums">
+    <div class="num"><b>Live</b><span>mintveo.com, the brand and the site</span></div>
+    <div class="num"><b><span data-to="100">100</span>+</b><span>Screens designed, the only designer</span></div>
+    <div class="num"><b data-to="3">3</b><span>Roles, each with its own dashboards</span></div>
+    <div class="num"><b data-to="2">2</b><span>Languages, English and Arabic</span></div>
+  </div>
+  <div class="notm rv"><span class="chip">Not measured yet</span>Merchant usage and attribution accuracy. Every number on this page comes from the demo store.</div>
+</div></section>
 
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 4</span>
-          <h3>Figma for the system, AI for fast iteration</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>Brand, system and complex screens in Figma. Fast iteration with AI, after I taught it the design system.</dd></div>
-            <div><dt>Why</dt><dd>Without the system, AI output turns generic. With it, my time goes to user stories and review.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="cs7-grid g2">
-          <div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-05-connectors.webp" alt="Design file: connectors screen for file upload or API" width="1600" height="1000" loading="lazy"></div>
-          <div class="c-shot"><img class="wide" src="assets/case-mintveo/mv-06-utm.webp" alt="Design file: UTM taxonomy screen" width="1600" height="1000" loading="lazy"></div>
-        </div><figcaption class="c-cap">Connectors, and the UTM taxonomy, where marketing data goes wrong first.</figcaption></figure>
-      </div>
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Who did what</h2>
+  <div class="who rv">
+    <div class="me"><h4>Me · only designer</h4><ul><li>Research and problem framing, with the PO</li><li>UI and flows, both projects</li><li>Brand and design system</li><li>mintveo.com, the marketing site</li><li>Campaign Enhancer working prototype</li></ul></div>
+    <div><h4>The team</h4><ul><li>The PO: product input and priorities</li><li>One developer: the build</li></ul></div>
+  </div>
+</div></section>
 
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 5</span>
-          <h3>A chart per data type</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>A different plot per data type, each one checked by the PO.</dd></div>
-            <div><dt>Why</dt><dd>Sameness reads as one endless chart. Variation gives the eye anchors.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-mintveo/mv-app-09-budget-optimization.webp" alt="Budget optimizer with up to three scenarios side by side" width="1600" height="1000" loading="lazy"></div><figcaption class="c-cap">Three budget scenarios side by side. One is an instruction, three is a decision.</figcaption></figure>
-      </div>
-    </div>
-  </section>
+<a class="next" href="case-zentry.html" aria-label="Next case: Zentry">
+  <div class="ntext"><small>Next case · 3 of 4</small><span class="cap">Zentry</span><span class="nsub">Visitor access, two apps for iOS and Android</span></div>
+  <div class="nimg"><img src="assets/case-zentry/zn-app-04-home.webp" alt="" style="object-position:center 20%"></div>
+  <span class="nbtn">View case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+</a>
 
-  <!-- 5 · where it is -->
-  <section class="cs7-sec">
-    <h2>Who did what</h2>
-    <table class="wdw"><tbody><tr><th scope="row">Research and problem framing</th><td>Me, with the PO</td></tr><tr><th scope="row">Prioritisation</th><td>The PO</td></tr><tr><th scope="row">UI and flows</th><td>Me</td></tr><tr><th scope="row">Brand and design system</th><td>Me</td></tr><tr><th scope="row">Marketing site (mintveo.com)</th><td>Me</td></tr><tr><th scope="row">Build</th><td>One developer</td></tr></tbody></table>
-  </section>
 
-  <!-- 6 · next -->
-  <section class="cs7-sec">
-    <a class="cs7-next" href="case-zentry.html"><span>Next case</span><strong>Zentry: visitor access apps for iOS and Android</strong></a>
-    <div class="cs7-end"><a href="index.html#work">All work</a><a href="screens.html">Every screen</a><a href="contact.html">Contact</a></div>
-  </section>
-</div>
-</main>
-<footer class="footer"><div class="wrap footer-in">
-  <span>© 2026 Mohamed Dhia Beldi · Product Designer</span>
-  <span><a href="mailto:dhiabeldi@gmail.com">dhiabeldi@gmail.com</a> · <a href="tel:+21651997020">+216 51 997 020</a></span>
-  <a href="#top">Back to top ↑</a>
-</div></footer>
-<script src="i18n-fr.js?v=27"></script>
-<script src="i18n.js?v=3"></script>
-<script src="transitions.js?v=2"></script>
-<script src="lets-talk.js?v=10"></script>
-<div id="tr-end" hidden></div>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, sibs = [...el.parentElement.querySelectorAll(':scope > .rv')], i = Math.max(sibs.indexOf(el), 0);
+    setTimeout(() => el.classList.add('in'), reduce ? 0 : i * 110);
+    if (el.hasAttribute('data-pins')) el.querySelectorAll('.pin').forEach((p, k) => p.style.transitionDelay = (0.5 + k * 0.25) + 's');
+    if (el.id === 'nums' && !reduce) el.querySelectorAll('[data-to]').forEach(n => { const to = +n.dataset.to, t0 = performance.now();
+      const st = now => { const k = Math.min((now - t0) / 1200, 1); n.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(st); }; requestAnimationFrame(st); });
+    io.unobserve(el);
+  }), { threshold: 0.18 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-pins]').forEach(st => { const pins = [...st.querySelectorAll('.pin')];
+    st.querySelectorAll('.legend li').forEach((li, k) => { li.addEventListener('mouseenter', () => pins[k] && pins[k].classList.add('hl')); li.addEventListener('mouseleave', () => pins[k] && pins[k].classList.remove('hl')); }); });
+  /* EN / AR */
+  const lt = document.getElementById('ltog2'), lf = document.getElementById('lflip');
+  const setL = ar => { lt.classList.toggle('ar', ar); lf.classList.toggle('ar', ar); lt.querySelectorAll('button').forEach(b => { const on = (b.dataset.l === 'ar') === ar; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  let la = reduce ? null : setInterval(() => setL(!lf.classList.contains('ar')), 3200);
+  lt.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { clearInterval(la); setL(b.dataset.l === 'ar'); }));
+  /* tokens -> button */
+  const USE = { default: ['p','on','sp','r','font','dur'], hover: ['ph','on','sp','r','font','dur'], active: ['pa','on','sp','r','font','dur'], focus: ['p','on','bf','sp','r','font'], disabled: ['g1','g4','sp','r','font'] };
+  const btn = document.getElementById('mvbtn'), toks = [...document.querySelectorAll('#tk .tok')], sb = [...document.querySelectorAll('.qstates button')];
+  const set = s => { btn.className = 'mvbtn ' + (s === 'default' ? '' : s); sb.forEach(b => b.classList.toggle('on', b.dataset.s === s)); toks.forEach(t => t.classList.toggle('on', USE[s].includes(t.dataset.t))); };
+  let i = 0, order = Object.keys(USE), auto = reduce ? null : setInterval(() => set(order[i = (i + 1) % order.length]), 2200);
+  sb.forEach(b => b.addEventListener('click', () => { clearInterval(auto); set(b.dataset.s); }));
+  set('default');
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>(() => { if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const l = new Lenis({ lerp: 0.12, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); })();</script>
+<script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
+  const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
+  const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
+<script id="short-fix-js">
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ARR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+  /* group consecutive .feat siblings (2 or more) into one switcher */
+  const groups = [];
+  document.querySelectorAll('.feat').forEach(f => {
+    const prev = f.previousElementSibling, g = groups[groups.length - 1];
+    if (g && g[g.length - 1] === prev) g.push(f); else groups.push([f]);
+  });
+  groups.filter(g => g.length > 1).forEach((feats, gi) => {
+    const sw = document.createElement('div'); sw.className = 'fsw';
+    const tabs = document.createElement('div'); tabs.className = 'ftabs'; tabs.setAttribute('role', 'tablist');
+    const stack = document.createElement('div'); stack.className = 'fstack';
+    const nav = document.createElement('div'); nav.className = 'fnav';
+    feats[0].before(sw); sw.append(tabs, stack, nav);
+    const btns = feats.map((f, i) => {
+      const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
+      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
+      b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
+      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      tabs.append(b); stack.append(f); return b;
+    });
+    nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
+    let cur = 0, auto = !reduce, timer = null, seen = false;
+    const DUR = 9000;
+    const show = (i, user) => {
+      cur = (i + feats.length) % feats.length;
+      feats.forEach((f, k) => f.classList.toggle('on', k === cur));
+      btns.forEach((b, k) => { b.classList.toggle('on', k === cur); b.setAttribute('aria-selected', k === cur); b.tabIndex = k === cur ? 0 : -1; b.classList.remove('run'); });
+      nav.querySelector('.fcount').textContent = (cur + 1) + ' of ' + feats.length;
+      const pins = feats[cur].querySelectorAll('.pin'); pins.forEach(p => { p.style.transition = 'none'; p.style.opacity = 0; p.style.transform = 'scale(.4)'; });
+      requestAnimationFrame(() => pins.forEach((p, k) => { p.style.transition = ''; p.style.transitionDelay = (0.15 + k * 0.12) + 's'; p.style.opacity = ''; p.style.transform = ''; }));
+      if (user) { auto = false; clearTimeout(timer); btns[cur].scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      else if (auto && seen) { void btns[cur].offsetWidth; btns[cur].style.setProperty('--dur', DUR + 'ms'); btns[cur].classList.add('run'); clearTimeout(timer); timer = setTimeout(() => show(cur + 1), DUR); }
+    };
+    btns.forEach((b, i) => {
+      b.addEventListener('click', () => show(i, true));
+      b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); const n = cur + (e.key === 'ArrowRight' ? 1 : -1); show(n, true); btns[cur].focus(); } });
+    });
+    nav.querySelector('.fnext').addEventListener('click', () => show(cur + 1, true));
+    sw.addEventListener('pointerenter', () => { if (auto) { clearTimeout(timer); btns[cur].classList.remove('run'); } });
+    sw.addEventListener('pointerleave', () => { if (auto && seen) show(cur); });
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
+    show(0);
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,281 +1,693 @@
 <!doctype html>
-<html lang="en" data-theme="violet">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>ZUMConnect by ZUM-IT · Case study · Mohamed Dhia Beldi</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mohamed Dhia Beldi">
-<meta property="og:title" content="ZUMConnect · Case study · Mohamed Dhia Beldi">
-<meta property="og:description" content="ZUMConnect: turning a hard, slow ERP into a simple B2B/B2C ordering portal. Rebuilt from a template into a white-label design system with a configurable 'flexible screen'. Live in the Infor LN Marketplace.">
-<meta property="og:url" content="https://dhiabeldi.github.io/case-zumconnect.html">
-<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer. Design systems, SaaS and B2B.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ZUMConnect · Case study · Mohamed Dhia Beldi">
-<meta name="twitter:description" content="ZUMConnect: turning a hard, slow ERP into a simple B2B/B2C ordering portal. Rebuilt from a template into a white-label design system with a configurable 'flexible screen'. Live in the Infor LN Marketplace.">
-<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta name="description" content="ZUMConnect: turning a hard, slow ERP into a simple B2B/B2C ordering portal. Rebuilt from a template into a white-label design system with a configurable 'flexible screen'. Live in the Infor LN Marketplace.">
+<title>ZUMConnect, case study · Dhia Beldi</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
-<link rel="stylesheet" href="v9.css?v=6">
-<link rel="stylesheet" href="calm.css?v=13">
-<link rel="stylesheet" href="lets-talk.css?v=4">
-<link rel="stylesheet" href="transitions.css?v=2">
-<script>/* v9.2 transitions.js: before the first paint, the language and how this page was reached */(function(d){try{var l=localStorage.getItem('portfolio-lang');if(l!=='en'&&l!=='fr')l=(navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en';d.lang=l}catch(e){}try{var h=JSON.parse(sessionStorage.getItem('tr-hand')||'null'),f=location.pathname.split('/').pop()||'index.html';if(h&&Date.now()-h.t<6000&&h.to===f){d.classList.add('tr-in','tr-in-'+h.kind);if(h.kind==='door')d.classList.add('cs-from-door')}}catch(e){}})(document.documentElement)</script>
-<link rel="expect" blocking="render" href="#tr-end">
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","round","public");</script></head>
-<body id="top" class="calm-case">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap nav-in">
-  <a class="brand" href="index.html"><span class="dot"></span>Dhia&nbsp;Beldi</a>
-  <nav class="nav-links" id="navlinks">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="projects.html" class="active">Projects</a>
-    <a href="contact.html">Contact</a>
-    <a class="nav-talk" href="contact.html#talk" data-talk="hire">Let's talk</a>
-  </nav>
-  <div class="nav-right">
-    <a class="nav-cv" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf" download>Download CV</a>
-    <a href="contact.html#talk" class="btn white sm" data-talk="hire">Let's talk <span class="arc">↗</span></a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  /* Case study v2 (27 Nov 2026). Pattern taken from the Behance cases Dhia picked (Axis, HeyLark, Talkie):
+     project overview grid, numbered problems, one architecture diagram, then big CLEAR screens, each with an outcome
+     headline and numbered callouts ON the screen saying exactly what changed. Same branding as the new home page. */
+  :root{--bg:#0c0c0c;--panel:#151515;--ink:#f2f2f0;--muted:rgba(242,242,240,.62);--line:rgba(255,255,255,.1);--glass:rgba(255,255,255,.08);
+    --sel:#0d99ff;--comp:#9747ff;--red:#ff6b5e;--mint:#3ddc97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  a{color:inherit}
+  .cap{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.94}
+  .mint{color:var(--mint)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+  section{padding:15vh 0}
+  .stitle{font-size:clamp(38px,5vw,78px);margin-bottom:18px}
+  .lead{font-size:clamp(16px,1.25vw,19px);line-height:1.55;color:rgba(242,242,240,.8);max-width:60ch}
+  .lead b{color:var(--ink);font-weight:600}
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .chip{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 "Inter Tight";padding:7px 11px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .chip.live{background:var(--sel);border-color:var(--sel);color:#fff}
+  .chip.live:before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}80%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+  .back{position:fixed;top:16px;left:16px;z-index:30;font:600 13px/1 "Inter Tight";padding:9px 13px;border-radius:99px;background:rgba(12,12,12,.75);border:1px solid var(--line);text-decoration:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:28px;height:52px;padding:0 10px 0 22px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);white-space:nowrap}
+  .dock .name{font-size:19px;font-weight:500;letter-spacing:-.02em;text-decoration:none}
+  .dock nav{display:flex;gap:20px}.dock nav a{font-size:15px;color:var(--muted);text-decoration:none}.dock nav a:hover{color:var(--ink)}
+  .dock .cv{height:34px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:500}
+
+  /* hero */
+  .hero{padding:13vh 0 14vh}
+  body{padding-bottom:96px}
+  .meta{font:500 12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:18px}
+  .meta b{color:var(--ink)}
+  .htitle{font-size:clamp(44px,5.4vw,88px)}
+  .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:start;margin-bottom:7vh}
+  .over{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+  .over div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .over div:nth-child(odd){padding-right:16px}
+  .over small{display:block;font:600 11px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:7px}
+  .over b{font-size:15.5px;font-weight:600}
+
+  /* stage: a clear, straight screen on its own panel */
+  .stage{position:relative;background:var(--panel);border:1px solid #232323;border-radius:20px;padding:clamp(14px,3vw,40px)}
+  .screen{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#fff}
+  .screen img{display:block;width:100%;height:auto}
+  .screen.crop{aspect-ratio:var(--ar)}
+  .screen.crop img{height:100%;object-fit:cover;object-position:top}
+  .pin{position:absolute;left:var(--x);top:var(--y);z-index:3;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--mint);color:#06120c;
+    font:700 13px/30px "Inter Tight";text-align:center;box-shadow:0 0 0 5px rgba(61,220,151,.28),0 6px 16px rgba(0,0,0,.35);transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .stage.in .pin{transform:scale(1)}
+  .pin.hl{box-shadow:0 0 0 9px rgba(61,220,151,.4),0 6px 16px rgba(0,0,0,.35)}
+  .legend{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:16px 28px;margin-top:22px}
+  .legend li{list-style:none;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15.5px;line-height:1.45;color:rgba(242,242,240,.82);cursor:default;transition:color .2s}
+  .legend li b{color:var(--ink);font-weight:600}
+  .legend li i{font-style:normal;width:30px;height:30px;border-radius:50%;background:rgba(61,220,151,.14);border:1.5px solid var(--mint);color:var(--mint);font:700 13px/27px "Inter Tight";text-align:center}
+  .legend li:hover{color:var(--ink)}
+
+  /* problem list */
+  .pains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .pain{border:1px solid rgba(255,107,94,.35);background:rgba(255,107,94,.05);border-radius:14px;padding:18px}
+  .pain b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--red);line-height:1}
+  .pain p{margin-top:10px;font-size:15px;line-height:1.45}
+  .olds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .old{position:relative;border-radius:10px;overflow:hidden;border:2px solid #e5484d;background:#fff}
+  .old img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;filter:grayscale(1) contrast(.92)}
+  .old span{position:absolute;left:8px;bottom:8px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:#e5484d;color:#fff}
+  .oldcap{margin-top:8px;font-size:13.5px;color:var(--muted)}
+  .bt{font:600 clamp(20px,2vw,28px)/1.15 "Inter Tight";letter-spacing:-.02em;margin:0 0 6px}
+  .bt b{font-weight:700;color:var(--red)}
+
+  /* architecture: one product, many clients */
+  .arch{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;gap:18px;align-items:center;margin-top:30px}
+  .abox{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02)}
+  .abox h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .abox.core{border-color:var(--mint);background:rgba(61,220,151,.05)}
+  .abox.core h4{color:var(--mint)}
+  .mods{display:flex;flex-wrap:wrap;gap:6px}
+  .mods span{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;background:#1d1d1d;border:1px solid #2c2c2c}
+  .arrow{font-size:28px;color:var(--mint)}
+  .client{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:#1a1a1a;margin-top:8px;font-size:13.5px;font-weight:600}
+  .client i{width:22px;height:22px;border-radius:6px}
+
+  /* feature blocks */
+  .feat{padding:13vh 0 0}
+  .fhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;margin-bottom:26px}
+  .fno{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+  .ftitle{font:700 clamp(26px,2.7vw,42px)/1.12 "Inter Tight";letter-spacing:-.03em}
+  .fdesc{margin-top:10px;font-size:clamp(15px,1.15vw,18px);line-height:1.5;color:rgba(242,242,240,.75);max-width:62ch}
+  .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,40px)}
+  .phone{border:7px solid #0a0a0a;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:375/760}
+  .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+
+  /* system */
+  .sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:24px}
+  .rules{display:grid;gap:12px;margin-top:6px}
+  .rules li{list-style:none;position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+  .rules li:before{content:"";position:absolute;left:0;top:.3em;width:15px;height:15px;border-radius:4px;background:rgba(61,220,151,.16);box-shadow:inset 0 0 0 1.5px var(--mint)}
+  .rules li:after{content:"";position:absolute;left:5px;top:calc(.3em + 3px);width:4px;height:7px;border:solid var(--mint);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .seg{display:inline-flex;position:relative;padding:4px;border-radius:99px;background:#f1f1f1;margin:4px 0 10px}
+  .seg button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 18px;border-radius:99px;color:#666;transition:color .25s}
+  .seg button.on{color:#fff}
+  .seg button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .seg.b i{transform:translateX(100%)}
+  .hint{font:600 12px/1 "Inter Tight";color:var(--mint);display:flex;gap:6px;align-items:center}
+  .store{--brand:#5cc6e2;font-family:Poppins,"Inter Tight",sans-serif;background:#f3f5f7;border-radius:14px;padding:18px;color:#111;transition:background .4s}
+  .store.b{--brand:#f2994a;background:#f7f4f0}
+  .stop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .slogo{font-weight:600;font-size:18px;color:var(--brand);transition:color .4s}
+  .ssearch{flex:1;margin:0 14px;height:34px;border-radius:99px;border:1.5px solid #cfd6dc;display:flex;align-items:center;padding:0 14px;font-size:12px;color:#888}
+  .sbanner{border-radius:12px;padding:20px;color:#fff;background:var(--brand);transition:background .4s;display:flex;justify-content:space-between;align-items:center}
+  .sbanner b{font-size:18px}.sbanner span{background:#fff;color:#111;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:600}
+  .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .sgrid div{background:#fff;border-radius:10px;padding:10px;font-size:11.5px;font-weight:600}
+  .sgrid div i{display:block;height:54px;border-radius:7px;background:#eceff2;margin-bottom:8px}
+  .sgrid div em{display:block;margin-top:8px;font-style:normal;text-align:center;border-radius:7px;padding:6px 0;background:var(--brand);transition:background .4s}
+  .smods{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .smods span{font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;background:#fff;border:1px solid #dde3e8;transition:opacity .3s}
+  .smods span.off{opacity:.35;text-decoration:line-through}
+
+  /* result */
+  .res{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border-top:1px solid var(--line)}
+  .num{padding:26px 18px 20px 0}
+  .num + .num{padding-left:22px;border-left:1px solid var(--line)}
+  .num b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(50px,6vw,96px);line-height:.9;color:var(--mint)}
+  .num > span{display:block;margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.4}
+  .notm{margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .notm .chip{border-style:dashed}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .who div{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.02)}
+  .who h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me h4{color:var(--mint)}
+  .who li{list-style:none;font-size:15.5px;line-height:1.5;padding:2px 0}
+  details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+  summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font:600 16px/1 "Inter Tight"}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-size:22px;color:var(--mint);transition:transform .3s}
+  details[open] summary:after{transform:rotate(45deg)}
+  details .in2{padding:0 20px 20px}
+  .next{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:12vh 5vw 22vh;max-width:1240px;margin:0 auto;text-decoration:none}
+  .next small{display:block;font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:14px}
+  .next .cap{font-size:clamp(48px,7vw,110px)}
+  .next .ar{font-size:44px;color:var(--mint);transition:transform .3s}
+  .next:hover .ar{transform:translate(6px,-6px)}
+
+  /* hover states for everything clickable */
+  details{transition:border-color .25s,background .25s}
+  details:hover{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.04)}
+  summary{transition:color .2s}
+  summary:hover{color:var(--mint)}
+  summary:hover:after{transform:scale(1.25)}
+  details[open] summary:hover:after{transform:rotate(45deg) scale(1.25)}
+  .back{transition:border-color .2s,background .2s,transform .2s}
+  .back:hover{border-color:var(--mint);background:rgba(61,220,151,.1);transform:translateX(-2px)}
+  .dock .name{transition:color .2s}.dock .name:hover{color:var(--mint)}
+  .dock nav a{transition:color .2s}
+  .dock .cv{transition:background .2s,transform .2s}.dock .cv:hover{background:var(--mint);transform:translateY(-1px)}
+  .next{transition:background .3s}.next:hover{background:rgba(61,220,151,.04)}
+  .next:hover .cap{color:var(--mint)}.next .cap{transition:color .3s}
+  .legend li{border-radius:10px;padding:6px;margin:-6px;transition:background .2s,color .2s}
+  .legend li:hover{background:rgba(61,220,151,.06)}
+  .seg button{transition:color .25s,background .2s}
+
+  /* clear back button: solid pill, arrow in a mint circle */
+  .back{display:inline-flex!important;align-items:center;gap:9px;font:600 14px/1 "Inter Tight"!important;padding:6px 16px 6px 6px!important;
+    background:#1e1e1e!important;border:1px solid rgba(255,255,255,.28)!important;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .back .bk{width:28px;height:28px;border-radius:50%;background:var(--mint);color:#06120c;display:grid;place-items:center;font-size:15px;font-weight:700;transition:transform .2s}
+  .back:hover{background:var(--mint)!important;color:#06120c;border-color:var(--mint)!important}
+  .back:hover .bk{background:#06120c;color:var(--mint);transform:translateX(-2px)}
+
+  /* v3 additions */
+  .stat{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:600 12px/1 "Inter Tight";color:var(--muted);padding:7px 11px;border:1px dashed var(--line);border-radius:99px}
+  .stat .live{font-weight:700;color:#06120c;background:var(--mint);padding:3px 7px;border-radius:99px}
+  .duo{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:center}
+  .screen.phone1{border-radius:22px;border:6px solid #0a0a0a}
+  .blurnote{position:absolute;right:10px;top:10px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.75);color:#fff}
+  .dsnums,.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--line)}
+  .dsnums div,.proc div{padding:18px 16px 4px 0}
+  .dsnums div + div,.proc div + div{padding-left:18px;border-left:1px solid var(--line)}
+  .dsnums b,.proc b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,68px);line-height:.9;color:var(--mint)}
+  .dsnums span,.proc span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.4}
+  .clab2{font:600 12.5px/1.3 "Inter Tight";color:var(--muted);margin-bottom:14px}
+  /* next case card: clear limits, whole card clickable */
+  .next{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:center;max-width:1240px;margin:0 auto 22vh!important;
+    padding:clamp(22px,3.5vw,44px)!important;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:#141414;position:relative;overflow:hidden;
+    transition:border-color .3s,background .3s,transform .3s!important}
+  .next:hover{border-color:var(--mint);background:#122019!important;transform:translateY(-3px)}
+  .next .ntext .cap{font-size:clamp(48px,6vw,96px)}
+  .next .nsub{display:block;margin-top:14px;font-size:15px;color:var(--muted)}
+  .next .nimg{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:16/10;background:#fff}
+  .next .nimg img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+  .next:hover .nimg img{transform:scale(1.04)}
+  .next .nbtn{position:absolute;left:clamp(22px,3.5vw,44px);bottom:clamp(22px,3.5vw,44px);display:inline-flex;align-items:center;gap:8px;font:600 14px/1 "Inter Tight";
+    padding:11px 16px;border-radius:99px;background:var(--ink);color:#111;transition:background .25s}
+  .next:hover .nbtn{background:var(--mint)}
+  .next .ar{display:none}
+  @media (max-width:900px){.duo{grid-template-columns:1fr}.duo .phone1{max-width:240px;margin:0 auto}
+    .dsnums,.proc{grid-template-columns:1fr}.dsnums div + div,.proc div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .next{grid-template-columns:1fr;padding-bottom:80px!important}}
+
+  /* token -> role -> component anatomy (real ZUMConnect variables) */
+  .tk{padding:clamp(18px,3vw,36px)}
+  .tkcols{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:16px;align-items:start}
+  .tkcol h4,.dsmap h5{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
+  .tok{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;border:1px solid transparent;font:600 13px/1.2 ui-monospace,Consolas,monospace;color:rgba(242,242,240,.75);transition:background .25s,border-color .25s,color .25s,opacity .25s;opacity:.55}
+  .tok i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-style:normal}
+  .tok i.num{display:grid;place-items:center;font:700 10.5px/1 "Inter Tight";color:var(--ink);background:#222}
+  .tok em{font-style:normal;font:500 11.5px/1 "Inter Tight";color:var(--muted)}
+  .tok.on{opacity:1;color:var(--ink);background:rgba(61,220,151,.08);border-color:rgba(61,220,151,.5)}
+  .tkarrow{align-self:center;color:var(--mint);font-size:22px;padding-top:30px}
+  .tkcomp{display:flex;flex-direction:column}
+  .qtywrap{background:#f7f7f7;border-radius:14px;padding:38px 20px;display:grid;place-items:center}
+  .qty{--b:#e5e7eb;display:flex;align-items:center;gap:8px;padding:8px;border:1.5px solid var(--b);border-radius:8px;background:#fff;font-family:Poppins,sans-serif;transition:border-color .25s,box-shadow .25s,opacity .25s;width:200px;justify-content:space-between}
+  .qty button{width:34px;height:34px;border-radius:6px;border:0;font:600 18px/1 Poppins,sans-serif;background:#f3f4f6;color:#1c1c1c;cursor:default}
+  .qty .plus{background:#63cae5;color:#fff}
+  .qty .qv{font:600 16px/1 Poppins,sans-serif;color:#1c1c1c}
+  .qty.hover{--b:#d1d5db}.qty.hover .plus{background:#74d6e9}
+  .qty.focus{--b:#63cae5;box-shadow:0 0 0 3px rgba(99,202,229,.25)}
+  .qty.disabled{background:#f3f4f6}.qty.disabled .qv{color:#9ca3af}.qty.disabled button{background:#e5e7eb;color:#9ca3af}
+  .qty.error{--b:#ef4444}.qty.error .qv{color:#ef4444}
+  .qstates{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .qstates button{border:1px solid var(--line);background:transparent;color:var(--muted);font:600 12.5px/1 "Inter Tight";padding:8px 12px;border-radius:99px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .qstates button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
+  .qstates button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+  .qnote{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .dsmap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .dsmap div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dsmap div:hover{border-color:rgba(61,220,151,.45)}
+  .dsmap p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.78)}
+  @media (max-width:900px){.tkcols{grid-template-columns:1fr}.tkarrow{transform:rotate(90deg);justify-self:center;padding:0}.dsmap{grid-template-columns:1fr 1fr}}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:3px}
+
+  @media (max-width:900px){
+    section{padding:10vh 0}
+    .wrap{padding:0 16px}
+    .hgrid,.sys{grid-template-columns:1fr;gap:28px}
+    .pains{grid-template-columns:1fr 1fr}
+    .olds{grid-template-columns:1fr}
+    .arch{grid-template-columns:1fr}.arch .arrow{transform:rotate(90deg);justify-self:center}
+    .legend{grid-template-columns:1fr!important}
+    .fhead{grid-template-columns:1fr;gap:6px}
+    .phones{gap:10px}.phone{border-width:4px;border-radius:18px}
+    .nums{grid-template-columns:1fr 1fr}.num:nth-child(3){padding-left:0;border-left:0}.num{border-bottom:1px solid var(--line)}
+    .who{grid-template-columns:1fr}
+    .pin{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:11px;line-height:24px}
+    .dock{gap:14px;padding:0 6px 0 16px;height:48px;bottom:14px}.dock .name{font-size:16px}.dock nav{gap:12px}.dock nav a{font-size:14px}
+    .next{padding:10vh 16px 20vh}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.pin{transform:scale(1)}}
+</style>
+<style id="dock-fix">
+  /* dock: one height, one centre line, even gaps (30 Nov) */
+  .dock{display:flex;align-items:center;gap:18px;height:56px;padding:0 10px 0 24px;background:rgba(18,18,18,.84);border-color:rgba(255,255,255,.12)}
+  .dock .name{display:inline-flex;align-items:center;height:36px;font-size:18px;line-height:1;font-weight:600}
+  .dock nav{display:flex;align-items:center;gap:4px}
+  .dock nav a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:15px;line-height:1;color:var(--muted);text-decoration:none;transition:color .2s,background .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+  .dock nav a.here{color:var(--ink);background:rgba(255,255,255,.1)}
+  .dock nav a.cv{height:36px;padding:0 18px;margin-left:6px;background:var(--ink);color:var(--bg)!important;font-weight:600}
+  .dock nav a.cv:hover,.dock nav a.cv.here{background:#3ddc97;color:#06140d!important}
+  .dock nav a.cv.here{box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+  @media (max-width:720px){
+    .dock{gap:8px;height:50px;padding:0 6px 0 16px}
+    .dock .name{font-size:15px;height:32px}
+    .dock nav{gap:0}
+    .dock nav a{height:32px;padding:0 10px;font-size:13.5px}
+    .dock nav a.cv{height:32px;padding:0 13px;margin-left:4px}
+  }
+  @media (max-width:360px){.dock .name{display:none}.dock{padding-left:8px}}
+</style>
+<style id="short-fix">
+  /* shorter pages (30 Nov): tighter sections */
+  section{padding:9vh 0}
+  .hero{padding:11vh 0 8vh}
+  .stitle{margin-bottom:12px}
+  .feat{padding:7vh 0 0}
+  .next{padding:7vh 5vw 14vh}
+  /* feature switcher: one stage per project, tabs swap the feature in place */
+  .fsw{margin-top:28px}
+  .ftabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+  .ftabs::-webkit-scrollbar{display:none}
+  .ftab{position:relative;flex:none;display:inline-flex;align-items:center;gap:10px;max-width:320px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.025);color:rgba(242,242,240,.62);font:600 14px/1.25 "Inter Tight";text-align:left;cursor:pointer;overflow:hidden;transition:color .2s,border-color .2s,background .2s}
+  .ftab b{font:700 12px/1 "Inter Tight";color:var(--muted)}
+  .ftab span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ftab:hover{color:var(--ink);border-color:rgba(255,255,255,.28)}
+  .ftab.on{color:var(--ink);border-color:var(--mint);background:rgba(61,220,151,.07)}
+  .ftab.on b{color:var(--mint)}
+  .ftab i{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--mint)}
+  .ftab.on.run i{animation:fprog var(--dur,9s) linear forwards}
+  @keyframes fprog{to{width:100%}}
+  .fstack{display:grid}
+  .fstack>.feat{grid-area:1/1;padding-top:6px;opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+  .fstack>.feat.on{opacity:1;visibility:visible;transition:opacity .45s}
+  .fstack>.feat .rv{opacity:1;transform:none}
+  .fstack>.feat.on .pin{transform:scale(1)}
+  .fnav{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font:600 13.5px/1 "Inter Tight";color:var(--muted)}
+  .fnav button{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:700 14px/1 "Inter Tight";padding:11px 16px;border-radius:99px;cursor:pointer;transition:border-color .2s,color .2s}
+  .fnav button:hover{border-color:var(--mint);color:var(--mint)}
+  @media (max-width:900px){
+    section{padding:7vh 0}
+    .phones{flex-wrap:nowrap!important;gap:12px!important}
+    .phones .screen.phone{width:calc(50% - 6px)!important;border-width:4px!important;border-radius:20px!important}
+    .ftab{max-width:240px;padding:10px 12px;font-size:13px}
+  }
+  @media (prefers-reduced-motion:reduce){.ftab.on.run i{animation:none;width:100%}}
+</style>
+<style id="title-fix">
+  /* titles sized to stay on one line (30 Nov) */
+  .stitle{font-size:clamp(28px,3.4vw,54px);text-wrap:balance}
+  .ftitle{font-size:clamp(20px,1.9vw,30px);text-wrap:balance}
+  .htitle{font-size:clamp(40px,4.6vw,76px)}
+  .next .ntext .cap{font-size:clamp(36px,4.6vw,72px);white-space:nowrap}
+  .dec h3,.sent h2{text-wrap:balance}
+</style>
+<style id="lead-numbers">
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 6px;border-top:1px solid rgba(255,255,255,.22);border-bottom:1px solid var(--line)}
+  .kpis div{padding:16px 18px 16px 0}.kpis div+div{padding-left:18px;border-left:1px solid var(--line)}
+  .kpis b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(34px,3.4vw,50px);line-height:1;color:#3ddc97}
+  .kpis span{display:block;margin-top:6px;font-size:14px;line-height:1.35;color:rgba(242,242,240,.72)}
+  @media (max-width:900px){.kpis{grid-template-columns:1fr 1fr}.kpis div:nth-child(3){padding-left:0;border-left:0}.kpis div:nth-child(n+3){border-top:1px solid var(--line)}}
+  .decs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .dec{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dec:hover{border-color:rgba(61,220,151,.45)}
+  .dno{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .dec h3{font:700 21px/1.25 "Inter Tight";color:var(--ink);margin:10px 0 16px;text-wrap:balance}
+  .dopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dopts div,.dcall{border-radius:10px;padding:12px;background:rgba(255,255,255,.035)}
+  .dec small{display:block;font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:7px}
+  .dec p{font-size:14.5px;line-height:1.45;color:rgba(242,242,240,.82)}
+  .dcall{margin-top:10px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.35)}
+  .dcall small{color:#3ddc97}.dcall p{color:var(--ink)}
+  .dtrade{margin-top:12px}.dtrade b{color:var(--ink);font-weight:600;margin-right:4px}
+  @media (max-width:900px){.decs{grid-template-columns:1fr}.dopts{grid-template-columns:1fr}}
+</style>
+<style id="a11y-fix">
+  .pchip,.lbl b,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i,.stat,.legend li{font-size:max(12px,1em)}
+  .pchip,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i{font-size:12px}
+  .skip{position:fixed;left:16px;top:-60px;z-index:100;padding:12px 16px;border-radius:10px;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight",sans-serif;text-decoration:none;transition:top .2s}
+  .skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://dhiabeldi.github.io/case-zumconnect.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhia Beldi">
+<meta property="og:title" content="ZUMConnect · Case study · Dhia Beldi">
+<meta property="og:description" content="One ordering portal for every client, live on Infor LN. Five features and the design system behind them.">
+<meta property="og:url" content="https://dhiabeldi.github.io/case-zumconnect.html">
+<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZUMConnect · Case study · Dhia Beldi">
+<meta name="twitter:description" content="One ordering portal for every client, live on Infor LN. Five features and the design system behind them.">
+<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta name="theme-color" content="#0c0c0c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dock" aria-label="Main">
+  <a class="name" href="index.html">Dhia Beldi</a>
+  <nav><a href="projects.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></nav>
+</header>
+
+
+<a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>All work</a>
+
+<!-- HERO -->
+<header class="hero" id="main"><div class="wrap">
+  <div class="meta rv"><b>ZUMConnect</b> · B2B ordering portal · case 1 of 4</div>
+  <div class="hgrid">
+    <h1 class="cap htitle rv">One portal.<br>Every client<br><span class="mint">sets it up.</span></h1>
+    <div class="rv">
+      <p class="lead">Business customers order and track deliveries on a portal connected to their ERP (Infor LN). I turned a slow, confusing portal into <b>one product that every client sets up for itself</b>.</p>
+      <div class="over" style="margin-top:22px">
+        <div><small>My role</small><b>Only product designer</b></div>
+        <div><small>Status</small><b>Live on Infor LN</b></div>
+        <div><small>Team</small><b>PO, BA, 4+ devs, QA</b></div>
+        <div><small>Users</small><b>30+ across 2 clients</b></div>
+        <div><small>Platform</small><b>Web + mobile web</b></div>
+        <div><small>Scope</small><b>Audit, flows, DS, every screen</b></div>
+      </div>
+    </div>
   </div>
+  <div class="kpis rv"><div><b>30+</b><span>active users</span></div><div><b>2</b><span>client companies</span></div><div><b>~4</b><span>working sessions to add a client</span></div><div><b>Live</b><span>on the Infor LN Marketplace</span></div></div>
+  <div class="stage rv"><div class="screen"><img src="assets/case-zumconnect/zc-after-dashboard.webp" alt="ZUMConnect dashboard, Dhia's redesign"></div></div>
 </div></header>
 
-<main id="main" class="calm">
-<!-- 26 Oct 2026: shortened after Ben O'Hear's feedback (full version: versions/_backups/case-zumconnect.before-short-20261026.html).
-     Same 7-block pattern, fewer words: options A/B removed from the decisions, shorter captions. -->
-<div class="wrap">
-  <div class="cs7-top"><a class="cs7-back" href="index.html#work">All work</a></div>
-
-  <!-- 1 · header -->
-  <section class="cs7-sec cs7-hero" aria-labelledby="cs-title">
-    <p class="c-kick"><span>ZUM-IT · B2B ordering portal · case 1 of 3</span></p>
-    <h1 id="cs-title">ZUMConnect</h1>
-    <p class="cs7-lede">A website where business customers order and track deliveries, connected to the company’s main business software (Infor LN, an ERP). I turned a slow, confusing portal into simple ordering, as one product that every client sets up for itself.</p>
-    <dl class="cs7-facts">
-      <div><dt>My role</dt><dd>Product Designer (UI/UX)</dd></div>
-      <div><dt>Worked with</dt><dd>A Business Analyst and the dev team</dd></div>
-      <div><dt>Timeline</dt><dd>Since Dec 2024</dd></div>
-      <div><dt>Status</dt><dd><span class="c-status live">Live, 2 clients</span></dd></div>
-    </dl>
-    <figure class="c-shot"><img src="assets/case-zumconnect/zc-orders-crop.webp" alt="ZUMConnect account view: order counts first, then baskets and the sales orders table with a status column" width="1176" height="674"></figure>
-  </section>
-
-
-  <!-- 26 Oct 2026: evidence at a glance (other-AI audit) -->
-  <section class="cs7-sec">
-    <h2>In 30 seconds</h2>
-    <dl class="cs7-tldr">
-      <div><dt>The problem</dt><dd>A template portal with raw ERP data on every page and a checkout total of 2.20E+29 EUR.</dd></div>
-      <div><dt>Who it is for</dt><dd>Sales staff and factory-floor workers who want to place an order and get back to work.</dd></div>
-      <div><dt>What I did</dt><dd>I reviewed 12 sections in writing, then rebuilt the portal one part at a time, so sales never stopped.</dd></div>
-      <div><dt>The key decision</dt><dd>One product for every client: each feature is built once, and every client turns on only what it needs (I call it the "flexible screen").</dd></div>
-      <div><dt>The result</dt><dd>Live on the Infor LN Marketplace with 2 clients. A new client onboards in about four working sessions.</dd></div>
-    </dl>
-  </section>
-
-
-  <!-- 27 Oct 2026: who did what (audit round 2) -->
-  <section class="cs7-sec">
-    <h2>Outcome</h2>
-    <dl class="cs7-stats">
-      <div><dt>Live</dt><dd>In the Infor LN Marketplace</dd></div>
-      <div><dt>2</dt><dd>Clients on one product, each under its own brand</dd></div>
-      <div><dt>30+</dt><dd>Active users across the 2 client companies</dd></div>
-      <div><dt>~4</dt><dd>Working sessions to onboard a new client</dd></div>
-      <div><dt>Not measured</dt><dd>Support volume, task time and conversion before vs after</dd></div>
-    </dl>
-    <p class="cs7-muted">Setting up a new client is now a short configuration talk, not a design project: their colours and logo plus the features they need. The product is still growing and I keep adding to it.</p>
-    <p class="cs7-note">Real counts only. Task time and conversion were not tracked before and after, so no improvement percentage is claimed.</p>
-  </section>
-
-  <!-- 2 · in 30 seconds -->
-  <section class="cs7-sec">
-    <h2>Evidence at a glance</h2>
-    <dl class="cs7-tldr"><div><dt>Status</dt><dd>Live on the Infor LN Marketplace, used by 2 clients</dd></div><div><dt>Team</dt><dd>Only designer in a Scrum team: 4+ developers, QA, a business analyst, the PO</dd></div><div><dt>My role</dt><dd>Product Designer (UI/UX): review of the old portal, user flows, design system, specifications for developers, checking the build</dd></div><div><dt>What is validated</dt><dd>In production with 2 client companies and 30+ active users. A new client onboards in about 4 working sessions. Checked through client feedback and the Jira tickets we solve after each release: most are functional bugs, not UX or UI issues. That is a ticket review, not a formal usability test.</dd></div><div><dt>What is not measured</dt><dd>Task time, conversion and support volume before vs after</dd></div></dl>
-  </section>
-
-  <!-- 3 · what I found -->
-  <section class="cs7-sec">
-    <h2>What I found</h2>
-    <p class="cs7-muted">Before asking to rebuild anything, I wrote an audit of 12 sections of the live portal. These are the real screens as I found them (order numbers and partner names blurred).</p>
-    <div class="cs7-grid g3">
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-login.webp" alt="Inherited login screen with no product name and decorative blobs" width="1600" height="758" loading="lazy"></div><figcaption class="c-cap"><b>Login.</b> Nothing says what you are logging into.</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-dashboard.webp" alt="Inherited dashboard taken over by an AI assistant panel" width="1600" height="758" loading="lazy"></div><figcaption class="c-cap"><b>Dashboard.</b> An assistant that did not work held the best space.</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-catalogue.webp" alt="Inherited catalogue with image-not-found tiles and test categories" width="1600" height="759" loading="lazy"></div><figcaption class="c-cap"><b>Catalogue.</b> "Image not found" tiles and categories called "test 0001".</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-search.webp" alt="Inherited search returning an unrelated product" width="1600" height="758" loading="lazy"></div><figcaption class="c-cap"><b>Search.</b> It searched every field, so results were unrelated.</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-invoices.webp" alt="Inherited invoices table with duplicated column names" width="1600" height="758" loading="lazy"></div><figcaption class="c-cap"><b>Invoices.</b> Two columns called "Date", three called "Amount".</figcaption></figure>
-      <figure class="cs7-fig"><div class="c-shot"><img class="crop" src="assets/case-zumconnect/zc-before-shipments.webp" alt="Inherited shipment lines table wider than the screen" width="1600" height="758" loading="lazy"></div><figcaption class="c-cap"><b>Shipments.</b> The status a buyer came for sat off screen.</figcaption></figure>
+<!-- THE PROBLEM -->
+<section><div class="wrap">
+  <h2 class="cap stitle rv">The problem</h2>
+  <p class="lead rv">Before asking to rebuild anything, I audited 12 sections of the live portal in writing. Four problems stood out.</p>
+  <div class="pains">
+    <div class="pain rv"><b>01</b><p>Raw ERP data and ERP words on every page, for people who are not ERP experts.</p></div>
+    <div class="pain rv"><b>02</b><p>A checkout that showed a total of <strong style="color:#ff6b5e">2.20E+29 EUR</strong>.</p></div>
+    <div class="pain rv"><b>03</b><p>Search matched every field, so results were unrelated.</p></div>
+    <div class="pain rv"><b>04</b><p>Each client asked for its own version, which would split the product.</p></div>
+  </div>
+  <div style="margin-top:8vh">
+    <div class="bt rv"><b>Before</b> · the portal I inherited, not my design</div>
+    <div class="olds">
+      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-basket.webp" alt="Old checkout" style="object-position:right center"><span>Not my design</span></div><p class="oldcap">Checkout: four buttons in four colours, and a 2.20E+29 EUR total.</p></div>
+      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-invoices.webp" alt="Old invoices"><span>Not my design</span></div><p class="oldcap">Invoices: two columns called "Date", three called "Amount".</p></div>
+      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-catalogue.webp" alt="Old catalogue"><span>Not my design</span></div><p class="oldcap">Catalogue: "image not found" tiles, categories called "test 0001".</p></div>
     </div>
-    <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-zumconnect/zc-before-basket.webp" alt="Inherited basket and checkout with four coloured buttons and a total of 2.20E+29 EUR" width="1567" height="886" loading="lazy"></div><figcaption class="c-cap"><b>Checkout.</b> Four buttons in four colours, and a total of 2.20E+29 EUR. The screen that ends in money was the least finished.</figcaption></figure>
-  </section>
+  </div>
+</div></section>
 
-  <!-- 4 · what I put to the business -->
-  <section class="cs7-sec">
-    <h2>What I put to the business</h2>
-    <div class="cs7-methods">
-      <div class="cs7-method"><span class="t">Method 1</span><strong>Redesign the existing solution</strong><span>New look, quick MVP.</span></div>
-      <div class="cs7-method chosen"><span class="t">Method 2 · chosen</span><strong>Redefine the core</strong><span>Rank every need (must, should, could, won’t), rework the user journey, new interface.</span></div>
-    </div>
-    <p class="cs7-muted">The business chose Method 2. Four decisions followed.</p>
-  </section>
+<!-- THE IDEA -->
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">The idea: <span class="mint">one product</span></h2>
+  <p class="lead rv">Instead of a version per client, every feature is built once. Each client brings its colours and logo, and switches on only the modules it needs.</p>
+  <div class="arch rv">
+    <div class="abox"><h4>Built once</h4><div class="mods"><span>Design system</span><span>Screens</span><span>Flows</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox core"><h4>Modules</h4><div class="mods"><span>Banner</span><span>Popular products</span><span>Our products</span><span>Orders</span><span>Invoices</span><span>Shipments</span><span>FAQ</span><span>Contact</span></div></div>
+    <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+    <div class="abox"><h4>Each client</h4><div class="client"><i style="background:#5cc6e2"></i>Client A · its theme + 6 modules</div><div class="client"><i style="background:#f2994a"></i>Client B · its theme + 4 modules</div></div>
+  </div>
+</div></section>
 
-  <!-- 26 Oct 2026: the honest mistake (other-AI audit asked for one) -->
-  <section class="cs7-sec">
-    <h2>What I got wrong first</h2>
-    <p>At the start, I designed features the way Infor LN shows them: same fields, same order, same ERP words. It felt safe because it matched the system. Then I stepped back and asked who actually uses the portal. Not ERP experts: floor workers, managers, and buyers who log in to check an order.</p>
-    <p>So I changed the rule. Every new feature starts from what that user group needs to do, in their own words, with the ERP detail one click away. I design for the least patient user, because if it works for them, it works for everyone.</p>
-  </section>
+<!-- WHAT I DESIGNED: real features from the requirement documents, Figma frames with callouts -->
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="cap stitle rv">Five features <span class="mint">I designed</span></h2>
+  <p class="lead rv">From about 20 features I designed for ZUMConnect, these five show the thinking best. Every one started with the logic, written down, before any screen.</p>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">A new client is a theme and a list of modules, not a new design</h3><p class="fdesc">The admin builds each page from sections. Each one has a settings card, and the preview updates as you edit, for desktop and mobile separately.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/flex-builder.webp" alt="The flexible screen: page settings with section cards and a live preview"><span class="pin" style="--x:31%;--y:15.4%">1</span><span class="pin" style="--x:48.5%;--y:31.8%">2</span><span class="pin" style="--x:23%;--y:36.5%">3</span><span class="pin" style="--x:25.8%;--y:71%">4</span><span class="pin" style="--x:76%;--y:28%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Desktop and mobile</b> set separately</span></li><li><i>2</i><span><b>A Visible tag</b> on every section</span></li><li><i>3</i><span><b>Banner</b>: an image or a product, single or carousel of 3 to 5</span></li><li><i>4</i><span><b>This page only</b> by default, all pages is optional</span></li><li><i>5</i><span><b>Live preview</b> while editing</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Availability is checked per item, before the order is confirmed</h3><p class="fdesc">Buyers asked "when can I get the full quantity?". I answered seven logic questions with the team before drawing: one date per item, it informs the delivery date but never limits it.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="stage rv" data-pins><div class="duo"><div class="screen"><img src="assets/zum-figma/atp-confirm.webp" alt="Item availability popup on the basket, desktop"><span class="pin" style="--x:35%;--y:26%">1</span><span class="pin" style="--x:36.5%;--y:44.4%">2</span><span class="pin" style="--x:66.5%;--y:77%">3</span></div><div class="screen phone1"><img src="assets/zum-figma/atp-confirm-mobile.webp" alt="Item availability popup, mobile"></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>One availability date per item</b>, no partial answers</span></li><li><i>2</i><span><b>Later than wanted shows in red</b>, before committing</span></li><li><i>3</i><span><b>Ignore or Confirm</b> the whole basket, on web and mobile</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">No quotation leaves without an address</h3><p class="fdesc">A quotation could be sent with no delivery address. I moved the address step in front of Send, as a bottom sheet, and designed every state it can be in.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/quote-4-states.webp" alt="Four states of the delivery address step on mobile"><span class="pin" style="--x:14.8%;--y:9%">1</span><span class="pin" style="--x:39.1%;--y:9%">2</span><span class="pin" style="--x:63.1%;--y:9%">3</span><span class="pin" style="--x:87.4%;--y:9%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Several addresses</b>: pick one</span></li><li><i>2</i><span><b>Only one</b>: confirm it</span></li><li><i>3</i><span><b>None saved yet</b>: create one, without leaving</span></li><li><i>4</i><span><b>Could not load</b>: try again, nothing is lost</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Compare up to five products, see only what differs</h3><p class="fdesc">Buyers compared spec sheets by hand. I cut what did not earn its place: "Add both" went, because every column already has its own action.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/compare-differences.webp" alt="Product comparison with only the differences shown"><span class="pin" style="--x:17%;--y:16.3%">1</span><span class="pin" style="--x:78%;--y:16.3%">2</span><span class="pin" style="--x:26.7%;--y:46.8%">3</span><span class="pin" style="--x:11.6%;--y:50%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Tabs</b> by type of information</span></li><li><i>2</i><span><b>Only differences</b> in one switch</span></li><li><i>3</i><span><b>One clear action</b> per product</span></li><li><i>4</i><span><b>Grouped rows</b>: specification, price, logistics</span></li></ul></div>
+  </div>
+  <div class="feat">
+    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle">Hundreds of partners, still readable</h3><p class="fdesc">Partner structures were two flat lists. I designed a tree with expand and focus. The prototype showed a big tree only fits at about 6% zoom, so "Expand all" stops at 40 cards, and says so.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/tree-limit-blurred.webp" alt="Partner tree view with the 40-card notice (partner names blurred)"><span class="pin" style="--x:48%;--y:24.6%">1</span><span class="pin" style="--x:74.4%;--y:35.4%">2</span><span class="pin" style="--x:56%;--y:94.7%">3</span><span class="blurnote">Partner names blurred</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Find any partner</b> by name or code</span></li><li><i>2</i><span><b>Expand all</b> and Collapse all</span></li><li><i>3</i><span><b>The limit is on the view, never on the data</b>, and the screen says it</span></li></ul></div>
+  </div>
+</div></section>
 
-  <!-- 5 · decisions -->
-  <section class="cs7-sec">
-    <h2>Four decisions</h2>
-    <div>
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 1</span>
-          <h3>Rebuild, but ship it module by module</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>Rebuild instead of patching, and ship clean modules every sprint instead of one big launch.</dd></div>
-            <div><dt>Why</dt><dd>The template caused the mess. Patching would have locked it in, and the business could not stop selling.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-zumconnect/zc-month-crop.webp" alt="Rebuilt account view: this month's orders open in place" width="1158" height="556" loading="lazy"></div><figcaption class="c-cap">The month's orders open in place, not on a second page.</figcaption></figure>
-      </div>
-
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 2</span>
-          <h3>One build for every client: the flexible screen</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>Every feature lives in one system, and each client switches on what it uses.</dd></div>
-            <div><dt>Why</dt><dd>A version per client forks the product. One fixed release ships features nobody asked for.</dd></div>
-            <div><dt>What makes it work</dt><dd>The design system: a new client is its own colours and logo plus the features it chose, not a new design. <a href="#design-system">See how it is built</a>.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot"><img src="assets/case-zumconnect/zc-home.webp" class="wide" alt="The storefront every client gets: search, the client's brand, then popular products" width="1440" height="3523" loading="lazy"></div><figcaption class="c-cap">Every client gets this storefront, with their own brand and only their modules.</figcaption></figure>
-      </div>
-
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 3</span>
-          <h3>Build what the product needs, not every one-off request</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>Separate what the product must be able to do from the way one client asked for it.</dd></div>
-            <div><dt>Why</dt><dd>One-off requests were fragmenting a product that has to work for every kind of business.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="c-shot cs7-rail"><img src="assets/case-zumconnect/zc-filter-rail.webp" alt="Persistent filter rail: price range, quick price bands, brand, body type and fuel" width="278" height="1270" loading="lazy"></div><figcaption class="c-cap">"Find an item" became a filter rail. Our assumption: buyers start from a budget and a brand, not a product name.</figcaption></figure>
-      </div>
-
-      <div class="cs7-dec">
-        <div>
-          <span class="cs7-dn">Decision 4</span>
-          <h3>Business speed and UX quality, both</h3>
-          <dl class="cs7-opts">
-            <div class="mine"><dt>My call</dt><dd>A review loop for each part: I walk the developers through the design, they build it, and I check their build before release.</dd></div>
-            <div><dt>Why</dt><dd>The business wanted it running. The loop kept quality without slowing them down.</dd></div>
-          </dl>
-        </div>
-        <figure class="cs7-fig"><div class="cs7-pair">
-          <div class="c-shot"><img src="assets/case-zumconnect/zc-m-home-top.webp" alt="ZUMConnect on a phone: search, the client's banner and popular products" width="375" height="812" loading="lazy"></div>
-          <div class="c-shot"><img src="assets/case-zumconnect/zc-m-grid.webp" alt="ZUMConnect on a phone: the catalogue in a two-up grid" width="375" height="977" loading="lazy"></div>
-        </div><figcaption class="c-cap">The same modules on a phone, for the factory floor.</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- 28 Oct 2026: the design system as its own section (Daniel Vinersar's feedback, point 1) -->
-  <section class="cs7-sec" id="design-system" aria-labelledby="ds-h">
-    <h2 id="ds-h">The design system behind it</h2>
-    <p>The flexible screen only works because of the design system. Every client runs the same screens. What changes is a theme and a list of modules. I built the system from scratch in Figma and I maintain it.</p>
-
-    <div class="ds-grid">
-      <div class="ds-block">
-        <h3>How the design tokens are organised (the named colours, sizes and spacing that design and code share)</h3>
-        <ol class="ds-layers">
-          <li><b>Base scales.</b> Greys from 50 to 400, spacing of 8, 12, 16, 24 and 32, radius of 8, 12, 24 and full, one type scale in Poppins.</li>
-          <li><b>Roles on top.</b> Text primary and secondary, page and elevated backgrounds, the default border, the brand colours, and a status family where every colour has its own light background (success, warning, info, error).</li>
-          <li><b>Components use roles, never fixed values.</b> Buttons, inputs, cards and tables are built from roles, so changing a client’s colours updates every screen at once.</li>
-        </ol>
-        <p class="cs7-muted">One rule keeps it small: no new token for a one-off. A value off the scale uses the closest existing token, and a real gap is logged for later. The file is built from small parts up (atomic design): foundations, basic elements, combined components, full sections, mobile and guidelines.</p>
-      </div>
-
-      <div class="ds-block">
-        <h3>What a client's setup contains</h3>
-        <div class="ds-config" role="img" aria-label="Illustration of a client setup: a theme with brand colours and logo, then a list of page sections, each switched on or off">
-          <div class="ds-config-row"><span class="k">Theme</span><span class="v"><i class="sw" style="background:#63CAE5"></i><i class="sw" style="background:#0D0E10"></i>Brand colours and logo</span></div>
-          <div class="ds-config-row"><span class="k">Modules</span><span class="v">Each page section switched on or off</span></div>
-          <ul class="ds-mods" data-no-i18n>
-            <li class="on">Banner</li><li class="on">Popular products</li><li class="on">Our products</li><li>FAQ</li><li class="on">Contact</li>
-          </ul>
-          <div class="ds-config-row"><span class="k">Per section</span><span class="v">Content, display and scope</span></div>
-        </div>
-        <p class="cs7-muted">In the flexible screen, each section is a settings card with a Visible tag. A banner, for example, is an image or a product, a single banner or a carousel of 3 to 5 slides, on this page only or on every page that has a banner slot. Desktop and mobile are set separately, and every field a client can retype has a language selector.</p>
-      </div>
-    </div>
-
-    <div class="ds-block">
-      <h3>The same screen, two clients</h3>
-      <div class="ds-twin">
-        <div class="ds-store" style="--b:#63CAE5;--b-ink:#0D0E10;--b-soft:#E8F7FB">
-          <div class="ds-st-bar"><span class="ds-logo" data-no-i18n>Brand A</span><span class="ds-search">Search the catalogue</span></div>
-          <div class="ds-st-banner"><b>Spring offers</b><span class="ds-btn">Shop now</span></div>
-          <div class="ds-st-cards"><div class="ds-card"><i></i><b>Product</b><span class="ds-btn">Add to basket</span></div><div class="ds-card"><i></i><b>Product</b><span class="ds-btn">Add to basket</span></div></div>
-          <div class="ds-st-foot">Banner on · FAQ off</div>
-        </div>
-        <div class="ds-store" style="--b:#1F7A4D;--b-ink:#FFFFFF;--b-soft:#E6F2EC">
-          <div class="ds-st-bar"><span class="ds-logo" data-no-i18n>Brand B</span><span class="ds-search">Search the catalogue</span></div>
-          <div class="ds-st-cards"><div class="ds-card"><i></i><b>Product</b><span class="ds-btn">Add to basket</span></div><div class="ds-card"><i></i><b>Product</b><span class="ds-btn">Add to basket</span></div></div>
-          <div class="ds-st-faq"><b>FAQ</b><span>How do I track an order?</span></div>
-          <div class="ds-st-foot">Banner off · FAQ on</div>
-        </div>
-      </div>
-      <p class="c-cap"><b>Illustration of the theming</b>, with two made-up brands, not real clients. Same components and the same layout: only the theme and the modules change.</p>
-    </div>
-
-    <div class="ds-block">
-      <h3>How the developers use it</h3>
-      <ul class="ds-list">
-        <li>Every value is a Figma variable, and I use the same names as the developers, so the design and the code always match.</li>
-        <li>Screens are grouped by flow under a page header, with a short user story next to each screen and every state designed: empty, loading, error, very long data.</li>
-        <li>Before a release, I check the build against the design system and log every difference as a ticket.</li>
+<!-- SYSTEM -->
+<section><div class="wrap">
+  <h2 class="cap stitle rv">The system <span class="mint">behind it</span></h2>
+  <div class="sys">
+    <div class="rv">
+      <p class="lead">One product for every client only works because of the design system. I built it from scratch in Figma and I maintain it.</p>
+      <div class="dsnums"><div><b>103</b><span>components</span></div><div><b>873</b><span>variants</span></div><div><b>29</b><span>pages</span></div></div>
+      <ul class="rules" style="margin-top:16px">
+        <li><b>Base scales:</b> greys, spacing 8 to 32, radius, one type scale</li>
+        <li><b>Roles on top:</b> text, backgrounds, borders, brand, status</li>
+        <li><b>Components use roles, never fixed values</b>, so a client's colours update every screen at once</li>
+        <li><b>Same names as the developers</b>, so design and code always match</li>
       </ul>
+      <h3 class="bt" style="margin-top:30px;color:var(--ink)">Same screen, two clients</h3>
+      <div class="seg" id="seg"><i></i><button type="button" class="on" data-b="a" aria-pressed="true">Client A</button><button type="button" data-b="b" aria-pressed="false">Client B</button></div>
+      <div class="hint"><svg width="14" height="14" viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#3ddc97" stroke="#fff" stroke-width="1.2"/></svg>Try it: new theme and modules, same components (made-up brands)</div>
     </div>
-  </section>
+    <div class="stage rv"><div class="store" id="store">
+      <div class="stop"><span class="slogo" id="slogo">Client A</span><span class="ssearch">Search the catalogue</span><span style="font-size:18px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span></div>
+      <div class="sbanner"><b id="sban">Spring offers</b><span>Shop now</span></div>
+      <div class="sgrid"><div><i></i>Product<em>Add to basket</em></div><div><i></i>Product<em>Add to basket</em></div><div><i></i>Product<em>Add to basket</em></div></div>
+      <div class="smods" id="smods"><span>Banner</span><span>Popular products</span><span>Our products</span><span class="m4">FAQ</span><span class="m5">Contact</span></div>
+    </div></div>
+  </div>
+</div></section>
 
-  <!-- 6 · outcome -->
-  <section class="cs7-sec">
-    <h2>Who did what</h2>
-    <table class="wdw"><tbody><tr><th scope="row">Research (audit of the template)</th><td>Me</td></tr><tr><th scope="row">Problem framing</th><td>Me, with the PO</td></tr><tr><th scope="row">Prioritisation</th><td>The PO decides, I propose</td></tr><tr><th scope="row">UI and flows</th><td>Me</td></tr><tr><th scope="row">Design system</th><td>Me</td></tr><tr><th scope="row">Specs and design QA</th><td>Me, with QA</td></tr><tr><th scope="row">Build</th><td>4+ developers</td></tr></tbody></table>
-  </section>
-
-  <!-- 7 · next -->
-  <section class="cs7-sec">
-    <a class="cs7-next" href="case-mintveo.html"><span>Next case</span><strong>Mintveo: marketing analytics platform</strong></a>
-    <div class="cs7-end"><a href="index.html#work">All work</a><a href="screens.html">Every screen</a><a href="contact.html">Contact</a></div>
-  </section>
+<div class="wrap" style="margin-top:-4vh;margin-bottom:12vh">
+  <h3 class="bt rv" style="color:var(--ink)">From token to component</h3>
+  <p class="lead rv" style="margin-bottom:22px">The real variables from the ZUMConnect Figma library. Switch the state: the component below is built from them, and the tokens it uses light up.</p>
+  <div class="tk stage rv" id="tk">
+    <div class="tkcols">
+      <div class="tkcol"><h4>1 · Base</h4>
+        <span class="tok" data-t="gray100"><i style="background:#f3f4f6"></i>gray/100<em>#f3f4f6</em></span>
+        <span class="tok" data-t="gray200"><i style="background:#e5e7eb"></i>gray/200<em>#e5e7eb</em></span>
+        <span class="tok" data-t="brand"><i style="background:#63cae5"></i>brand/primary<em>#63cae5</em></span>
+        <span class="tok" data-t="red"><i style="background:#ef4444"></i>status/error<em>#ef4444</em></span>
+        <span class="tok" data-t="sp"><i class="num">8</i>spacing-2xs<em>8 px</em></span>
+        <span class="tok" data-t="rad"><i class="num">8</i>radius-s<em>8 px</em></span>
+        <span class="tok" data-t="font"><i class="num">Aa</i>body/m-semibold<em>Poppins 16 / 600</em></span>
+      </div>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol"><h4>2 · Roles</h4>
+        <span class="tok" data-t="txt"><i style="background:#1c1c1c"></i>text/primary<em>#1c1c1c</em></span>
+        <span class="tok" data-t="txtd"><i style="background:#9ca3af"></i>text/disabled<em>#9ca3af</em></span>
+        <span class="tok" data-t="bd"><i style="background:#e5e7eb"></i>border/default<em>gray/200</em></span>
+        <span class="tok" data-t="bh"><i style="background:#d1d5db"></i>border/hover<em>#d1d5db</em></span>
+        <span class="tok" data-t="bf"><i style="background:#63cae5"></i>border/focus<em>brand/primary</em></span>
+        <span class="tok" data-t="be"><i style="background:#ef4444"></i>border/error<em>status/error</em></span>
+        <span class="tok" data-t="bgs"><i style="background:#f3f4f6"></i>BG/secondary<em>gray/100</em></span>
+      </div>
+      <div class="tkarrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+      <div class="tkcol tkcomp"><h4>3 · Component</h4>
+        <div class="qtywrap"><div class="qty" id="qty"><button type="button" tabindex="-1" aria-hidden="true">−</button><span class="qv">1</span><button type="button" class="plus" tabindex="-1" aria-hidden="true">+</button></div></div>
+        <div class="qstates" role="group" aria-label="Component state">
+          <button type="button" class="on" data-s="default">Default</button><button type="button" data-s="hover">Hover</button><button type="button" data-s="focus">Focus</button><button type="button" data-s="disabled">Disabled</button><button type="button" data-s="error">Error</button>
+        </div>
+        <p class="qnote">Quantity selector · 33 variants · web, mobile compact, mobile full</p>
+      </div>
+    </div>
+  </div>
+  <div class="dsmap rv">
+    <div><h5>Foundations</h5><p>Font scale · Colour · Spacing &amp; radius · Icons</p></div>
+    <div><h5>Atoms</h5><p>Buttons · Input · Checkbox &amp; radio · Switch · Tags · Tooltip · Breadcrumb · Loader · Stepper · View toggle</p></div>
+    <div><h5>Molecules</h5><p>Cards · Tables · Dropdown · Search bar · Filter · Calendar · Tabs</p></div>
+    <div><h5>Organisms</h5><p>Headers · Footer · Navbar · Side panel · Pop-ups · Banners · Notifications · Rich text · Flexible screen · Carousel</p></div>
+    <div><h5>Mobile + guidelines</h5><p>Mobile DS (adds, never changes web) · Motion · Accessibility · Component intake</p></div>
+  </div>
 </div>
-</main>
-<footer class="footer"><div class="wrap footer-in">
-  <span>© 2026 Mohamed Dhia Beldi · Product Designer</span>
-  <span><a href="mailto:dhiabeldi@gmail.com">dhiabeldi@gmail.com</a> · <a href="tel:+21651997020">+216 51 997 020</a></span>
-  <a href="#top">Back to top ↑</a>
-</div></footer>
-<script src="i18n-fr.js?v=27"></script>
-<script src="i18n.js?v=3"></script>
-<script src="transitions.js?v=2"></script>
-<script src="lets-talk.js?v=10"></script>
-<div id="tr-end" hidden></div>
+
+<!-- HOW I WORK -->
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Four decisions, <span class="mint">and what each one traded</span></h2>
+  <div class="decs">
+    <div class="dec rv"><div class="dno">Decision 1</div><h3>Rebuild, but ship it module by module</h3>
+      <div class="dopts"><div><small>Option A</small><p>Patch the template we inherited. Fastest, but it locks the mess in.</p></div><div><small>Option B</small><p>Rebuild it all and launch once. Clean, but sales stop while we wait.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Rebuild instead of patching, and ship a clean module every sprint.</p></div>
+      <p class="dtrade"><b>The trade-off</b> A longer road than one big launch, but the business never stopped selling.</p></div>
+    <div class="dec rv"><div class="dno">Decision 2</div><h3>One build for every client</h3>
+      <div class="dopts"><div><small>Option A</small><p>A version per client. Each one fits, and the product forks.</p></div><div><small>Option B</small><p>One fixed release. Simple, and clients get features they never asked for.</p></div></div>
+      <div class="dcall"><small>My call</small><p>The flexible screen: every feature lives once, each client switches on what it uses.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Every feature has to work for every client, so each one is designed for the general case first.</p></div>
+    <div class="dec rv"><div class="dno">Decision 3</div><h3>What the product needs, not every one-off request</h3>
+      <div class="dopts"><div><small>Option A</small><p>Build each request exactly as one client asked.</p></div><div><small>Option B</small><p>Say no to anything outside the plan.</p></div></div>
+      <div class="dcall"><small>My call</small><p>Separate what the product must be able to do from the way one client asked for it.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Some requests take longer, because they come back as a feature every client can use.</p></div>
+    <div class="dec rv"><div class="dno">Decision 4</div><h3>Business speed and UX quality, both</h3>
+      <div class="dopts"><div><small>Option A</small><p>Ship as fast as the developers can build.</p></div><div><small>Option B</small><p>A design sign-off gate before anything is built.</p></div></div>
+      <div class="dcall"><small>My call</small><p>A review loop per part: I walk the developers through the design, they build, I check the build before release.</p></div>
+      <p class="dtrade"><b>The trade-off</b> Every part passes through me twice, before and after the build.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:4vh"><div class="wrap">
+  <h2 class="cap stitle rv">How I <span class="mint">work</span></h2>
+  <p class="lead rv">The logic comes first, in writing, before any screen. For each feature I write the UI/UX chapter of the requirement document: the user story, the flows, the rules and every state.</p>
+  <div class="proc rv"><div><b>28</b><span>UI/UX audit tickets, written and filed</span></div><div><b>~23</b><span>Requirement documents, UI/UX chapter</span></div><div><b>13</b><span>Sprint design reviews, build vs design</span></div></div>
+  <div class="stage rv" style="margin-top:28px"><div class="clab2">Every state drawn, each with its user story, rules and decisions underneath</div><div class="screen"><img src="assets/zum-figma/quote-board.webp" alt="Quotation address states with their written specification"></div></div>
+</div></section>
+
+<!-- RESULT -->
+<section class="res"><div class="wrap">
+  <h2 class="cap stitle rv">The result</h2>
+  <div class="nums rv" id="nums">
+    <div class="num"><b>Live</b><span>On the Infor LN Marketplace</span></div>
+    <div class="num"><b data-to="2">2</b><span>Client companies on one product, each under its own brand</span></div>
+    <div class="num"><b><span data-to="30">30</span>+</b><span>Active users across the 2 clients</span></div>
+    <div class="num"><b>~<span data-to="4">4</span></b><span>Working sessions to set up a new client</span></div>
+  </div>
+  <p class="lead rv" style="margin-top:22px;font-size:15.5px">Every feature on this page is live in ZUMConnect, designed by me from requirement to build check.</p>
+  <div class="notm rv"><span class="chip">Not measured</span>Task time, conversion and support volume before vs after were not tracked, so no improvement percentage is claimed.</div>
+</div></section>
+
+<!-- WHO + HOW -->
+<section><div class="wrap">
+  <h2 class="cap stitle rv">Who did what</h2>
+  <div class="who rv">
+    <div class="me"><h4>Me · only designer</h4><ul><li>Audit of the old portal</li><li>User flows and every screen</li><li>The design system, built and maintained</li><li>Specs for developers, build checks</li></ul></div>
+    <div><h4>The team · Scrum</h4><ul><li>The product owner</li><li>A business analyst</li><li>4+ developers</li><li>QA</li></ul></div>
+  </div>
+</div></section>
+
+<a class="next" href="case-mintveo.html" aria-label="Next case: Mintveo">
+  <div class="ntext"><small>Next case · 2 of 4</small><span class="cap">Mintveo</span><span class="nsub">Ad tracking, attribution and campaign management</span></div>
+  <div class="nimg"><img src="assets/case-mintveo/mv-app-06-insights-overview.webp" alt=""></div>
+  <span class="nbtn">View case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+</a>
+
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, sibs = [...el.parentElement.querySelectorAll(':scope > .rv')], i = Math.max(sibs.indexOf(el), 0);
+    setTimeout(() => el.classList.add('in'), reduce ? 0 : i * 110);
+    if (el.hasAttribute('data-pins')) el.querySelectorAll('.pin').forEach((p, k) => p.style.transitionDelay = (0.5 + k * 0.25) + 's');
+    if (el.id === 'nums') countUp(el);
+    io.unobserve(el);
+  }), { threshold: 0.18 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  function countUp(box) { if (reduce) return; box.querySelectorAll('[data-to]').forEach(n => { const to = +n.dataset.to, t0 = performance.now();
+    const st = now => { const k = Math.min((now - t0) / 1200, 1); n.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(st); }; requestAnimationFrame(st); }); }
+  /* hover a legend item -> highlight its pin */
+  document.querySelectorAll('[data-pins]').forEach(st => { const pins = [...st.querySelectorAll('.pin')];
+    st.querySelectorAll('.legend li').forEach((li, k) => { li.addEventListener('mouseenter', () => pins[k] && pins[k].classList.add('hl')); li.addEventListener('mouseleave', () => pins[k] && pins[k].classList.remove('hl')); }); });
+  /* theming demo */
+  const seg = document.getElementById('seg'), store = document.getElementById('store'), logo = document.getElementById('slogo'), ban = document.getElementById('sban'), mods = document.getElementById('smods');
+  const set = b => { const isB = b === 'b'; seg.classList.toggle('b', isB); store.classList.toggle('b', isB);
+    seg.querySelectorAll('button').forEach(x => { const on = x.dataset.b === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    logo.textContent = isB ? 'Client B' : 'Client A'; ban.textContent = isB ? 'New season' : 'Spring offers'; mods.querySelector('.m4').classList.toggle('off', isB); };
+  let auto = reduce ? null : setInterval(() => set(store.classList.contains('b') ? 'a' : 'b'), 3200);
+  seg.querySelectorAll('button').forEach(x => x.addEventListener('click', () => { clearInterval(auto); set(x.dataset.b); }));
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>(() => { if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const l = new Lenis({ lerp: 0.12, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); })();</script>
+<script>
+/* token anatomy: each state lists the tokens the component uses */
+(() => {
+  const USE = {
+    default: ['gray100','gray200','brand','sp','rad','font','txt','bd','bgs'],
+    hover: ['gray200','brand','sp','rad','font','txt','bh','bgs'],
+    focus: ['brand','sp','rad','font','txt','bf','bgs'],
+    disabled: ['gray100','gray200','sp','rad','font','txtd','bd'],
+    error: ['red','brand','sp','rad','font','be','bgs']
+  };
+  const qty = document.getElementById('qty'), toks = [...document.querySelectorAll('#tk .tok')], btns = [...document.querySelectorAll('.qstates button')];
+  if (!qty) return;
+  const set = st => { qty.className = 'qty ' + (st === 'default' ? '' : st);
+    btns.forEach(b => b.classList.toggle('on', b.dataset.s === st));
+    toks.forEach(t => t.classList.toggle('on', USE[st].includes(t.dataset.t))); };
+  let i = 0, order = Object.keys(USE), auto = setInterval(() => set(order[i = (i + 1) % order.length]), 2200);
+  btns.forEach(b => b.addEventListener('click', () => { clearInterval(auto); set(b.dataset.s); }));
+  set('default');
+})();
+</script>
+<script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
+  const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
+  const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
+<script id="short-fix-js">
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ARR = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+  /* group consecutive .feat siblings (2 or more) into one switcher */
+  const groups = [];
+  document.querySelectorAll('.feat').forEach(f => {
+    const prev = f.previousElementSibling, g = groups[groups.length - 1];
+    if (g && g[g.length - 1] === prev) g.push(f); else groups.push([f]);
+  });
+  groups.filter(g => g.length > 1).forEach((feats, gi) => {
+    const sw = document.createElement('div'); sw.className = 'fsw';
+    const tabs = document.createElement('div'); tabs.className = 'ftabs'; tabs.setAttribute('role', 'tablist');
+    const stack = document.createElement('div'); stack.className = 'fstack';
+    const nav = document.createElement('div'); nav.className = 'fnav';
+    feats[0].before(sw); sw.append(tabs, stack, nav);
+    const btns = feats.map((f, i) => {
+      const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
+      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
+      b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
+      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      tabs.append(b); stack.append(f); return b;
+    });
+    nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
+    let cur = 0, auto = !reduce, timer = null, seen = false;
+    const DUR = 9000;
+    const show = (i, user) => {
+      cur = (i + feats.length) % feats.length;
+      feats.forEach((f, k) => f.classList.toggle('on', k === cur));
+      btns.forEach((b, k) => { b.classList.toggle('on', k === cur); b.setAttribute('aria-selected', k === cur); b.tabIndex = k === cur ? 0 : -1; b.classList.remove('run'); });
+      nav.querySelector('.fcount').textContent = (cur + 1) + ' of ' + feats.length;
+      const pins = feats[cur].querySelectorAll('.pin'); pins.forEach(p => { p.style.transition = 'none'; p.style.opacity = 0; p.style.transform = 'scale(.4)'; });
+      requestAnimationFrame(() => pins.forEach((p, k) => { p.style.transition = ''; p.style.transitionDelay = (0.15 + k * 0.12) + 's'; p.style.opacity = ''; p.style.transform = ''; }));
+      if (user) { auto = false; clearTimeout(timer); btns[cur].scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      else if (auto && seen) { void btns[cur].offsetWidth; btns[cur].style.setProperty('--dur', DUR + 'ms'); btns[cur].classList.add('run'); clearTimeout(timer); timer = setTimeout(() => show(cur + 1), DUR); }
+    };
+    btns.forEach((b, i) => {
+      b.addEventListener('click', () => show(i, true));
+      b.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); const n = cur + (e.key === 'ArrowRight' ? 1 : -1); show(n, true); btns[cur].focus(); } });
+    });
+    nav.querySelector('.fnext').addEventListener('click', () => show(cur + 1, true));
+    sw.addEventListener('pointerenter', () => { if (auto) { clearTimeout(timer); btns[cur].classList.remove('run'); } });
+    sw.addEventListener('pointerleave', () => { if (auto && seen) show(cur); });
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
+    show(0);
+  });
+})();
+</script>
 </body>
 </html>

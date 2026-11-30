@@ -1,189 +1,484 @@
 <!doctype html>
-<html lang="en" data-theme="violet">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
-<title>Projects · Mohamed Dhia Beldi</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Mohamed Dhia Beldi">
-<meta property="og:title" content="Projects · Mohamed Dhia Beldi">
-<meta property="og:description" content="Four case studies across three products designed end-to-end: ZUMConnect (live white-label B2B portal), Zentry (access-management apps on iOS and Android, in testing) and Mintveo (marketing-analytics SaaS: the MMM platform and Campaign Enhancer).">
-<meta property="og:url" content="https://dhiabeldi.github.io/projects.html">
-<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer. Design systems, SaaS and B2B.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Projects · Mohamed Dhia Beldi">
-<meta name="twitter:description" content="Four case studies across three products designed end-to-end: ZUMConnect (live white-label B2B portal), Zentry (access-management apps on iOS and Android, in testing) and Mintveo (marketing-analytics SaaS: the MMM platform and Campaign Enhancer).">
-<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=2">
-<meta name="description" content="Four case studies across three products designed end-to-end: ZUMConnect (live white-label B2B portal), Zentry (access-management apps on iOS and Android, in testing) and Mintveo (marketing-analytics SaaS: the MMM platform and Campaign Enhancer).">
+<title>Work · Dhia Beldi</title>
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
-<link rel="stylesheet" href="v9.css?v=6">
-<link rel="stylesheet" href="screens.css?v=2">
-<link rel="stylesheet" href="lets-talk.css?v=4">
-<link rel="stylesheet" href="transitions.css?v=2">
-<script>/* v9.2 transitions.js: before the first paint, the language and how this page was reached */(function(d){try{var l=localStorage.getItem('portfolio-lang');if(l!=='en'&&l!=='fr')l=(navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en';d.lang=l}catch(e){}try{var h=JSON.parse(sessionStorage.getItem('tr-hand')||'null'),f=location.pathname.split('/').pop()||'index.html';if(h&&Date.now()-h.t<6000&&h.to===f){d.classList.add('tr-in','tr-in-'+h.kind);if(h.kind==='door')d.classList.add('cs-from-door')}}catch(e){}})(document.documentElement)</script>
-<link rel="expect" blocking="render" href="#tr-end">
-<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","round","public");</script></head>
-<body id="top">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap nav-in">
-  <a class="brand" href="index.html"><span class="dot"></span>Dhia&nbsp;Beldi</a>
-  <nav class="nav-links" id="navlinks">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="cv.html">CV</a>
-    <a href="projects.html" class="active">Projects</a>
-    <a href="contact.html">Contact</a>
-    <a class="nav-talk" href="contact.html#talk" data-talk="hire">Let's talk</a>
-  </nav>
-  <div class="nav-right">
-    <a class="nav-cv" href="assets/cv-3a7b1ab257ba/Mohamed-Dhia-Beldi-CV-EN.pdf" download>Download CV</a>
-    <a href="contact.html#talk" class="btn white sm" data-talk="hire">Let's talk <span class="arc">↗</span></a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
-  </div>
-</div></header>
+  /* Case study v2 (27 Nov 2026). Pattern taken from the Behance cases Dhia picked (Axis, HeyLark, Talkie):
+     project overview grid, numbered problems, one architecture diagram, then big CLEAR screens, each with an outcome
+     headline and numbered callouts ON the screen saying exactly what changed. Same branding as the new home page. */
+  :root{--bg:#0c0c0c;--panel:#151515;--ink:#f2f2f0;--muted:rgba(242,242,240,.62);--line:rgba(255,255,255,.1);--glass:rgba(255,255,255,.08);
+    --sel:#0d99ff;--comp:#9747ff;--red:#ff6b5e;--mint:#3ddc97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;
+    background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:22px 22px}
+  a{color:inherit}
+  .cap{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.005em;line-height:.94}
+  .mint{color:var(--mint)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 5vw}
+  section{padding:15vh 0}
+  .stitle{font-size:clamp(38px,5vw,78px);margin-bottom:18px}
+  .lead{font-size:clamp(16px,1.25vw,19px);line-height:1.55;color:rgba(242,242,240,.8);max-width:60ch}
+  .lead b{color:var(--ink);font-weight:600}
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  .chip{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 "Inter Tight";padding:7px 11px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+  .chip.live{background:var(--sel);border-color:var(--sel);color:#fff}
+  .chip.live:before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.6s ease-out infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}80%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
+  .back{position:fixed;top:16px;left:16px;z-index:30;font:600 13px/1 "Inter Tight";padding:9px 13px;border-radius:99px;background:rgba(12,12,12,.75);border:1px solid var(--line);text-decoration:none;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:28px;height:52px;padding:0 10px 0 22px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(24px) saturate(1.8);backdrop-filter:blur(24px) saturate(1.8);white-space:nowrap}
+  .dock .name{font-size:19px;font-weight:500;letter-spacing:-.02em;text-decoration:none}
+  .dock nav{display:flex;gap:20px}.dock nav a{font-size:15px;color:var(--muted);text-decoration:none}.dock nav a:hover{color:var(--ink)}
+  .dock .cv{height:34px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg)!important;font-weight:500}
 
-<main id="main"><section class="page-head"><div class="wrap">
-  <span class="lab">Projects</span>
-  <h1>Products I designed <span class="cy">from start to finish</span></h1>
-  <p class="sub">Five case studies. Start with ZUMConnect, the live ordering portal I design at ZUM-IT. The others: visitor access apps, a marketing analytics platform and its sales-tracking tool at Mintveo, and a freelance brand and design system for RAPP Frontline. Each card opens the full story.</p>
-</div></section>
+  /* hero */
+  .hero{padding:13vh 0 14vh}
+  body{padding-bottom:96px}
+  .meta{font:500 12px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:18px}
+  .meta b{color:var(--ink)}
+  .htitle{font-size:clamp(44px,5.4vw,88px)}
+  .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:start;margin-bottom:7vh}
+  .over{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+  .over div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .over div:nth-child(odd){padding-right:16px}
+  .over small{display:block;font:600 11px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:7px}
+  .over b{font-size:15.5px;font-weight:600}
 
-<section class="section" style="padding-top:34px"><div class="wrap">
+  /* stage: a clear, straight screen on its own panel */
+  .stage{position:relative;background:var(--panel);border:1px solid #232323;border-radius:20px;padding:clamp(14px,3vw,40px)}
+  .screen{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);background:#fff}
+  .screen img{display:block;width:100%;height:auto}
+  .screen.crop{aspect-ratio:var(--ar)}
+  .screen.crop img{height:100%;object-fit:cover;object-position:top}
+  .pin{position:absolute;left:var(--x);top:var(--y);z-index:3;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--mint);color:#06120c;
+    font:700 13px/30px "Inter Tight";text-align:center;box-shadow:0 0 0 5px rgba(61,220,151,.28),0 6px 16px rgba(0,0,0,.35);transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+  .stage.in .pin{transform:scale(1)}
+  .pin.hl{box-shadow:0 0 0 9px rgba(61,220,151,.4),0 6px 16px rgba(0,0,0,.35)}
+  .legend{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:16px 28px;margin-top:22px}
+  .legend li{list-style:none;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15.5px;line-height:1.45;color:rgba(242,242,240,.82);cursor:default;transition:color .2s}
+  .legend li b{color:var(--ink);font-weight:600}
+  .legend li i{font-style:normal;width:30px;height:30px;border-radius:50%;background:rgba(61,220,151,.14);border:1.5px solid var(--mint);color:var(--mint);font:700 13px/27px "Inter Tight";text-align:center}
+  .legend li:hover{color:var(--ink)}
 
-  <!-- 4 Nov 2026: one lead case (ZUMConnect, highest score across 5 lenses in options/lead-case-20261104/lead-case-review.md),
-       then the other four as compact cards. The company groups are folded into each card's label. -->
-  <p class="he-lab">Lead case study</p>
-  <a class="wk wk-row wk-lead" id="zumconnect" href="case-zumconnect.html" data-wk="zumconnect">
-    <div class="wk-stage" aria-hidden="true" data-no-i18n><span class="wk-dots"></span><span class="wk-floor"></span><span class="wk-orbit"></span>
-      <span class="wk-scr" style="--img:url('assets/case-zumconnect/zc-home.webp');--ir:2.447"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-    <div class="wk-body">
-      <div class="wk-top"><span class="wk-k">ZUM-IT · ZUMConnect</span><span class="wk-st on">Live on the Infor Marketplace</span></div>
-      <h2 class="wk-t">One ordering portal for every client</h2>
-      <p>Slow business software turned into simple online ordering. Each feature is built once, and every client turns on only what it needs.</p>
-      <ul class="wk-did">
-        <li>I reviewed 12 sections of the live portal in writing, then rebuilt it one part at a time, so sales never stopped.</li>
-        <li>I built the design system behind it: a new client gets its own colours and chosen features, not a new design.</li>
-      </ul>
-      <div class="wk-facts"><span><small>My role</small>Product Designer (UI/UX)</span><span><small>Outcome</small>Live · 2 clients</span><span><small>Active users</small>30+</span><span><small>Since</small>Dec 2024</span></div>
-      <span class="wk-go">Open case study <span aria-hidden="true">→</span></span>
-    </div>
-  </a>
+  /* problem list */
+  .pains{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  .pain{border:1px solid rgba(255,107,94,.35);background:rgba(255,107,94,.05);border-radius:14px;padding:18px}
+  .pain b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;color:var(--red);line-height:1}
+  .pain p{margin-top:10px;font-size:15px;line-height:1.45}
+  .olds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+  .old{position:relative;border-radius:10px;overflow:hidden;border:2px solid #e5484d;background:#fff}
+  .old img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;filter:grayscale(1) contrast(.92)}
+  .old span{position:absolute;left:8px;bottom:8px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:#e5484d;color:#fff}
+  .oldcap{margin-top:8px;font-size:13.5px;color:var(--muted)}
+  .bt{font:600 clamp(20px,2vw,28px)/1.15 "Inter Tight";letter-spacing:-.02em;margin:0 0 6px}
+  .bt b{font-weight:700;color:var(--red)}
 
-  <section class="he-more" aria-labelledby="more-h">
-    <h2 class="he-lab" id="more-h">More case studies</h2>
-    <div class="cc-grid">
-      <a class="cc" id="zentry" href="case-zentry.html">
-        <div class="cc-th ph" aria-hidden="true"><img src="assets/case-zentry/zn-home-crop.webp" alt="" width="660" height="1230" loading="lazy"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="" width="660" height="1428" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">ZUM-IT · visitor access</p>
-          <h3 class="cc-t">Zentry: visitor access apps for iOS and Android</h3>
-          <p class="cc-p"><em>A pass that knows its time.</em> Two apps, one for visitors and one for building staff. I designed both alone, from zero.</p>
-          <span class="cc-st live">App Store and Google Play · in testing</span>
-        </div>
-      </a>
-      <a class="cc" id="mintveo" href="case-mintveo.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-mintveo/mv-app-06-insights-overview.webp" alt="" width="1600" height="1000" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Mintveo · marketing analytics</p>
-          <h3 class="cc-t">Mintveo: marketing analytics platform</h3>
-          <p class="cc-p"><em>Decided for the analyst.</em> It shows marketers which channels bring sales and what to do next. I designed the brand, the design system and 100+ screens.</p>
-          <span class="cc-st">Pre-launch · sole designer</span>
-        </div>
-      </a>
-      <a class="cc" id="campaign-enhancer" href="case-campaign-enhancer.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-campaign-enhancer/ce-04-overview.webp" alt="" width="1600" height="1000" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Mintveo · attribution</p>
-          <h3 class="cc-t">Campaign Enhancer: which ad really made the sale</h3>
-          <p class="cc-p"><em>Locked until it’s true.</em> It counts each order once, then suggests where to move the budget. Ten versions, built as a working prototype.</p>
-          <span class="cc-st">Working prototype</span>
-        </div>
-      </a>
-      <a class="cc" id="rapp" href="case-rapp.html">
-        <div class="cc-th" aria-hidden="true"><img src="assets/case-rapp/rapp-05-recon-board.webp" alt="" width="1600" height="1040" loading="lazy"></div>
-        <div class="cc-body">
-          <p class="cc-k">Freelance · dealership service platform</p>
-          <h3 class="cc-t">RAPP Frontline: brand and design system for car dealerships</h3>
-          <p class="cc-p"><em>Colour named by its job.</em> Logo, brand guidelines and 50 ready-made screen parts in 3 weeks, in light and dark mode.</p>
-          <span class="cc-st">Design system in review</span>
-        </div>
-      </a>
-    </div>
-  </section>
+  /* architecture: one product, many clients */
+  .arch{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;gap:18px;align-items:center;margin-top:30px}
+  .abox{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02)}
+  .abox h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .abox.core{border-color:var(--mint);background:rgba(61,220,151,.05)}
+  .abox.core h4{color:var(--mint)}
+  .mods{display:flex;flex-wrap:wrap;gap:6px}
+  .mods span{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;background:#1d1d1d;border:1px solid #2c2c2c}
+  .arrow{font-size:28px;color:var(--mint)}
+  .client{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:#1a1a1a;margin-top:8px;font-size:13.5px;font-weight:600}
+  .client i{width:22px;height:22px;border-radius:6px}
 
-  <!-- v9.2: every screen of the four case studies on one page -->
-  <a class="scr-entry" href="screens.html" id="every-screen">
-    <div>
-      <span class="lab">Every screen</span>
-      <h2>All 61 screens, and the decision behind each one</h2>
-      <p>Every real screen from the case studies on one page. Filter by product, hover to see the decision behind it, click to look closer.</p>
-      <span class="btn orange">Browse every screen <span class="arc">↗</span></span>
-    </div>
-    <div class="scr-strip" aria-hidden="true">
-      <i style="aspect-ratio:1.6"><img src="assets/case-zumconnect/zc-dash-orders.webp" alt="" loading="lazy"></i>
-      <i class="ph" style="aspect-ratio:.462"><img src="assets/case-zentry/zn-app-04-home.webp" alt="" loading="lazy"></i>
-      <i style="aspect-ratio:1.6"><img src="assets/case-mintveo/mv-app-09-budget-optimization.webp" alt="" loading="lazy"></i>
-      <i class="ph" style="aspect-ratio:.462"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="" loading="lazy"></i>
-      <i style="aspect-ratio:1.6"><img src="assets/case-campaign-enhancer/ce-10-deck.webp" alt="" loading="lazy"></i>
-    </div>
-  </a>
+  /* feature blocks */
+  .feat{padding:13vh 0 0}
+  .fhead{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:end;margin-bottom:26px}
+  .fno{font-family:Anton,Impact,sans-serif;font-size:clamp(64px,8vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+  .ftitle{font:700 clamp(26px,2.7vw,42px)/1.12 "Inter Tight";letter-spacing:-.03em}
+  .fdesc{margin-top:10px;font-size:clamp(15px,1.15vw,18px);line-height:1.5;color:rgba(242,242,240,.75);max-width:62ch}
+  .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,3vw,40px)}
+  .phone{border:7px solid #0a0a0a;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:375/760}
+  .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 
-  <div style="text-align:center;margin-top:40px">
-    <a href="contact.html" class="btn orange">Like what you see? Let's talk <span class="arc">↗</span></a>
-  </div>
-</div></section>
+  /* system */
+  .sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5vw;align-items:center;margin-top:24px}
+  .rules{display:grid;gap:12px;margin-top:6px}
+  .rules li{list-style:none;position:relative;padding-left:26px;font-size:16px;line-height:1.45}
+  .rules li:before{content:"";position:absolute;left:0;top:.3em;width:15px;height:15px;border-radius:4px;background:rgba(61,220,151,.16);box-shadow:inset 0 0 0 1.5px var(--mint)}
+  .rules li:after{content:"";position:absolute;left:5px;top:calc(.3em + 3px);width:4px;height:7px;border:solid var(--mint);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .seg{display:inline-flex;position:relative;padding:4px;border-radius:99px;background:#f1f1f1;margin:4px 0 10px}
+  .seg button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 18px;border-radius:99px;color:#666;transition:color .25s}
+  .seg button.on{color:#fff}
+  .seg button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .seg.b i{transform:translateX(100%)}
+  .hint{font:600 12px/1 "Inter Tight";color:var(--mint);display:flex;gap:6px;align-items:center}
+  .store{--brand:#5cc6e2;font-family:Poppins,"Inter Tight",sans-serif;background:#f3f5f7;border-radius:14px;padding:18px;color:#111;transition:background .4s}
+  .store.b{--brand:#f2994a;background:#f7f4f0}
+  .stop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .slogo{font-weight:600;font-size:18px;color:var(--brand);transition:color .4s}
+  .ssearch{flex:1;margin:0 14px;height:34px;border-radius:99px;border:1.5px solid #cfd6dc;display:flex;align-items:center;padding:0 14px;font-size:12px;color:#888}
+  .sbanner{border-radius:12px;padding:20px;color:#fff;background:var(--brand);transition:background .4s;display:flex;justify-content:space-between;align-items:center}
+  .sbanner b{font-size:18px}.sbanner span{background:#fff;color:#111;border-radius:8px;padding:8px 12px;font-size:12px;font-weight:600}
+  .sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .sgrid div{background:#fff;border-radius:10px;padding:10px;font-size:11.5px;font-weight:600}
+  .sgrid div i{display:block;height:54px;border-radius:7px;background:#eceff2;margin-bottom:8px}
+  .sgrid div em{display:block;margin-top:8px;font-style:normal;text-align:center;border-radius:7px;padding:6px 0;background:var(--brand);transition:background .4s}
+  .smods{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .smods span{font-size:10.5px;font-weight:600;padding:4px 8px;border-radius:99px;background:#fff;border:1px solid #dde3e8;transition:opacity .3s}
+  .smods span.off{opacity:.35;text-decoration:line-through}
 
-</main>
-<footer class="footer"><div class="wrap footer-in">
-  <span>© 2026 Mohamed Dhia Beldi · Product Designer</span>
-  <span><a href="mailto:dhiabeldi@gmail.com">dhiabeldi@gmail.com</a> · <a href="tel:+21651997020">+216 51 997 020</a></span>
-  <a href="#top">Back to top ↑</a>
-</div></footer>
+  /* result */
+  .res{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border-top:1px solid var(--line)}
+  .num{padding:26px 18px 20px 0}
+  .num + .num{padding-left:22px;border-left:1px solid var(--line)}
+  .num b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(50px,6vw,96px);line-height:.9;color:var(--mint)}
+  .num > span{display:block;margin-top:12px;font-size:14.5px;color:var(--muted);line-height:1.4}
+  .notm{margin-top:18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+  .notm .chip{border-style:dashed}
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .who div{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.02)}
+  .who h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me h4{color:var(--mint)}
+  .who li{list-style:none;font-size:15.5px;line-height:1.5;padding:2px 0}
+  details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
+  summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font:600 16px/1 "Inter Tight"}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-size:22px;color:var(--mint);transition:transform .3s}
+  details[open] summary:after{transform:rotate(45deg)}
+  details .in2{padding:0 20px 20px}
+  .next{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:12vh 5vw 22vh;max-width:1240px;margin:0 auto;text-decoration:none}
+  .next small{display:block;font:500 12px/1 ui-monospace,Consolas,monospace;color:var(--muted);margin-bottom:14px}
+  .next .cap{font-size:clamp(48px,7vw,110px)}
+  .next .ar{font-size:44px;color:var(--mint);transition:transform .3s}
+  .next:hover .ar{transform:translate(6px,-6px)}
 
-<script>
-  document.querySelectorAll('.acc-head').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var a = b.closest('.acc');
-      var open = a.classList.toggle('open');
-      b.setAttribute('aria-expanded', open ? 'true' : 'false');
-      window.dispatchEvent(new Event('beam:remeasure'));
-    });
-  });
-  if (location.hash) {
-    var t = document.querySelector(location.hash + ' .acc-head');
-    if (t) { t.click(); setTimeout(function () { document.querySelector(location.hash).scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60); }
+  /* hover states for everything clickable */
+  details{transition:border-color .25s,background .25s}
+  details:hover{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.04)}
+  summary{transition:color .2s}
+  summary:hover{color:var(--mint)}
+  summary:hover:after{transform:scale(1.25)}
+  details[open] summary:hover:after{transform:rotate(45deg) scale(1.25)}
+  .back{transition:border-color .2s,background .2s,transform .2s}
+  .back:hover{border-color:var(--mint);background:rgba(61,220,151,.1);transform:translateX(-2px)}
+  .dock .name{transition:color .2s}.dock .name:hover{color:var(--mint)}
+  .dock nav a{transition:color .2s}
+  .dock .cv{transition:background .2s,transform .2s}.dock .cv:hover{background:var(--mint);transform:translateY(-1px)}
+  .next{transition:background .3s}.next:hover{background:rgba(61,220,151,.04)}
+  .next:hover .cap{color:var(--mint)}.next .cap{transition:color .3s}
+  .legend li{border-radius:10px;padding:6px;margin:-6px;transition:background .2s,color .2s}
+  .legend li:hover{background:rgba(61,220,151,.06)}
+  .seg button{transition:color .25s,background .2s}
+
+  /* clear back button: solid pill, arrow in a mint circle */
+  .back{display:inline-flex!important;align-items:center;gap:9px;font:600 14px/1 "Inter Tight"!important;padding:6px 16px 6px 6px!important;
+    background:#1e1e1e!important;border:1px solid rgba(255,255,255,.28)!important;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .back .bk{width:28px;height:28px;border-radius:50%;background:var(--mint);color:#06120c;display:grid;place-items:center;font-size:15px;font-weight:700;transition:transform .2s}
+  .back:hover{background:var(--mint)!important;color:#06120c;border-color:var(--mint)!important}
+  .back:hover .bk{background:#06120c;color:var(--mint);transform:translateX(-2px)}
+
+  /* v3 additions */
+  .stat{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font:600 12px/1 "Inter Tight";color:var(--muted);padding:7px 11px;border:1px dashed var(--line);border-radius:99px}
+  .stat .live{font-weight:700;color:#06120c;background:var(--mint);padding:3px 7px;border-radius:99px}
+  .duo{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:center}
+  .screen.phone1{border-radius:22px;border:6px solid #0a0a0a}
+  .blurnote{position:absolute;right:10px;top:10px;font:700 10.5px/1 "Inter Tight";padding:5px 8px;border-radius:4px;background:rgba(10,10,10,.75);color:#fff}
+  .dsnums,.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--line)}
+  .dsnums div,.proc div{padding:18px 16px 4px 0}
+  .dsnums div + div,.proc div + div{padding-left:18px;border-left:1px solid var(--line)}
+  .dsnums b,.proc b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,68px);line-height:.9;color:var(--mint)}
+  .dsnums span,.proc span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.4}
+  .clab2{font:600 12.5px/1.3 "Inter Tight";color:var(--muted);margin-bottom:14px}
+  /* next case card: clear limits, whole card clickable */
+  .next{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:28px;align-items:center;max-width:1240px;margin:0 auto 22vh!important;
+    padding:clamp(22px,3.5vw,44px)!important;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:#141414;position:relative;overflow:hidden;
+    transition:border-color .3s,background .3s,transform .3s!important}
+  .next:hover{border-color:var(--mint);background:#122019!important;transform:translateY(-3px)}
+  .next .ntext .cap{font-size:clamp(48px,6vw,96px)}
+  .next .nsub{display:block;margin-top:14px;font-size:15px;color:var(--muted)}
+  .next .nimg{border-radius:12px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);aspect-ratio:16/10;background:#fff}
+  .next .nimg img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;transition:transform .5s}
+  .next:hover .nimg img{transform:scale(1.04)}
+  .next .nbtn{position:absolute;left:clamp(22px,3.5vw,44px);bottom:clamp(22px,3.5vw,44px);display:inline-flex;align-items:center;gap:8px;font:600 14px/1 "Inter Tight";
+    padding:11px 16px;border-radius:99px;background:var(--ink);color:#111;transition:background .25s}
+  .next:hover .nbtn{background:var(--mint)}
+  .next .ar{display:none}
+  @media (max-width:900px){.duo{grid-template-columns:1fr}.duo .phone1{max-width:240px;margin:0 auto}
+    .dsnums,.proc{grid-template-columns:1fr}.dsnums div + div,.proc div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .next{grid-template-columns:1fr;padding-bottom:80px!important}}
+
+  /* token -> role -> component anatomy (real ZUMConnect variables) */
+  .tk{padding:clamp(18px,3vw,36px)}
+  .tkcols{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:16px;align-items:start}
+  .tkcol h4,.dsmap h5{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
+  .tok{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;border:1px solid transparent;font:600 13px/1.2 ui-monospace,Consolas,monospace;color:rgba(242,242,240,.75);transition:background .25s,border-color .25s,color .25s,opacity .25s;opacity:.55}
+  .tok i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-style:normal}
+  .tok i.num{display:grid;place-items:center;font:700 10.5px/1 "Inter Tight";color:var(--ink);background:#222}
+  .tok em{font-style:normal;font:500 11.5px/1 "Inter Tight";color:var(--muted)}
+  .tok.on{opacity:1;color:var(--ink);background:rgba(61,220,151,.08);border-color:rgba(61,220,151,.5)}
+  .tkarrow{align-self:center;color:var(--mint);font-size:22px;padding-top:30px}
+  .tkcomp{display:flex;flex-direction:column}
+  .qtywrap{background:#f7f7f7;border-radius:14px;padding:38px 20px;display:grid;place-items:center}
+  .qty{--b:#e5e7eb;display:flex;align-items:center;gap:8px;padding:8px;border:1.5px solid var(--b);border-radius:8px;background:#fff;font-family:Poppins,sans-serif;transition:border-color .25s,box-shadow .25s,opacity .25s;width:200px;justify-content:space-between}
+  .qty button{width:34px;height:34px;border-radius:6px;border:0;font:600 18px/1 Poppins,sans-serif;background:#f3f4f6;color:#1c1c1c;cursor:default}
+  .qty .plus{background:#63cae5;color:#fff}
+  .qty .qv{font:600 16px/1 Poppins,sans-serif;color:#1c1c1c}
+  .qty.hover{--b:#d1d5db}.qty.hover .plus{background:#74d6e9}
+  .qty.focus{--b:#63cae5;box-shadow:0 0 0 3px rgba(99,202,229,.25)}
+  .qty.disabled{background:#f3f4f6}.qty.disabled .qv{color:#9ca3af}.qty.disabled button{background:#e5e7eb;color:#9ca3af}
+  .qty.error{--b:#ef4444}.qty.error .qv{color:#ef4444}
+  .qstates{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .qstates button{border:1px solid var(--line);background:transparent;color:var(--muted);font:600 12.5px/1 "Inter Tight";padding:8px 12px;border-radius:99px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+  .qstates button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
+  .qstates button.on{background:var(--ink);color:#111;border-color:var(--ink)}
+  .qnote{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .dsmap{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .dsmap div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dsmap div:hover{border-color:rgba(61,220,151,.45)}
+  .dsmap p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.78)}
+  @media (max-width:900px){.tkcols{grid-template-columns:1fr}.tkarrow{transform:rotate(90deg);justify-self:center;padding:0}.dsmap{grid-template-columns:1fr 1fr}}
+
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:4vh}
+  .trio figure{margin:0}
+  .trio .screen{transition:transform .35s,box-shadow .35s}
+  .trio figure:hover .screen{transform:translateY(-4px)}
+  .trio figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+  .trio figcaption b{color:var(--ink);font-weight:600}
+  @media (max-width:900px){.trio{grid-template-columns:1fr}}
+
+  /* Zentry: phones, marquee, decisions */
+  .phones{display:flex;justify-content:center;align-items:flex-start;gap:clamp(18px,4vw,56px);flex-wrap:wrap}
+  .screen.phone{width:min(300px,40vw);border-radius:30px;border:6px solid #1d1d1d;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+  .screen.phone img{display:block;width:100%;height:auto}
+  .hphones{display:flex;justify-content:center;gap:clamp(10px,2vw,26px);margin-top:6vh;perspective:1400px}
+  .hphones .screen.phone{width:min(210px,18vw);animation:hfl 7s ease-in-out infinite}
+  .hphones .screen.phone:nth-child(odd){transform:translateY(28px)}
+  .hphones .screen.phone:nth-child(2){animation-delay:-1.4s}.hphones .screen.phone:nth-child(3){animation-delay:-2.8s}
+  .hphones .screen.phone:nth-child(4){animation-delay:-4.2s}.hphones .screen.phone:nth-child(5){animation-delay:-5.6s}
+  @keyframes hfl{0%,100%{translate:0 0}50%{translate:0 -12px}}
+  .stat .test{background:rgba(245,166,35,.16);color:#f5b544;border:1px solid rgba(245,166,35,.45);border-radius:99px;padding:3px 9px;font-weight:700;margin-right:6px}
+  .marq{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .mtrack{display:flex;gap:22px;width:max-content;padding:20px 0 40px;animation:mq 70s linear infinite}
+  .marq:hover .mtrack{animation-play-state:paused}
+  .mtrack .screen.phone{width:190px;flex:none;border-width:5px;border-radius:24px;transition:transform .3s}
+  .mtrack .screen.phone:hover{transform:translateY(-6px)}
+  @keyframes mq{to{transform:translateX(-50%)}}
+  .decs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .dec{border:1px solid var(--line);border-radius:16px;padding:22px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .dec:hover{border-color:rgba(61,220,151,.45)}
+  .dno{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+  .dec h3{font:700 21px/1.25 "Inter Tight";color:var(--ink);margin:10px 0 16px}
+  .dopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .dopts div,.dcall{border-radius:10px;padding:12px;background:rgba(255,255,255,.035)}
+  .dec small{display:block;font:600 11.5px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:7px}
+  .dec p{font-size:14.5px;line-height:1.45;color:rgba(242,242,240,.82)}
+  .dcall{margin-top:10px;background:rgba(61,220,151,.08);border:1px solid rgba(61,220,151,.35)}
+  .dcall small{color:var(--mint)}
+  .dcall p{color:var(--ink)}
+  .dtrade{margin-top:12px}
+  .dtrade b{color:var(--ink);font-weight:600;margin-right:4px}
+  .stores{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .stores a{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font:600 14px/1 "Inter Tight";transition:border-color .2s,background .2s,color .2s}
+  .stores a:hover{border-color:var(--mint);background:rgba(61,220,151,.08);color:var(--mint)}
+  @media (max-width:900px){.decs{grid-template-columns:1fr}.hphones .screen.phone:nth-child(n+4){display:none}.hphones .screen.phone{width:28vw}.screen.phone{width:min(300px,78vw)}.dopts{grid-template-columns:1fr}}
+
+  /* Projects: big index with a floating preview */
+  .pj{max-width:1240px;margin:0 auto;padding:100px 40px 150px}
+  .pjk{font:700 13px/1 "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .pjt{font-size:clamp(52px,6.6vw,100px);line-height:.92;margin-top:12px}
+  .pjl{margin-top:18px;font-size:18px;line-height:1.55;color:rgba(242,242,240,.78);max-width:620px}
+  .prows{margin-top:48px;border-top:1px solid rgba(255,255,255,.22)}
+  .prow{position:relative;display:grid;grid-template-columns:48px minmax(0,1.25fr) minmax(0,1.15fr) 104px 36px;align-items:center;gap:24px;padding:26px 8px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding .35s cubic-bezier(.2,.8,.2,1),background .3s}
+  .pn{font:700 14px/1 "Inter Tight";color:var(--muted)}
+  .pname{font-size:clamp(34px,3.9vw,58px);line-height:1;white-space:nowrap;transition:color .3s}
+  .pdesc b{display:block;font:500 16px/1.45 "Inter Tight";color:rgba(242,242,240,.82)}
+  .pdesc small{display:block;margin-top:6px;font-size:13.5px;color:var(--muted)}
+  .pst{justify-self:start;font:700 12px/1 "Inter Tight";padding:7px 11px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+  .pst.live{color:#3ddc97;border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.08)}
+  .pst.test{color:#f5b544;border-color:rgba(245,166,35,.45);background:rgba(245,166,35,.08)}
+  .pst.done{color:#6cc0ff;border-color:rgba(13,153,255,.45);background:rgba(13,153,255,.08)}
+  .parr{font-size:22px;color:var(--muted);transition:transform .3s,color .3s}
+  .pthumb{display:none}
+  .prow:hover,.prow:focus-visible{padding-left:22px;background:rgba(255,255,255,.025)}
+  .prow:hover .pname,.prow:focus-visible .pname{color:#3ddc97}
+  .prow:hover .parr,.prow:focus-visible .parr{color:#3ddc97;transform:translate(3px,-3px)}
+  .prow:focus-visible{outline:2px solid #3ddc97;outline-offset:-2px}
+  .pfloat{position:fixed;left:0;top:0;z-index:30;width:380px;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-4deg);transition:opacity .25s,transform .3s cubic-bezier(.2,.8,.2,1)}
+  .pfloat.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-4deg)}
+  .pfloat img{display:block;width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.15);box-shadow:0 34px 80px rgba(0,0,0,.65)}
+  .pfloat.ph{width:200px}
+  .pjfoot{display:flex;gap:28px;flex-wrap:wrap;align-items:center;margin-top:30px;font:600 14.5px/1 "Inter Tight";color:var(--muted)}
+  .pjfoot span{margin-right:auto}
+  .pjfoot a{display:inline-flex;gap:6px;align-items:center;color:var(--ink);text-decoration:none;transition:color .2s}.pjfoot a:hover{color:#3ddc97}
+  @media (hover:none),(max-width:900px){.pfloat{display:none}}
+  @media (max-width:900px){
+    .pj{padding:96px 16px 140px}
+    .prow{grid-template-columns:34px minmax(0,1fr) 28px;gap:6px 12px;padding:22px 0}
+    .prow:hover,.prow:focus-visible{padding-left:0}
+    .pname{font-size:42px;grid-column:2}.parr{grid-column:3;grid-row:1}
+    .pdesc{grid-column:2/4}.pst{grid-column:2;justify-self:start}
+    .pthumb{display:block;grid-column:2/4;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:left top;border-radius:10px;border:1px solid var(--line);margin-top:8px}
+    .pthumb.ph{object-fit:contain;object-position:center;background:radial-gradient(circle at 50% 40%,#2a1d3d,#121212 70%);padding:10px 0}
+    .pjfoot span{width:100%}
   }
-</script>
-<script src="i18n-fr.js?v=27"></script>
-<script src="i18n.js?v=3"></script>
-<script src="word-hover.js?v=4"></script>
-<script src="transitions.js?v=2"></script>
-<script src="lets-talk.js?v=10"></script>
-<div id="tr-end" hidden></div>
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:3px}
+
+  @media (max-width:900px){
+    section{padding:10vh 0}
+    .wrap{padding:0 16px}
+    .hgrid,.sys{grid-template-columns:1fr;gap:28px}
+    .pains{grid-template-columns:1fr 1fr}
+    .olds{grid-template-columns:1fr}
+    .arch{grid-template-columns:1fr}.arch .arrow{transform:rotate(90deg);justify-self:center}
+    .legend{grid-template-columns:1fr!important}
+    .fhead{grid-template-columns:1fr;gap:6px}
+    .phones{gap:10px}.phone{border-width:4px;border-radius:18px}
+    .nums{grid-template-columns:1fr 1fr}.num:nth-child(3){padding-left:0;border-left:0}.num{border-bottom:1px solid var(--line)}
+    .who{grid-template-columns:1fr}
+    .pin{width:24px;height:24px;margin:-12px 0 0 -12px;font-size:11px;line-height:24px}
+    .dock{gap:14px;padding:0 6px 0 16px;height:48px;bottom:14px}.dock .name{font-size:16px}.dock nav{gap:12px}.dock nav a{font-size:14px}
+    .next{padding:10vh 16px 20vh}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}.pin{transform:scale(1)}}
+</style>
+<style>
+  .loop{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+  .loop div{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02);transition:border-color .25s}
+  .loop div:hover{border-color:rgba(61,220,151,.45)}
+  .loop b{display:block;font-size:14.5px;margin-bottom:8px}
+  .loop p{font-size:13.5px;line-height:1.5;color:rgba(242,242,240,.75)}
+  .mvbtn{font:600 16px/1 Poppins,sans-serif;color:#fff;background:#10C395;border:1.5px solid transparent;border-radius:8px;padding:16px 26px;cursor:default;transition:background .2s,box-shadow .2s,color .2s}
+  .mvbtn.hover{background:#0EAF84}.mvbtn.active{background:#0C9B73}
+  .mvbtn.focus{box-shadow:0 0 0 3px #fff,0 0 0 5px #7972FD}
+  .mvbtn.disabled{background:#F3F4F6;color:#9CA3AF}
+  .ltog2{position:relative;display:inline-flex;padding:4px;border-radius:99px;background:#f1f1f1;margin-bottom:16px}
+  .ltog2 i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:99px;background:#111;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .ltog2.ar i{transform:translateX(100%)}
+  .ltog2 button{position:relative;z-index:1;border:0;background:none;cursor:pointer;font:600 13px/1 "Inter Tight";padding:10px 20px;border-radius:99px;color:#666;transition:color .25s,background .2s}
+  .ltog2 button.on{color:#fff}.ltog2 button:not(.on):hover{color:#111;background:rgba(0,0,0,.06)}
+  .lflip{position:relative}.lflip .top{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
+  .lflip.ar .top{opacity:1}
+  @media (max-width:900px){.loop{grid-template-columns:1fr 1fr}}
+</style>
+<style id="dock-fix">
+  /* dock: one height, one centre line, even gaps (30 Nov) */
+  .dock{display:flex;align-items:center;gap:18px;height:56px;padding:0 10px 0 24px;background:rgba(18,18,18,.84);border-color:rgba(255,255,255,.12)}
+  .dock .name{display:inline-flex;align-items:center;height:36px;font-size:18px;line-height:1;font-weight:600}
+  .dock nav{display:flex;align-items:center;gap:4px}
+  .dock nav a{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:15px;line-height:1;color:var(--muted);text-decoration:none;transition:color .2s,background .2s}
+  .dock nav a:hover,.dock nav a:focus-visible{color:var(--ink);background:rgba(255,255,255,.08)}
+  .dock nav a.here{color:var(--ink);background:rgba(255,255,255,.1)}
+  .dock nav a.cv{height:36px;padding:0 18px;margin-left:6px;background:var(--ink);color:var(--bg)!important;font-weight:600}
+  .dock nav a.cv:hover,.dock nav a.cv.here{background:#3ddc97;color:#06140d!important}
+  .dock nav a.cv.here{box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+  @media (max-width:720px){
+    .dock{gap:8px;height:50px;padding:0 6px 0 16px}
+    .dock .name{font-size:15px;height:32px}
+    .dock nav{gap:0}
+    .dock nav a{height:32px;padding:0 10px;font-size:13.5px}
+    .dock nav a.cv{height:32px;padding:0 13px;margin-left:4px}
+  }
+  @media (max-width:360px){.dock .name{display:none}.dock{padding-left:8px}}
+</style>
+<style id="a11y-fix">
+  .pchip,.lbl b,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i,.stat,.legend li{font-size:max(12px,1em)}
+  .pchip,.clab,.zlab,.ann,.en-l,.over small,.tok em,.dpar i{font-size:12px}
+  .skip{position:fixed;left:16px;top:-60px;z-index:100;padding:12px 16px;border-radius:10px;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight",sans-serif;text-decoration:none;transition:top .2s}
+  .skip:focus{top:16px}
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="canonical" href="https://dhiabeldi.github.io/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dhia Beldi">
+<meta property="og:title" content="Work · Dhia Beldi">
+<meta property="og:description" content="Four products, one designer: ZUMConnect, Mintveo, Zentry and RAPP Frontline.">
+<meta property="og:url" content="https://dhiabeldi.github.io/projects.html">
+<meta property="og:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mohamed Dhia Beldi, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Work · Dhia Beldi">
+<meta name="twitter:description" content="Four products, one designer: ZUMConnect, Mintveo, Zentry and RAPP Frontline.">
+<meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
+<meta name="theme-color" content="#0c0c0c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dock" aria-label="Main">
+  <a class="name" href="index.html">Dhia Beldi</a>
+  <nav><a href="projects.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cv" href="cv.html">CV</a></nav>
+</header>
+
+<a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>Home</a>
+
+<main class="pj" id="main">
+  <header class="pjh rv">
+    <p class="pjk">Work</p>
+    <h1 class="cap pjt">Four products.<br><span class="mint">One designer.</span></h1>
+    <p class="pjl">Each one designed end to end, alone, from the first user story to the build check. Hover a product to see it, click to read the case.</p>
+  </header>
+  <nav class="prows" aria-label="Case studies">
+    <a class="prow rv" href="case-zumconnect.html" data-img="assets/case-zumconnect/zc-after-dashboard.webp">
+      <span class="pn">01</span>
+      <span class="pname cap">ZUMConnect</span>
+      <span class="pdesc"><b>B2B ordering portal, live on Infor LN. Every feature and the design system.</b><small>Product designer · 2024 –</small></span>
+      <span class="pst live">Live</span>
+      <span class="parr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+      <img class="pthumb" src="assets/case-zumconnect/zc-after-dashboard.webp" alt="" loading="lazy">
+    </a><a class="prow rv" href="case-mintveo.html" data-img="assets/case-mintveo/tr-02-overview.webp">
+      <span class="pn">02</span>
+      <span class="pname cap">Mintveo</span>
+      <span class="pdesc"><b>Marketing analytics: MMM, ad tracking and attribution. Brand, system, 100+ screens.</b><small>Founding product designer · 2025 –</small></span>
+      <span class="pst live">Live</span>
+      <span class="parr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+      <img class="pthumb" src="assets/case-mintveo/tr-02-overview.webp" alt="" loading="lazy">
+    </a><a class="prow rv" href="case-zentry.html" data-img="assets/case-zentry/zn-app-04-home.webp" data-ph="1">
+      <span class="pn">03</span>
+      <span class="pname cap">Zentry</span>
+      <span class="pdesc"><b>Visitor access: two apps for iOS and Android, designed from zero.</b><small>Product designer · 2025</small></span>
+      <span class="pst test">In testing</span>
+      <span class="parr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+      <img class="pthumb ph" src="assets/case-zentry/zn-app-04-home.webp" alt="" loading="lazy">
+    </a><a class="prow rv" href="case-rapp.html" data-img="assets/case-rapp/rapp-04-colour-roles-light-dark.webp">
+      <span class="pn">04</span>
+      <span class="pname cap">RAPP Frontline</span>
+      <span class="pdesc"><b>Brand and design system for car dealership service teams, in 3 weeks.</b><small>Freelance · 2026</small></span>
+      <span class="pst done">Delivered</span>
+      <span class="parr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span>
+      <img class="pthumb" src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="" loading="lazy">
+    </a>
+  </nav>
+  <div class="pjfoot rv"><span>2 live · 1 in testing · 1 delivered</span><a href="cv.html">See the CV <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="contact.html">Say hello <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+</main>
+<div class="pfloat" id="pfloat" aria-hidden="true"><img alt="" src="assets/case-zumconnect/zc-after-dashboard.webp"></div>
+
 <script>
-  /* a collapsed accordion prints as a blank page, so open everything first */
-  (function () {
-    var opened = [];
-    addEventListener('beforeprint', function () {
-      document.querySelectorAll('.acc').forEach(function (a) {
-        if (!a.classList.contains('open')) { a.classList.add('open'); opened.push(a); }
-      });
-    });
-    addEventListener('afterprint', function () {
-      opened.forEach(function (a) { a.classList.remove('open'); });
-      opened = [];
-    });
-  })();
+(() => {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); io.unobserve(e.target); }), { threshold: 0.1 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  const fl = document.getElementById('pfloat'), img = fl.querySelector('img');
+  if (!matchMedia('(hover:hover) and (min-width:901px)').matches) return;
+  let x = 0, y = 0, tx = 0, ty = 0, raf = null;
+  const loop = () => { x += (tx - x) * 0.18; y += (ty - y) * 0.18; fl.style.left = x + 'px'; fl.style.top = y + 'px'; raf = Math.abs(tx - x) + Math.abs(ty - y) > 0.5 ? requestAnimationFrame(loop) : null; };
+  document.querySelectorAll('.prow').forEach(r => {
+    r.addEventListener('mouseenter', e => { img.src = r.dataset.img; fl.classList.toggle('ph', !!r.dataset.ph); x = tx = e.clientX + 220; y = ty = e.clientY; fl.style.left = x + 'px'; fl.style.top = y + 'px'; fl.classList.add('on'); });
+    r.addEventListener('mouseleave', () => fl.classList.remove('on'));
+    r.addEventListener('mousemove', e => { tx = e.clientX + 220; ty = e.clientY; if (!raf) raf = requestAnimationFrame(loop); });
+  });
+})();
 </script>
+<script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
+  const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
+  const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>(() => { if (!window.Lenis || matchMedia('(prefers-reduced-motion: reduce)').matches) return; const l = new Lenis({ lerp: 0.12, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); })();</script>
 </body>
 </html>
