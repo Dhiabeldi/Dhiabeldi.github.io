@@ -430,6 +430,75 @@
   .skip:focus{top:16px}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
 </style>
+<style id="compose">
+  /* compact composer (replaces the slide-in panel) */
+  .cmp{position:fixed;right:clamp(16px,4vw,56px);bottom:96px;z-index:50;width:min(400px,calc(100vw - 32px));box-sizing:border-box;background:#161616;border:1px solid rgba(255,255,255,.11);border-radius:16px;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 24px 60px rgba(0,0,0,.55);padding:12px;transform-origin:100% 100%;opacity:0;transform:translateY(8px) scale(.96);transition:opacity .18s ease,transform .24s cubic-bezier(.2,.8,.2,1)}
+  .cmp.on{opacity:1;transform:none}
+  .cmph{display:flex;justify-content:space-between;align-items:center;padding:2px 2px 8px 4px;font:500 13px/1 "Inter Tight",sans-serif;color:rgba(242,242,240,.55)}
+  .cmph b{color:#f2f2f0;font-weight:600}
+  .cmp .pclose{width:28px;height:28px;border:0;border-radius:8px;background:none;color:rgba(242,242,240,.55);display:grid;place-items:center;font-size:15px;cursor:pointer;transition:background .15s,color .15s}
+  .cmp .pclose:hover{background:rgba(255,255,255,.07);color:#f2f2f0}
+  .cmp textarea{display:block;width:100%;box-sizing:border-box;min-height:104px;resize:none;border:1px solid transparent;border-radius:10px;background:#0f0f0f;color:#f2f2f0;font:400 15.5px/1.5 "Inter Tight",sans-serif;padding:11px 12px;transition:border-color .15s}
+  .cmpr{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+  .cmp input:not([type=radio]):not([type=checkbox]):not([type=hidden]){width:100%;box-sizing:border-box;height:38px;border:1px solid transparent;border-radius:10px;background:#0f0f0f;color:#f2f2f0;font:400 14.5px/1 "Inter Tight",sans-serif;padding:0 12px;transition:border-color .15s}
+  .cmp textarea::placeholder,.cmp input::placeholder{color:rgba(242,242,240,.32)}
+  .cmp textarea:focus,.cmp input:focus{outline:none;border-color:rgba(242,242,240,.28)}
+  .cmp .bad{border-color:rgba(240,96,90,.7)!important}
+  .cmpt{display:flex;gap:4px;margin-top:8px}
+  .cmpt label{position:relative;cursor:pointer}
+  .cmpt input{position:absolute;opacity:0;pointer-events:none}
+  .cmpt span{display:inline-block;padding:6px 10px;border-radius:8px;font:500 13px/1 "Inter Tight",sans-serif;color:rgba(242,242,240,.55);transition:background .15s,color .15s}
+  .cmpt label:hover span{color:#f2f2f0}
+  .cmpt input:checked+span{background:rgba(255,255,255,.09);color:#f2f2f0}
+  .cmpt input:focus-visible+span{outline:2px solid #3ddc97;outline-offset:1px}
+  .cmpf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;padding-top:10px;border-top:1px solid rgba(255,255,255,.07)}
+  .cmp .fstatus{margin:0;font:400 12.5px/1.4 "Inter Tight",sans-serif;color:rgba(242,242,240,.42)}
+  .cmp .fstatus.warn{color:#f5b544}.cmp .fstatus.err{color:#ff8f89}.cmp .fstatus a{color:#f2f2f0}
+  .cmp kbd{font:500 11.5px/1 "Inter Tight",sans-serif;padding:3px 5px;border-radius:5px;border:1px solid rgba(255,255,255,.14);color:rgba(242,242,240,.6)}
+  .cmp .send{display:inline-flex;align-items:center;gap:6px;width:auto;height:34px;margin:0;padding:0 12px 0 14px;border:0;border-radius:9px;background:#f2f2f0;color:#111;font:600 14px/1 "Inter Tight",sans-serif;cursor:pointer;transition:background .15s,transform .15s;flex:none}
+  .cmp .send:hover{background:#3ddc97}
+  .cmp .send:active{transform:scale(.97)}
+  .cmp .send:disabled{opacity:.55;cursor:progress}
+  .cmp .send.busy svg{animation:rise .7s ease-in-out infinite}
+  @keyframes rise{50%{transform:translateY(-3px)}}
+  .cmp [hidden]{display:none!important}
+  .sh .badge.under{visibility:hidden}
+  .cmps{display:flex;align-items:flex-start;gap:10px;padding:4px 4px 2px}
+  .cmps:focus{outline:none}
+  .cdot{flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 4px rgba(61,220,151,.16)}
+  .cmps p{margin:0;flex:1;font:400 14.5px/1.5 "Inter Tight",sans-serif;color:rgba(242,242,240,.7)}
+  .cmps b{color:#f2f2f0;font-weight:600}
+  .cmps #sentTo,.cmps #sentBy{color:#f2f2f0}
+  .again{flex:none;border:0;background:none;color:rgba(242,242,240,.55);font:500 13px/1.5 "Inter Tight",sans-serif;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .again:hover{color:#f2f2f0}
+  .cmp.done{animation:settle .35s cubic-bezier(.2,.8,.2,1)}
+  @keyframes settle{from{transform:scale(.98)}to{transform:none}}
+  @media (max-width:900px){.cmp{left:8px;right:8px;bottom:72px;width:auto}.cmpr{grid-template-columns:1fr}}
+  @media (hover:none) and (pointer:coarse){.cmp .fstatus:not(.warn):not(.err){visibility:hidden}}
+  @media (prefers-reduced-motion:reduce){.cmp{transition:none}.cmp.done{animation:none}}
+</style>
+<style id="compose-big">
+  .cmp{width:min(560px,calc(100vw - 32px));padding:18px;border-radius:20px}
+  .cmph{font-size:15px;padding:2px 2px 12px 4px}
+  .cmp .pclose{width:34px;height:34px;font-size:18px}
+  .cmp textarea{min-height:170px;font-size:18px;padding:16px;border-radius:12px}
+  .cmpr{gap:8px;margin-top:8px}
+  .cmp input:not([type=radio]):not([type=checkbox]):not([type=hidden]){height:52px;font-size:17px;padding:0 16px;border-radius:12px}
+  .cmpf{margin-top:14px;padding-top:14px}
+  .cmp .fstatus{font-size:14px}
+  .cmp kbd{font-size:12.5px;padding:4px 6px}
+  .cmp .send{height:46px;padding:0 16px 0 20px;font-size:16px;border-radius:12px}
+  .cmps p{font-size:17px}
+  .again{font-size:15px}
+</style>
+<style id="badge-opt">
+  .sh{grid-template-columns:minmax(0,1fr) minmax(380px,500px);align-items:end}
+  .sh > .cmp{position:relative!important;inset:auto!important;width:auto!important;margin-bottom:6px;opacity:1;transform:none;transition:none;z-index:1}
+  .sh > .cmp .pclose{display:none}
+  .sh > .cmp .cmph{padding-top:6px}
+  .sh > .cmp textarea{min-height:150px}
+  @media (max-width:900px){.sh{grid-template-columns:1fr}.sh > .cmp{margin:36px 0 0}}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="canonical" href="https://dhiabeldi.github.io/contact.html">
 <meta property="og:type" content="website">
@@ -456,17 +525,33 @@
 
 <a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>All work</a>
 
-<main class="sh" id="main">
+<main class="sh" id="main"><button type="button" id="badge" hidden aria-hidden="true" tabindex="-1"></button>
   <div class="shtop">
     <p class="ctk">Contact</p>
     <h1 class="cap sht">Say<br>hello<span class="mint">.</span></h1>
     <p class="shsub">Hiring a product designer, or stuck on a product that feels harder than it should? Send me a message. I reply within a day.</p>
     <p class="shstat">Based in Tunis · open to remote and relocation · needs a work visa outside Tunisia · 1 month notice</p>
   </div>
-  <button type="button" class="badge" id="badge" aria-haspopup="dialog" aria-controls="panel" aria-expanded="false">
-    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="cp" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#cp">SEND ME A MESSAGE · SEND ME A MESSAGE · </textPath></text></svg>
-    <span class="barrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span><span class="vh">Send me a message</span>
-  </button>
+  <div class="cmp on" id="panel" aria-label="Message to Dhia">
+    <form class="cform" id="cform" novalidate>
+      <div class="cmph"><span>To <b>Dhia Beldi</b></span><button type="button" class="pclose" id="pclose" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+      <label class="vh" for="cmsg">Message</label>
+      <textarea id="cmsg" name="message" rows="4" required maxlength="2000" placeholder="Hi Dhia, we're hiring a product designer for…"></textarea>
+      <div class="cmpr">
+        <label class="vh" for="cname">Your name</label><input id="cname" name="name" autocomplete="name" required maxlength="80" placeholder="Your name">
+        <label class="vh" for="cmail">Your email</label><input id="cmail" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="Your email">
+      </div>
+      <input type="hidden" name="topic" value="Message">
+      <input type="hidden" name="company" value="">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="cmpf"><p class="fstatus" id="fstatus" role="status" aria-live="polite"><kbd>Ctrl</kbd> <kbd>Enter</kbd> to send</p><button type="submit" class="send" id="send"><span>Send</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button></div>
+    </form>
+    <div class="cmps" id="sent" hidden tabindex="-1" role="status">
+      <i class="cdot" aria-hidden="true"></i>
+      <p><b>Sent to Dhia.</b> A reply goes to <span id="sentTo">you</span> by <span id="sentBy">tomorrow</span> (Tunis time).</p>
+      <button type="button" class="again" id="again">New message</button>
+    </div>
+  </div>
   <footer class="shfoot">
     <button type="button" class="fi copy" id="copyEmail" aria-label="Copy dhiabeldi@gmail.com"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>dhiabeldi@gmail.com</span></button>
     <a class="fi" href="https://www.linkedin.com/in/mohamed-dhia-beldi" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
@@ -476,30 +561,6 @@
   </footer>
 </main>
 
-<div class="scrim" id="scrim" hidden></div>
-<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle" hidden>
-  <div class="phead"><b id="ptitle">New message</b><button type="button" class="pclose" id="pclose" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-  <form class="cform" id="cform" novalidate>
-    <fieldset class="topics"><legend>What is it about?</legend>
-      <label><input type="radio" name="topic" value="A product designer role" checked><span>A role</span></label>
-      <label><input type="radio" name="topic" value="A project"><span>A project</span></label>
-      <label><input type="radio" name="topic" value="Just saying hi"><span>Just hi</span></label>
-    </fieldset>
-    <label class="fld"><span>Your name</span><input name="name" autocomplete="name" required maxlength="80"><em class="err">Add your name.</em></label>
-    <label class="fld"><span>Your email</span><input name="email" type="email" autocomplete="email" required maxlength="120"><em class="err">Add an email I can reply to.</em></label>
-    <label class="fld"><span>Company <i>optional</i></span><input name="company" autocomplete="organization" maxlength="80"></label>
-    <label class="fld"><span>Message</span><textarea name="message" rows="5" required maxlength="2000" placeholder="The role, the product, or the problem you are stuck on."></textarea><em class="err">Write a few words.</em><small class="cnt"><b id="cnt">0</b> / 2000</small></label>
-    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" class="send" id="send"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg> <span>Send</span></button>
-    <p class="fnote">Goes straight to my inbox through Web3Forms. Your email is only used to reply.</p>
-    <p class="fstatus" id="fstatus" role="status" aria-live="polite"></p>
-  </form>
-  <div class="sent" id="sent" hidden tabindex="-1">
-    <span class="sico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><h2>Sent. Thank you.</h2>
-    <p>I read everything and reply within a day, from dhiabeldi@gmail.com.</p>
-    <button type="button" class="pbtn" id="again">Send another</button>
-  </div>
-</aside>
 
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Email copied</div>
 
@@ -522,51 +583,60 @@
     if (navigator.clipboard) navigator.clipboard.writeText(EMAIL).then(copied, fb); else fb();
   });
 
-  /* panel open / close */
-  const panel = $('panel'), scrim = $('scrim'), badge = $('badge');
+  /* compact composer: opens from the badge, no overlay */
+  const panel = $('panel'), badge = $('badge');
   let lastFocus = null;
-  const open = () => { lastFocus = document.activeElement; panel.hidden = false; scrim.hidden = false; badge.setAttribute('aria-expanded', 'true');
-    requestAnimationFrame(() => { panel.classList.add('on'); scrim.classList.add('on'); document.body.classList.add('panel-open'); });
-    setTimeout(() => (panel.querySelector('#sent:not([hidden])') || panel.querySelector('input[name=name]')).focus(), 320); };
-  const close = () => { panel.classList.remove('on'); scrim.classList.remove('on'); document.body.classList.remove('panel-open'); badge.setAttribute('aria-expanded', 'false');
-    setTimeout(() => { panel.hidden = true; scrim.hidden = true; }, 420); (lastFocus || badge).focus(); };
-  badge.addEventListener('click', open);
-  $('pclose').addEventListener('click', close); scrim.addEventListener('click', close);
-  document.addEventListener('keydown', e => {
-    if (panel.hidden) return;
-    if (e.key === 'Escape') close();
-    if (e.key === 'Tab') { const f = [...panel.querySelectorAll('button,input:not(.hp),textarea,[tabindex="-1"]#sent')].filter(x => x.offsetParent !== null);
-      if (!f.length) return; const a = f[0], z = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
-  });
-  if (location.hash === '#message') open();
+  /* sit in the empty space right of the headline and text, centred on the badge */
+  const textRight = () => { let x = 0; document.querySelectorAll('.shtop > *').forEach(el => { const rg = document.createRange(); rg.selectNodeContents(el);
+    for (const r of rg.getClientRects()) if (r.width && r.right > x) x = r.right; }); return x; };
+  const place = () => { const st = panel.style; if (innerWidth <= 900) { st.top = st.left = st.right = st.bottom = st.width = ''; return; }
+    const r = badge.getBoundingClientRect(), right = innerWidth - r.right, left = textRight() + 48;
+    const w = Math.max(360, Math.min(560, r.right - left));
+    st.width = w + 'px'; st.right = right + 'px'; st.left = 'auto'; st.bottom = 'auto';
+    const h = panel.offsetHeight, cy = r.top + r.height / 2;
+    const ft = document.querySelector('.shfoot'), floor = ft ? ft.getBoundingClientRect().top - 24 : innerHeight - 96;
+    st.top = Math.max(16, Math.min(cy - h / 2, floor - h)) + 'px'; };
+  addEventListener('resize', () => { if (!panel.hidden) place(); });
+  const open = () => { if (!panel.hidden) return; lastFocus = document.activeElement; panel.hidden = false; place(); badge.classList.add('under'); badge.setAttribute('aria-expanded', 'true');
+    requestAnimationFrame(() => panel.classList.add('on'));
+    setTimeout(() => (panel.querySelector('#sent:not([hidden])') || $('cmsg')).focus(), 120); };
+  const close = () => { panel.classList.remove('on'); badge.classList.remove('under'); badge.setAttribute('aria-expanded', 'false');
+    setTimeout(() => { panel.hidden = true; }, 220); (lastFocus || badge).focus(); };
+  badge.addEventListener('click', () => panel.hidden ? open() : close());
+  $('pclose').addEventListener('click', close);
+  panel.hidden = false; panel.classList.add('on'); if (location.hash === '#message') setTimeout(() => $('cmsg').focus(), 200);
 
   /* form */
   const f = $('cform'), sent = $('sent'), status = $('fstatus'), btn = $('send'), msg = f.elements.message;
-  msg.addEventListener('input', () => $('cnt').textContent = msg.value.length);
-  const fields = ['name', 'email', 'message'];
+  if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) { const k = status.querySelector('kbd'); if (k) k.textContent = '⌘'; }
+  const HINT = status.innerHTML;
+  const fields = ['message', 'name', 'email'];
   const valid = n => { const el = f.elements[n], v = el.value.trim();
     const ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : v.length > (n === 'message' ? 2 : 0);
-    el.closest('.fld').classList.toggle('bad', !ok); el.setAttribute('aria-invalid', !ok); return ok; };
-  fields.forEach(n => { f.elements[n].addEventListener('blur', () => { if (f.elements[n].value) valid(n); }); f.elements[n].addEventListener('input', () => { if (f.elements[n].closest('.fld').classList.contains('bad')) valid(n); }); });
+    el.classList.toggle('bad', !ok); el.setAttribute('aria-invalid', !ok); return ok; };
+  fields.forEach(n => f.elements[n].addEventListener('input', () => { if (f.elements[n].classList.contains('bad')) valid(n); if (!f.querySelector('.bad')) { status.innerHTML = HINT; status.className = 'fstatus'; } }));
+  f.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); f.requestSubmit(); } });
+  const words = { message: 'a message', name: 'your name', email: 'an email I can reply to' };
+  const eta = () => { try { return new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Africa/Tunis' }).format(new Date()) + ' tomorrow'; } catch (e) { return 'tomorrow'; } };
   f.addEventListener('submit', async e => {
     e.preventDefault();
     const bad = fields.filter(n => !valid(n));
-    if (bad.length) { f.elements[bad[0]].focus(); status.textContent = 'Check the highlighted field' + (bad.length > 1 ? 's' : '') + '.'; status.className = 'fstatus warn'; return; }
+    if (bad.length) { f.elements[bad[0]].focus(); status.textContent = 'Add ' + bad.map(n => words[n]).join(' and ') + '.'; status.className = 'fstatus warn'; return; }
     if (f.elements.botcheck.checked) return;
-    const topic = f.elements.topic.value, name = f.elements.name.value.trim();
-    const data = { access_key: ACCESS_KEY, subject: topic + ' · from ' + name + ' (portfolio)', from_name: 'Portfolio contact form', name, email: f.elements.email.value.trim(), company: f.elements.company.value.trim(), topic, message: msg.value.trim(), botcheck: '' };
-    btn.disabled = true; btn.classList.add('busy'); btn.querySelector('span').textContent = 'Sending...'; status.textContent = ''; status.className = 'fstatus';
+    const topic = f.elements.topic.value, name = f.elements.name.value.trim(), email = f.elements.email.value.trim();
+    const data = { access_key: ACCESS_KEY, subject: topic + ' · from ' + name + ' (portfolio)', from_name: 'Portfolio contact form', name, email, company: '', topic, message: msg.value.trim(), botcheck: '' };
+    btn.disabled = true; btn.classList.add('busy'); btn.querySelector('span').textContent = 'Sending'; status.innerHTML = HINT; status.className = 'fstatus';
     try {
       const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || !j.success) throw new Error(j.message || 'send failed');
-      f.hidden = true; sent.hidden = false; sent.focus(); f.reset(); $('cnt').textContent = '0';
+      $('sentTo').textContent = email; $('sentBy').textContent = eta();
+      panel.classList.add('done'); f.hidden = true; sent.hidden = false; sent.focus(); f.reset();
     } catch (err) {
-      status.innerHTML = 'It did not go through. Please email me directly at <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>.'; status.className = 'fstatus err';
+      status.innerHTML = 'Not sent. Email me at <a href="mailto:' + EMAIL + '">' + EMAIL + '</a>.'; status.className = 'fstatus err';
     } finally { btn.disabled = false; btn.classList.remove('busy'); btn.querySelector('span').textContent = 'Send'; }
   });
-  $('again').addEventListener('click', () => { sent.hidden = true; f.hidden = false; f.elements.name.focus(); });
+  $('again').addEventListener('click', () => { panel.classList.remove('done'); sent.hidden = true; f.hidden = false; $('cmsg').focus(); });
 })();
 </script>
 <script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
