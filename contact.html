@@ -293,14 +293,6 @@
   .ctk{font:700 13px/1 "Inter Tight";letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
   .sht{font-size:clamp(96px,17vw,250px);line-height:.84;margin-top:14px}
   .shsub{margin-top:24px;font-size:19px;line-height:1.55;color:rgba(242,242,240,.78);max-width:520px}
-  .badge{position:relative;align-self:end;margin-bottom:22px;width:clamp(170px,15vw,220px);aspect-ratio:1;border-radius:50%;border:0;background:#3ddc97;color:#06140d;cursor:pointer;display:grid;place-items:center;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-  .badge .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
-  .badge text{font:700 15.5px "Inter Tight";letter-spacing:.2em;fill:#06140d}
-  .barrow{font-size:52px;line-height:0;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-  .badge:hover{transform:scale(1.07) rotate(-4deg);box-shadow:0 0 0 10px rgba(61,220,151,.14)}
-  .badge:hover .barrow{transform:translate(4px,-4px)}
-  .badge:hover .ring{animation-duration:5s}
-  .badge:focus-visible{outline:3px solid #f2f2f0;outline-offset:6px}
   .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   @keyframes spin{to{transform:rotate(360deg)}}
   .shfoot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:20px;margin-top:40px}
@@ -308,22 +300,8 @@
   .fi:hover{color:#3ddc97}
   .fi.copy span{border-bottom:1px dashed rgba(255,255,255,.3)}
   .fi.time{cursor:default}.fi.time:hover{color:rgba(242,242,240,.78)}.fi.time b{color:#f2f2f0;font-variant-numeric:tabular-nums}
-  .scrim{position:fixed;inset:0;z-index:45;background:rgba(0,0,0,.55);opacity:0;transition:opacity .4s}
-  .scrim.on{opacity:1}
-  .panel{position:fixed;top:14px;right:14px;bottom:14px;z-index:50;width:min(460px,calc(100vw - 28px));box-sizing:border-box;overflow-y:auto;background:#141414;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px;transform:translateX(calc(100% + 30px));transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:-30px 0 90px rgba(0,0,0,.55)}
-  .panel.on{transform:none}
-  .phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-  .phead b{font:700 20px/1.2 "Inter Tight"}
   .pclose{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:18px;transition:border-color .2s,color .2s}
   .pclose:hover{border-color:#3ddc97;color:#3ddc97}
-  .topics{border:0;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
-  .topics legend{font:600 13px/1 "Inter Tight";color:var(--muted);margin-bottom:10px;padding:0}
-  .topics label{position:relative;cursor:pointer}
-  .topics input{position:absolute;opacity:0;pointer-events:none}
-  .topics span{display:inline-block;padding:10px 15px;border-radius:99px;border:1.5px solid var(--line);font:700 14px/1 "Inter Tight";color:rgba(242,242,240,.78);transition:border-color .2s,background .2s,color .2s}
-  .topics label:hover span{border-color:rgba(255,255,255,.35);color:var(--ink)}
-  .topics input:checked+span{background:#3ddc97;border-color:#3ddc97;color:#06140d}
-  .topics input:focus-visible+span{outline:2px solid #3ddc97;outline-offset:3px}
   .fld{display:block;position:relative;margin-bottom:13px}
   .fld>span{display:block;font:600 13px/1 "Inter Tight";color:rgba(242,242,240,.72);margin-bottom:7px}
   .fld>span i{font-style:normal;color:var(--muted);font-weight:500;margin-left:4px}
@@ -343,23 +321,18 @@
   .fnote{margin-top:12px;font-size:12.5px;line-height:1.45;color:var(--muted);text-align:center}
   .fstatus{margin-top:10px;font-size:14px;line-height:1.45}.fstatus.warn{color:#f5b544}.fstatus.err{color:#ff8f89}.fstatus a{color:var(--ink)}
   .sent{text-align:center;padding:70px 10px}.sent:focus{outline:none}
-  .sico{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:rgba(61,220,151,.14);color:#3ddc97;font-size:30px;border:1.5px solid rgba(61,220,151,.45)}
   .sent h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:42px;margin:18px 0 10px}
   .sent p{font-size:16px;line-height:1.5;color:rgba(242,242,240,.78);margin-bottom:22px}
   .pbtn{border:1.5px solid var(--line);background:none;color:var(--ink);font:700 15px/1 "Inter Tight";padding:13px 18px;border-radius:99px;cursor:pointer;transition:border-color .2s,color .2s}.pbtn:hover{border-color:#3ddc97;color:#3ddc97}
   .toast{position:fixed;left:50%;top:22px;z-index:60;display:inline-flex;align-items:center;gap:8px;transform:translate(-50%,-24px);opacity:0;background:#3ddc97;color:#06140d;font:700 15px/1 "Inter Tight";padding:12px 18px;border-radius:99px;box-shadow:0 14px 34px rgba(0,0,0,.4);transition:opacity .3s,transform .3s;pointer-events:none}
   .toast.on{opacity:1;transform:translate(-50%,0)}
-  body.panel-open .dock{opacity:0;pointer-events:none}
   .dock{transition:opacity .3s}
   @media (max-height:760px) and (min-width:901px){.sh{padding-top:86px}.sht{font-size:clamp(90px,14vw,190px)}.shfoot{margin-top:24px}}
   @media (max-width:900px){
     .sh{grid-template-columns:1fr;padding:96px 16px 130px;min-height:auto}
     .sht{font-size:clamp(84px,28vw,140px)}
-    .badge{justify-self:start;margin:32px 0 0;width:150px}
     .shfoot{flex-direction:column;align-items:flex-start;gap:6px}
-    .panel{top:auto;left:8px;right:8px;bottom:8px;width:auto;max-height:calc(100vh - 60px);transform:translateY(calc(100% + 20px))}
   }
-  @media (prefers-reduced-motion:reduce){.badge .ring{animation:none}.panel,.scrim{transition:none}}
   a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--sel);outline-offset:3px}
 
   @media (max-width:900px){
@@ -462,7 +435,6 @@
   .cmp .send.busy svg{animation:rise .7s ease-in-out infinite}
   @keyframes rise{50%{transform:translateY(-3px)}}
   .cmp [hidden]{display:none!important}
-  .sh .badge.under{visibility:hidden}
   .cmps{display:flex;align-items:flex-start;gap:10px;padding:4px 4px 2px}
   .cmps:focus{outline:none}
   .cdot{flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 4px rgba(61,220,151,.16)}
