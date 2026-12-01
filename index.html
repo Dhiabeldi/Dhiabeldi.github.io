@@ -606,7 +606,33 @@
   /* readable labels: frame names, case links, notes (mock UI pieces stay small on purpose) */
   .lbl span,.lbl a,ul.ac li,.fstamp,.gtag,.fcur .say,.lhint,.wtag{font-size:12.5px!important}
 </style>
+<style id="r10">
+  /* 1 Dec review: room for the dock at the end of every page */
+  body::after{content:"";display:block;height:96px}
+  /* white text on Figma blue: 2.99:1 -> 4.9:1 */
+  .size,.pl-ui .tag,.k-blue,.e4fill{background:#0a6fd1!important}
+  .old span{font-size:12px!important;background:#c4282d!important}
+  /* one page label style (the case pages' mono line) */
+  .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
+  .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
+</style>
+<style id="r10-home">
+  .hwrap{position:relative;z-index:3;display:grid;justify-items:center;gap:30px}
+  .headline{color:rgba(242,242,240,.8)!important}
+  .headline .l2{opacity:1!important;transform:none!important}
+  @media (min-width:901px){.headline{font-size:clamp(30px,3.15vw,60px)!important}}
+  @media (min-width:901px) and (max-height:760px){.headline{font-size:clamp(28px,2.45vw,46px)!important}.hwrap{gap:16px}.hb{height:42px;font-size:14.5px;padding:0 16px}}
+  .hcta{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;pointer-events:auto}
+  .hb{display:inline-flex;align-items:center;gap:9px;height:50px;padding:0 20px;border-radius:99px;border:1.5px solid rgba(255,255,255,.18);background:rgba(12,12,12,.6);color:#f2f2f0;text-decoration:none;font:700 15.5px/1 "Inter Tight",sans-serif;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,border-color .2s,color .2s,transform .2s}
+  .hb:hover{border-color:#3ddc97;color:#3ddc97}
+  .hb.p{background:#3ddc97;border-color:#3ddc97;color:#06140d}
+  .hb.p:hover{background:#5ff0b0;color:#06140d;transform:translateY(-2px)}
+  .hb .ic{width:18px;height:18px}
+  .hb:focus-visible{outline:2px solid #f2f2f0;outline-offset:3px}
+  @media (max-width:900px){.hwrap{gap:20px}.hb{height:46px;font-size:15px;padding:0 16px}.about{height:120vh!important}}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="description" content="Product designer for B2B software. Only designer on ZUMConnect, Mintveo, Zentry and RAPP Frontline: products, design systems, and prototypes in code.">
 <link rel="canonical" href="https://dhiabeldi.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dhia Beldi">
@@ -637,7 +663,8 @@
 
 
 
-<section class="hero" aria-label="Intro" id="main">
+<main id="main">
+<section class="hero" aria-label="Intro">
   <div class="stage">
 
     <!-- 1. Screen split into technical layers -->
@@ -706,7 +733,7 @@
     <div class="tile t5" style="--d:.45s">
       <div class="lbl"><span><b>Campaign Enhancer</b> / Prototype <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span></div>
       <a class="frame box" href="case-mintveo.html" aria-label="Campaign Enhancer case">
-        <video src="assets/case-campaign-enhancer/ce-promo-15s.mp4" poster="assets/case-campaign-enhancer/ce-promo-15s-poster.jpg" muted loop playsinline autoplay preload="metadata"></video>
+        <video src="assets/case-campaign-enhancer/ce-promo-15s.mp4" poster="assets/case-campaign-enhancer/ce-promo-15s-poster.jpg" muted loop playsinline preload="none" data-lazyplay></video>
       </a>
     </div>
 
@@ -766,10 +793,13 @@
       <span>Dhia</span>
     </div>
 
-    <h1 class="headline" id="headline">
-      <span>Product designer for <b>B2B software.</b></span>
-      <span class="l2">Only designer on <b>four products.</b></span>
-    </h1>
+    <div class="hwrap" id="headline">
+      <h1 class="headline">
+        <span>I'm Dhia, product designer for <b>B2B software.</b></span>
+        <span class="l2">Only designer on <b>four products.</b></span>
+      </h1>
+      <div class="hcta"><a class="hb p" href="case-zumconnect.html">See the ZUMConnect case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="hb" href="projects.html">All work</a></div>
+    </div>
   </div>
 </section>
 
@@ -779,7 +809,7 @@
       <div class="beat1" id="beat1">
       <div class="me" id="me">
         <div class="lbl"><span><b>Dhia</b> / Tunis</span></div>
-        <img src="assets/hero/dhia-400.jpg" alt="Dhia Beldi">
+        <img data-dsrc="assets/hero/dhia-400.jpg" alt="Dhia Beldi">
       </div>
       <p class="stmt" id="stmt">I'm Dhia, a product designer in Tunis, and the only designer on <b data-k="box" data-ann="Live on Infor LN" data-c="sel">ZUMConnect,</b> <b>Zentry</b> and <a href="https://mintveo.com" target="_blank" rel="noopener" data-k="box live" data-ann="Live product · mintveo.com ↗" data-c="green">Mintveo.</a> I start with the <b data-k="dash" data-ann="&#9670; Design system" data-c="comp">system,</b> then prototype in code.</p>
       </div>
@@ -812,7 +842,6 @@
 </section>
 
 <div id="work"></div>
-<section class="pintro" id="pintro"><div class="pist"><div><span class="w cap"><span>Four products.</span></span><span class="w cap mint"><span>One designer.</span></span></div></div></section>
 <section class="pc" data-k="zum">
   <div class="pst">
     <div class="ptext">
@@ -823,7 +852,7 @@
       <a class="pcase pfade" href="case-zumconnect.html">Open the case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     </div>
     <div class="pvis">
-      <div class="zstack" id="zstack"><div class="inh"><div class="ztitle zt-before"><b>Before</b> · the portal I inherited</div><img src="assets/case-zumconnect/zc-before-dashboard.webp" alt="The old customer portal Dhia inherited, before his redesign" loading="lazy"></div><div class="zarrow"><svg width="64" height="34" viewBox="0 0 64 34" fill="none"><path d="M3 4 C 14 30, 40 32, 58 18" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round"/><path d="M50 14 L59 17 L54 25" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>I redesigned it</div><div class="ztitle zt-after"><b>After</b> · my redesign</div><div class="bframe zmain"><div class="bbar"><i></i><i></i><i></i><span>ZUMConnect · my redesign</span></div><div class="bscreen"><img src="assets/case-zumconnect/zc-after-dashboard.webp" alt="ZUMConnect dashboard, Dhia's redesign" loading="lazy"></div><span class="wtag" style="right:10px;top:36px;background:#14ae5c">My redesign</span></div></div>
+      <div class="zstack" id="zstack"><div class="inh"><div class="ztitle zt-before"><b>Before</b> · the portal I inherited</div><img data-dsrc="assets/case-zumconnect/zc-before-dashboard.webp" alt="The old customer portal Dhia inherited, before his redesign" loading="lazy"></div><div class="zarrow"><svg width="64" height="34" viewBox="0 0 64 34" fill="none"><path d="M3 4 C 14 30, 40 32, 58 18" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round"/><path d="M50 14 L59 17 L54 25" stroke="#3ddc97" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>I redesigned it</div><div class="ztitle zt-after"><b>After</b> · my redesign</div><div class="bframe zmain"><div class="bbar"><i></i><i></i><i></i><span>ZUMConnect · my redesign</span></div><div class="bscreen"><img data-dsrc="assets/case-zumconnect/zc-after-dashboard.webp" alt="ZUMConnect dashboard, Dhia's redesign" loading="lazy"></div><span class="wtag" style="right:10px;top:36px;background:#14ae5c">My redesign</span></div></div>
       <div class="comp" style="right:-4%;bottom:-14%"><span class="clab cy">Card / KPI</span><div class="ccard" style="width:190px"><small>Total Orders</small><div class="bigv">1,200</div><div class="up">↑ 15% from last month</div></div></div><div class="comp hide-m" style="right:-3%;top:-8%"><span class="clab cb">Card / Product</span><div class="ccard" style="width:210px;font-family:Poppins,'Inter Tight',sans-serif"><b style="font-size:13px">Volkswagen Golf 8 Life</b><small style="color:#1a9e6e;margin-top:3px">● Available</small><div style="font-weight:600;font-size:13px;margin-top:3px">Price: €27,300</div><div class="zbtn">Add to basket</div></div></div>
     </div>
   </div>
@@ -841,8 +870,8 @@
     <div class="pvis">
       <div class="mtabs" id="mtabs" role="tablist" aria-label="Mintveo projects"><button type="button" class="mt on" data-pane="a" role="tab" aria-selected="true">1 · Tracking &amp; attribution</button><button type="button" class="mt" data-pane="b" role="tab" aria-selected="false">2 · Campaign Enhancer</button></div>
       <div class="mvstack">
-        <div class="mpane on" data-pane="a"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span id="mvurl">mintveo · Tracking &amp; Attribution · Overview · EN</span></div><div class="bscreen fadeL" id="mvflip"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Mintveo Tracking and Attribution overview in English" loading="lazy"><img class="top" src="assets/case-mintveo/tr-07-overview-ar.webp" alt="Mintveo Tracking and Attribution overview in Arabic, right to left" loading="lazy"></div></div></div>
-        <div class="mpane" data-pane="b"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span>Campaign Enhancer · Attribution</span></div><div class="bscreen"><img src="assets/case-campaign-enhancer/ce-06-attribution.webp" alt="Campaign Enhancer attribution screen" loading="lazy"></div></div></div>
+        <div class="mpane on" data-pane="a"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span id="mvurl">mintveo · Tracking &amp; Attribution · Overview · EN</span></div><div class="bscreen fadeL" id="mvflip"><img data-dsrc="assets/case-mintveo/tr-02-overview.webp" alt="Mintveo Tracking and Attribution overview in English" loading="lazy"><img class="top" data-dsrc="assets/case-mintveo/tr-07-overview-ar.webp" alt="Mintveo Tracking and Attribution overview in Arabic, right to left" loading="lazy"></div></div></div>
+        <div class="mpane" data-pane="b"><div class="bframe"><div class="bbar"><i></i><i></i><i></i><span>Campaign Enhancer · Attribution</span></div><div class="bscreen"><img data-dsrc="assets/case-campaign-enhancer/ce-06-attribution.webp" alt="Campaign Enhancer attribution screen" loading="lazy"></div></div></div>
       </div>
       <div class="comp hide-m" data-pane="a" style="left:-3%;bottom:-13%"><div class="ccard ltog" id="ltog" role="group" aria-label="Switch the screen language"><i class="lthumb"></i><button type="button" class="lt on" id="mven" aria-pressed="true">EN</button><button type="button" class="lt" id="mvar" aria-pressed="false" lang="ar">عربي</button></div><div class="lhint"><svg width="14" height="14" viewBox="0 0 18 18"><path d="M2 1.5l13 6.2-5.6 1.5L7 15z" fill="#3ddc97" stroke="#fff" stroke-width="1.2"/></svg>Try it: switch the language</div></div><div class="comp" data-pane="a" style="right:-5%;bottom:-18%"><span class="clab cp">Card / Order journey</span><div class="ccard" style="width:270px;padding:12px 14px"><small>Order #1042 · journey</small><div style="display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin-top:8px;font-size:12px;font-weight:600"><span>Instagram ad <em style="font-style:normal;color:#888;font-weight:500">· first click</em></span><span>45%</span><span>WhatsApp <em style="font-style:normal;color:#888;font-weight:500">· reminder</em></span><span>20%</span><span style="color:#999;text-decoration:line-through">TikTok · view only</span><span style="color:#e5484d;font-size:10.5px">claim removed</span><span>Google search <em style="font-style:normal;color:#888;font-weight:500">· last click</em></span><span>35%</span></div><div style="margin-top:9px;font-size:11.5px;font-weight:700;color:#1a9e6e">Counted once. Credited across three touches.</div></div></div><div class="comp" data-pane="b" style="right:-4%;bottom:-15%"><span class="clab cr">Card / Claim vs real</span><div class="ccard" style="width:280px"><small>Platforms claim <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg> measured on real orders</small><div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px"><span style="font-weight:700;font-size:20px">165,100</span><span style="font-weight:700;font-size:20px;color:#1a9e6e">63,830</span><span style="font-weight:700;font-size:20px;color:#e5484d">−61.3%</span></div><div class="segbar"><i style="width:39%;background:#1a9e6e"></i><i style="width:61%;background:#eee"></i></div></div></div>
     </div>
@@ -858,7 +887,7 @@
       <a class="pcase pfade" href="case-zentry.html">Open the case <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     </div>
     <div class="pvis">
-      <div class="zmos" id="zmos"><div class="zgrid"><div class="zcol"><img src="assets/case-zentry/zn-app-02-welcome.webp" alt="Zentry visitor app: welcome" decoding="async"><img src="assets/case-zentry/zn-app-04-home.webp" alt="Zentry visitor app: home" decoding="async"><img src="assets/case-zentry/zn-app-06-meeting-creation.webp" alt="Zentry visitor app: meeting creation" decoding="async"><img src="assets/case-zentry/zn-app-03-access-pass.webp" alt="Zentry visitor app: access pass" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-stf-01-welcome.webp" alt="Zentry staff app: welcome" decoding="async"><img src="assets/case-zentry/zn-stf-02-login.webp" alt="Zentry staff app: login" decoding="async"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="Zentry staff app: qr scan" decoding="async"><img src="assets/case-zentry/zn-stf-04-home.webp" alt="Zentry staff app: home" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-app-05-search-recipient.webp" alt="Zentry visitor app: search recipient" decoding="async"><img src="assets/case-zentry/zn-app-07-meeting-list.webp" alt="Zentry visitor app: meeting list" decoding="async"><img src="assets/case-zentry/zn-app-08-meeting-info.webp" alt="Zentry visitor app: meeting info" decoding="async"><img src="assets/case-zentry/zn-app-01-loading.webp" alt="Zentry visitor app: loading" decoding="async"></div><div class="zcol"><img src="assets/case-zentry/zn-stf-05-meeting-list.webp" alt="Zentry staff app: meeting list" decoding="async"><img src="assets/case-zentry/zn-stf-06-meeting-info.webp" alt="Zentry staff app: meeting info" decoding="async"><img src="assets/case-zentry/zn-stf-07-profile.webp" alt="Zentry staff app: profile" decoding="async"><img src="assets/case-zentry/zn-stf-08-offices.webp" alt="Zentry staff app: offices" decoding="async"></div></div><span class="zlab">Visitor app · 8 screens</span><span class="zlab z2">Staff app · 8 screens</span></div>
+      <div class="zmos" id="zmos"><div class="zgrid"><div class="zcol"><img data-dsrc="assets/case-zentry/zn-app-02-welcome.webp" alt="Zentry visitor app: welcome" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-04-home.webp" alt="Zentry visitor app: home" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-06-meeting-creation.webp" alt="Zentry visitor app: meeting creation" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-03-access-pass.webp" alt="Zentry visitor app: access pass" decoding="async"></div><div class="zcol"><img data-dsrc="assets/case-zentry/zn-stf-01-welcome.webp" alt="Zentry staff app: welcome" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-02-login.webp" alt="Zentry staff app: login" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="Zentry staff app: qr scan" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-04-home.webp" alt="Zentry staff app: home" decoding="async"></div><div class="zcol"><img data-dsrc="assets/case-zentry/zn-app-05-search-recipient.webp" alt="Zentry visitor app: search recipient" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-07-meeting-list.webp" alt="Zentry visitor app: meeting list" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-08-meeting-info.webp" alt="Zentry visitor app: meeting info" decoding="async"><img data-dsrc="assets/case-zentry/zn-app-01-loading.webp" alt="Zentry visitor app: loading" decoding="async"></div><div class="zcol"><img data-dsrc="assets/case-zentry/zn-stf-05-meeting-list.webp" alt="Zentry staff app: meeting list" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-06-meeting-info.webp" alt="Zentry staff app: meeting info" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-07-profile.webp" alt="Zentry staff app: profile" decoding="async"><img data-dsrc="assets/case-zentry/zn-stf-08-offices.webp" alt="Zentry staff app: offices" decoding="async"></div></div><span class="zlab">Visitor app · 8 screens</span><span class="zlab z2">Staff app · 8 screens</span></div>
       <div class="comp" style="right:2%;bottom:-6%"><span class="clab cy">Card / Meeting</span><div class="mcard2"><b>Strategic Alignment Session</b><span>Active</span><small>Valid 09:45 to 10:15, then it expires</small></div></div>
     </div>
   </div>
@@ -875,29 +904,24 @@
     </div>
     <div class="pvis">
       <div class="rboard">
-        <div class="rtile rlogo"><span class="rt">Logo</span><img src="assets/hero-proof/rapp-logo-white.png" alt="RAPP Frontline logo" loading="lazy"></div>
-        <div class="rtile rroles"><span class="rt">Colour roles · light + dark</span><img src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same RAPP component in light and dark mode, built from colour roles" loading="lazy"></div>
+        <div class="rtile rlogo"><span class="rt">Logo</span><img data-dsrc="assets/hero-proof/rapp-logo-white.png" alt="RAPP Frontline logo" loading="lazy"></div>
+        <div class="rtile rroles"><span class="rt">Colour roles · light + dark</span><img data-dsrc="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same RAPP component in light and dark mode, built from colour roles" loading="lazy"></div>
       </div>
       <div class="comp" style="right:-4%;top:-7%"><span class="clab cp"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 8.5 12 5 8.5 8.5 12 12z"/><path d="M15.5 15.5 12 12l-3.5 3.5L12 19z"/><path d="M8.5 8.5 5 12l3.5 3.5L12 12z"/><path d="M15.5 8.5 12 12l3.5 3.5L19 12z"/></svg> Status · 5 variants</span><div class="stset"><i style="background:#e6f6ee;color:#13734a">● Ready</i><i style="background:#fff4df;color:#8a5a00">● Waiting</i><i style="background:#fde8e8;color:#c62828">● Blocked</i><i style="background:#e6efff;color:#1d4fd8">● In progress</i><i style="background:#efefef;color:#555">● Draft</i></div></div>
       <div class="comp hide-m" style="left:-5%;bottom:-13%"><span class="clab cy">Tokens / Colour roles</span><div class="ccard tokens"><span><i style="background:#111"></i>text</span><span><i style="background:#fff;border:1px solid #ddd"></i>surface</span><span><i style="background:#c62828"></i>danger</span><span><i style="background:#13734a"></i>success</span><span><i style="background:#8a5a00"></i>warning</span></div></div>
     </div>
   </div>
 </section>
-<section class="clist" id="cases" aria-label="All case studies">
-  <h2>Every case, <b>in detail.</b></h2>
-  <div class="crows"><a class="crow" href="case-zumconnect.html" data-img="assets/case-zumconnect/zc-after-dashboard.webp"><span class="n">01</span><span class="nm">ZUMConnect</span><span class="ds">B2B ordering portal, live on Infor LN. Design system and every screen.</span><span class="tg"><span class="pchip out">Live</span><span class="pchip out">Web</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-mintveo.html" data-img="assets/case-mintveo/tr-02-overview.webp"><span class="n">02</span><span class="nm">Mintveo</span><span class="ds">Marketing analytics: MMM, ad tracking and attribution, plus Campaign Enhancer. Brand, design system, 100+ screens in English and Arabic.</span><span class="tg"><span class="pchip out">Live</span><span class="pchip out">2 projects</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-zentry.html" data-img="assets/case-zentry/zn-01.webp"><span class="n">03</span><span class="nm">Zentry</span><span class="ds">Visitor access: two apps for iOS and Android, designed from zero.</span><span class="tg"><span class="pchip out">In testing</span><span class="pchip out">Mobile</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a><a class="crow" href="case-rapp.html" data-img="assets/case-rapp/rapp-04-colour-roles-light-dark.webp"><span class="n">04</span><span class="nm">RAPP Frontline</span><span class="ds">Brand and design system for car dealership service teams, in 3 weeks.</span><span class="tg"><span class="pchip out">Brand</span><span class="pchip out">DS</span></span><span class="ar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></span></a></div>
-  <div class="cprev" id="cprev"></div>
-</section>
 
 <section class="endcta" aria-label="Contact">
-  <p class="ek">Next adventure: you</p>
-  <h2 class="cap et">Let's <span class="mint">talk.</span></h2>
+  <h2 class="cap et">Say <span class="mint">hello.</span></h2>
   <a class="emailbig" href="contact.html">dhiabeldi<span class="mint">@</span>gmail.com</a>
   <div class="ebtns"><a class="eb p" href="contact.html">Send me a message <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="eb" href="cv.html">See my CV</a><a class="eb" href="https://www.linkedin.com/in/mohamed-dhia-beldi" target="_blank" rel="noopener">LinkedIn</a></div>
   <p class="efoot">Tunis · GMT+1 · open to remote and relocation · I reply within a day</p>
 </section>
 
 
+</main>
 <script>
 (() => {
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -1060,11 +1084,12 @@
   const clearAll = c => { c.timers.forEach(clearTimeout); c.timers = []; };
 
   /* intro words */
-  const intro = document.getElementById('pintro'), iw = [...intro.querySelectorAll('.w')];
+  const intro = document.getElementById('pintro');
+  if (intro) { const iw = [...intro.querySelectorAll('.w')];
   new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) iw.forEach((w, i) => setTimeout(() => w.classList.add('on'), reduce ? 0 : 150 + i * 380));
     else if (!e.isIntersecting && e.intersectionRatio === 0) iw.forEach(w => w.classList.remove('on'));
-  }), { threshold: [0, 0.45] }).observe(intro);
+  }), { threshold: [0, 0.45] }).observe(intro); }
 
   /* Zentry: duplicate each column so the drift loops without a seam */
   document.querySelectorAll('#zmos .zcol').forEach(col => { col.innerHTML += col.innerHTML; col.querySelectorAll('img').forEach((im, i) => { if (i >= 4) { im.alt = ''; im.setAttribute('aria-hidden', 'true'); } }); });
@@ -1146,5 +1171,13 @@
 <script id="dock-here">(() => { const p = location.pathname.split('/').pop() || 'index.html', d = document.querySelector('.dock'); if (!d) return;
   const pick = (p.startsWith('case-') || p.startsWith('projects')) ? 'a[href^="projects"]' : p.startsWith('cv') ? 'a.cv' : p.startsWith('contact') ? 'a[href^="contact"]' : p.startsWith('about') ? 'a[href^="about"]' : null;
   const a = pick && d.querySelector(pick); if (a) { a.classList.add('here'); a.setAttribute('aria-current', 'page'); } })();</script>
+<script id="r10-lazy">
+/* below-the-fold images and the promo video start after the first screen has painted */
+addEventListener('load', () => setTimeout(() => {
+  document.querySelectorAll('img[data-dsrc]').forEach(i => { i.src = i.dataset.dsrc; i.removeAttribute('data-dsrc'); });
+  const v = document.querySelector('video[data-lazyplay]');
+  if (v) { v.preload = 'auto'; if (!matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {}); }
+}, 300));
+</script>
 </body>
 </html>

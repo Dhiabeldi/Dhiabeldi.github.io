@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
+<style id="r10-h">.xh4{font-size:1em}.xh5{font-size:.83em}</style>
 <style>
   .ic{width:1em;height:1em;display:inline-block;vertical-align:-.14em;flex:none}
 
@@ -85,9 +86,9 @@
   /* architecture: one product, many clients */
   .arch{display:grid;grid-template-columns:1fr auto 1.4fr auto 1fr;gap:18px;align-items:center;margin-top:30px}
   .abox{border:1px solid var(--line);border-radius:14px;padding:16px;background:rgba(255,255,255,.02)}
-  .abox h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .abox :is(h4,.xh4){font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
   .abox.core{border-color:var(--mint);background:rgba(61,220,151,.05)}
-  .abox.core h4{color:var(--mint)}
+  .abox.core :is(h4,.xh4){color:var(--mint)}
   .mods{display:flex;flex-wrap:wrap;gap:6px}
   .mods span{font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:8px;background:#1d1d1d;border:1px solid #2c2c2c}
   .arrow{font-size:28px;color:var(--mint)}
@@ -143,8 +144,8 @@
   .notm .chip{border-style:dashed}
   .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
   .who div{border:1px solid var(--line);border-radius:14px;padding:20px;background:rgba(255,255,255,.02)}
-  .who h4{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
-  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me h4{color:var(--mint)}
+  .who :is(h4,.xh4){font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:12px}
+  .who .me{border-color:rgba(61,220,151,.45);background:rgba(61,220,151,.05)}.who .me :is(h4,.xh4){color:var(--mint)}
   .who li{list-style:none;font-size:15.5px;line-height:1.5;padding:2px 0}
   details{margin-top:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02)}
   summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;font:600 16px/1 "Inter Tight"}
@@ -216,7 +217,7 @@
   /* token -> role -> component anatomy (real ZUMConnect variables) */
   .tk{padding:clamp(18px,3vw,36px)}
   .tkcols{display:grid;grid-template-columns:1fr auto 1fr auto 1.1fr;gap:16px;align-items:start}
-  .tkcol h4,.dsmap h5{font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
+  .tkcol :is(h4,.xh4),.dsmap :is(h5,.xh5){font:600 12px/1 "Inter Tight";text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
   .tok{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding:8px 10px;border-radius:9px;border:1px solid transparent;font:600 13px/1.2 ui-monospace,Consolas,monospace;color:rgba(242,242,240,.75);transition:background .25s,border-color .25s,color .25s,opacity .25s;opacity:.55}
   .tok i{width:22px;height:22px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-style:normal}
   .tok i.num{display:grid;place-items:center;font:700 10.5px/1 "Inter Tight";color:var(--ink);background:#222}
@@ -354,7 +355,18 @@
   .skip:focus{top:16px}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
 </style>
+<style id="r10">
+  /* 1 Dec review: room for the dock at the end of every page */
+  body::after{content:"";display:block;height:96px}
+  /* white text on Figma blue: 2.99:1 -> 4.9:1 */
+  .size,.pl-ui .tag,.k-blue,.e4fill{background:#0a6fd1!important}
+  .old span{font-size:12px!important;background:#c4282d!important}
+  /* one page label style (the case pages' mono line) */
+  .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
+  .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="description" content="One ordering portal for every client, live on Infor LN. Five features and the design system behind them.">
 <link rel="canonical" href="https://dhiabeldi.github.io/case-zumconnect.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dhia Beldi">
@@ -382,7 +394,8 @@
 <a class="back" href="projects.html"><span class="bk"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></span>All work</a>
 
 <!-- HERO -->
-<header class="hero" id="main"><div class="wrap">
+<main id="main">
+<header class="hero"><div class="wrap">
   <div class="meta rv"><b>ZUMConnect</b> · B2B ordering portal · case 1 of 4</div>
   <div class="hgrid">
     <h1 class="cap htitle rv">One portal.<br>Every client<br><span class="mint">sets it up.</span></h1>
@@ -427,7 +440,7 @@
   <h2 class="cap stitle rv">The idea: <span class="mint">one product</span></h2>
   <p class="lead rv">Instead of a version per client, every feature is built once. Each client brings its colours and logo, and switches on only the modules it needs.</p>
   <div class="arch rv">
-    <div class="abox"><h4>Built once</h4><div class="mods"><span>Design system</span><span>Screens</span><span>Flows</span></div></div>
+    <div class="abox"><h3 class="xh4" data-was="h4">Built once</h3><div class="mods"><span>Design system</span><span>Screens</span><span>Flows</span></div></div>
     <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
     <div class="abox core"><h4>Modules</h4><div class="mods"><span>Banner</span><span>Popular products</span><span>Our products</span><span>Orders</span><span>Invoices</span><span>Shipments</span><span>FAQ</span><span>Contact</span></div></div>
     <div class="arrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
@@ -577,7 +590,7 @@
 <section><div class="wrap">
   <h2 class="cap stitle rv">Who did what</h2>
   <div class="who rv">
-    <div class="me"><h4>Me · only designer</h4><ul><li>Audit of the old portal</li><li>User flows and every screen</li><li>The design system, built and maintained</li><li>Specs for developers, build checks</li></ul></div>
+    <div class="me"><h3 class="xh4" data-was="h4">Me · only designer</h3><ul><li>Audit of the old portal</li><li>User flows and every screen</li><li>The design system, built and maintained</li><li>Specs for developers, build checks</li></ul></div>
     <div><h4>The team · Scrum</h4><ul><li>The product owner</li><li>A business analyst</li><li>4+ developers</li><li>QA</li></ul></div>
   </div>
 </div></section>
@@ -589,6 +602,7 @@
 </a>
 
 
+</main>
 <script>
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -611,7 +625,8 @@
   const set = b => { const isB = b === 'b'; seg.classList.toggle('b', isB); store.classList.toggle('b', isB);
     seg.querySelectorAll('button').forEach(x => { const on = x.dataset.b === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
     logo.textContent = isB ? 'Client B' : 'Client A'; ban.textContent = isB ? 'New season' : 'Spring offers'; mods.querySelector('.m4').classList.toggle('off', isB); };
-  let auto = reduce ? null : setInterval(() => set(store.classList.contains('b') ? 'a' : 'b'), 3200);
+  const near = el => { const r = el.getBoundingClientRect(); return r.bottom > -100 && r.top < innerHeight + 100; };
+  let auto = reduce ? null : setInterval(() => { if (near(store)) set(store.classList.contains('b') ? 'a' : 'b'); }, 3200);
   seg.querySelectorAll('button').forEach(x => x.addEventListener('click', () => { clearInterval(auto); set(x.dataset.b); }));
 })();
 </script>
@@ -632,7 +647,7 @@
   const set = st => { qty.className = 'qty ' + (st === 'default' ? '' : st);
     btns.forEach(b => b.classList.toggle('on', b.dataset.s === st));
     toks.forEach(t => t.classList.toggle('on', USE[st].includes(t.dataset.t))); };
-  let i = 0, order = Object.keys(USE), auto = setInterval(() => set(order[i = (i + 1) % order.length]), 2200);
+  let i = 0, order = Object.keys(USE), auto = setInterval(() => { const r = qty.getBoundingClientRect(); if (r.bottom > -100 && r.top < innerHeight + 100) set(order[i = (i + 1) % order.length]); }, 2200);
   btns.forEach(b => b.addEventListener('click', () => { clearInterval(auto); set(b.dataset.s); }));
   set('default');
 })();
