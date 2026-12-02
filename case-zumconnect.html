@@ -365,6 +365,47 @@
   .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
   .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
 </style>
+<style id="rana-pins">
+  /* numbered markers sit outside the screenshot, a thin line points to the spot (Rana, note 3) */
+  .stage[data-pins]{padding:clamp(34px,3.4vw,48px)!important}
+  .stage[data-pins] .screen{overflow:visible!important}
+  .stage[data-pins] .screen>img{border-radius:10px}
+  .stage[data-pins] .duo{overflow:visible}
+  .pin.out{left:auto;top:auto;margin:0;transform:none!important;opacity:1!important;z-index:4}
+  .pdot{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.35);z-index:3;pointer-events:none}
+  .pline{position:absolute;background:#3ddc97;z-index:3;pointer-events:none;opacity:.9}
+</style>
+<style id="rana-tabs">.ftab{max-width:none!important}.ftab span{overflow:visible!important;text-overflow:clip!important}</style>
+<style id="rana-zc">
+  .bas{display:grid;gap:22px;margin-top:26px}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .bai{margin:0;position:relative}
+  .bai img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;border:1px solid #2a2a2a;background:#fff}
+  .bai:not(.aft) img{filter:grayscale(1) contrast(.92)}
+  .bai.aft img{border-color:rgba(61,220,151,.55)}
+  .bat{position:absolute;left:10px;top:10px;z-index:1;font:600 12px/1 "Inter Tight";padding:6px 9px;border-radius:6px;background:rgba(12,12,12,.82);color:#f2f2f0}
+  .aft .bat{background:#3ddc97;color:#06140d}
+  .bai figcaption{margin-top:8px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+  .flow{padding-bottom:4vh}
+  .fsteps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+  .fsteps li{margin:0}
+  .fsteps img{display:block;width:100%;aspect-ratio:375/760;object-fit:cover;object-position:top;border-radius:18px;border:1px solid #2a2a2a;background:#fff}
+  .fsteps b{display:block;margin-top:14px;font:700 15px/1.2 "Inter Tight";color:var(--ink)}
+  .fsteps p{margin-top:6px;font-size:14.5px;line-height:1.5;color:var(--muted)}
+  @media (max-width:900px){
+    .ba{grid-template-columns:1fr}
+    .fsteps{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+    .fsteps li{scroll-snap-align:start}
+  }
+</style>
+<style id="rana-hover">
+  a .ic,button .ic{transition:transform .2s ease}
+  a:hover>.ic,button:hover>.ic,a:hover>svg.ic,a:focus-visible>.ic{transform:translateX(3px)}
+  .pcase,.pjfoot a,.fnext{text-decoration:none;background-image:linear-gradient(#3ddc97,#3ddc97);background-size:0 1.5px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s ease,color .2s}
+  .pcase:hover,.pjfoot a:hover,.fnext:hover{background-size:100% 1.5px;color:#3ddc97!important}
+  .dock a:not(.cv):not(.here){border-radius:99px;transition:background .2s,color .2s}
+  .dock a:not(.cv):not(.here):not(.name):hover{background:rgba(255,255,255,.08)}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
 <meta name="description" content="One ordering portal for every client, live on Infor LN. Five features and the design system behind them.">
 <link rel="canonical" href="https://dhiabeldi.github.io/case-zumconnect.html">
@@ -426,11 +467,11 @@
     <div class="pain rv"><b>04</b><p>Each client asked for its own version, which would split the product.</p></div>
   </div>
   <div style="margin-top:8vh">
-    <div class="bt rv"><b>Before</b> · the portal I inherited, not my design</div>
-    <div class="olds">
-      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-basket.webp" alt="Old checkout" style="object-position:right center"><span>Not my design</span></div><p class="oldcap">Checkout: four buttons in four colours, and a 2.20E+29 EUR total.</p></div>
-      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-invoices.webp" alt="Old invoices"><span>Not my design</span></div><p class="oldcap">Invoices: two columns called "Date", three called "Amount".</p></div>
-      <div class="rv"><div class="old"><img src="assets/case-zumconnect/zc-before-catalogue.webp" alt="Old catalogue"><span>Not my design</span></div><p class="oldcap">Catalogue: "image not found" tiles, categories called "test 0001".</p></div>
+    <div class="bt rv"><b>Before and after</b> · the portal I inherited, next to my redesign</div>
+    <div class="bas">
+      <div class="ba rv"><figure class="bai"><span class="bat">Before</span><img src="assets/case-zumconnect/zc-before-basket.webp" alt="The inherited portal: checkout" style="object-position:right center" loading="lazy"><figcaption>Checkout: four buttons in four colours, and a 2.20E+29 EUR total.</figcaption></figure><figure class="bai aft"><span class="bat">After</span><img src="assets/zum-figma/atp-confirm.webp" alt="My redesign: basket" style="object-position:left top" loading="lazy"><figcaption>Basket: every item shows when it is available, before you confirm.</figcaption></figure></div>
+      <div class="ba rv"><figure class="bai"><span class="bat">Before</span><img src="assets/case-zumconnect/zc-before-catalogue.webp" alt="The inherited portal: catalogue" style="object-position:left top" loading="lazy"><figcaption>Catalogue: "image not found" tiles, categories called "test 0001".</figcaption></figure><figure class="bai aft"><span class="bat">After</span><img src="assets/case-zumconnect/zc-filters.webp" alt="My redesign: catalogue" style="object-position:left top" loading="lazy"><figcaption>Catalogue: real product cards and a filter rail.</figcaption></figure></div>
+      <div class="ba rv"><figure class="bai"><span class="bat">Before</span><img src="assets/case-zumconnect/zc-before-dashboard.webp" alt="The inherited portal: dashboard" style="object-position:left top" loading="lazy"><figcaption>Dashboard: where buyers landed after signing in.</figcaption></figure><figure class="bai aft"><span class="bat">After</span><img src="assets/case-zumconnect/zc-after-dashboard.webp" alt="My redesign: dashboard" style="object-position:left top" loading="lazy"><figcaption>Dashboard: orders, shipments and new items on the first screen.</figcaption></figure></div>
     </div>
   </div>
 </div></section>
@@ -449,27 +490,37 @@
 </div></section>
 
 <!-- WHAT I DESIGNED: real features from the requirement documents, Figma frames with callouts -->
+<section class="flow"><div class="wrap">
+  <h2 class="cap stitle rv">One order, <span class="mint">start to finish.</span></h2>
+  <p class="lead rv">A buyer on a phone, from the home screen to a confirmed basket. Four screens, full size.</p>
+  <ol class="fsteps">
+    <li class="rv"><img src="assets/case-zumconnect/zc-m-home-top.webp" alt="Mobile home: search first, then the catalogue" loading="lazy"><b>1 · Start</b><p>Search is the first thing on the screen. The catalogue is one tap away.</p></li>
+    <li class="rv"><img src="assets/case-zumconnect/zc-m-grid.webp" alt="Product list with availability and Add to basket on every card" loading="lazy"><b>2 · Browse</b><p>Every card shows availability, price and Add to basket. Save or compare without leaving the list.</p></li>
+    <li class="rv"><img src="assets/case-zumconnect/zc-m-detail-crop.webp" alt="Product page with stock, price, quantity and add to cart" loading="lazy"><b>3 · Decide</b><p>Stock, price and quantity sit next to the button. Wishlist and compare stay one tap away.</p></li>
+    <li class="rv"><img src="assets/zum-figma/atp-confirm-mobile.webp" alt="Basket: item availability sheet with Confirm and Ignore" loading="lazy"><b>4 · Confirm</b><p>Before the order goes in, each item shows the date it is available. Confirm or ignore the whole basket.</p></li>
+  </ol>
+</div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2 class="cap stitle rv">Five features <span class="mint">I designed</span></h2>
   <p class="lead rv">From about 20 features I designed for ZUMConnect, these five show the thinking best. Every one started with the logic, written down, before any screen.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">A new client is a theme and a list of modules, not a new design</h3><p class="fdesc">The admin builds each page from sections. Each one has a settings card, and the preview updates as you edit, for desktop and mobile separately.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle" data-short="Client themes">A new client is a theme and a list of modules, not a new design</h3><p class="fdesc">The admin builds each page from sections. Each one has a settings card, and the preview updates as you edit, for desktop and mobile separately.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/flex-builder.webp" alt="The flexible screen: page settings with section cards and a live preview"><span class="pin" style="--x:31%;--y:15.4%">1</span><span class="pin" style="--x:48.5%;--y:31.8%">2</span><span class="pin" style="--x:23%;--y:36.5%">3</span><span class="pin" style="--x:25.8%;--y:71%">4</span><span class="pin" style="--x:76%;--y:28%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Desktop and mobile</b> set separately</span></li><li><i>2</i><span><b>A Visible tag</b> on every section</span></li><li><i>3</i><span><b>Banner</b>: an image or a product, single or carousel of 3 to 5</span></li><li><i>4</i><span><b>This page only</b> by default, all pages is optional</span></li><li><i>5</i><span><b>Live preview</b> while editing</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Availability is checked per item, before the order is confirmed</h3><p class="fdesc">Buyers asked "when can I get the full quantity?". I answered seven logic questions with the team before drawing: one date per item, it informs the delivery date but never limits it.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle" data-short="Item availability">Availability is checked per item, before the order is confirmed</h3><p class="fdesc">Buyers asked "when can I get the full quantity?". I answered seven logic questions with the team before drawing: one date per item, it informs the delivery date but never limits it.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
     <div class="stage rv" data-pins><div class="duo"><div class="screen"><img src="assets/zum-figma/atp-confirm.webp" alt="Item availability popup on the basket, desktop"><span class="pin" style="--x:35%;--y:26%">1</span><span class="pin" style="--x:36.5%;--y:44.4%">2</span><span class="pin" style="--x:66.5%;--y:77%">3</span></div><div class="screen phone1"><img src="assets/zum-figma/atp-confirm-mobile.webp" alt="Item availability popup, mobile"></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>One availability date per item</b>, no partial answers</span></li><li><i>2</i><span><b>Later than wanted shows in red</b>, before committing</span></li><li><i>3</i><span><b>Ignore or Confirm</b> the whole basket, on web and mobile</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">No quotation leaves without an address</h3><p class="fdesc">A quotation could be sent with no delivery address. I moved the address step in front of Send, as a bottom sheet, and designed every state it can be in.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle" data-short="Quote address">No quotation leaves without an address</h3><p class="fdesc">A quotation could be sent with no delivery address. I moved the address step in front of Send, as a bottom sheet, and designed every state it can be in.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/quote-4-states.webp" alt="Four states of the delivery address step on mobile"><span class="pin" style="--x:14.8%;--y:9%">1</span><span class="pin" style="--x:39.1%;--y:9%">2</span><span class="pin" style="--x:63.1%;--y:9%">3</span><span class="pin" style="--x:87.4%;--y:9%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Several addresses</b>: pick one</span></li><li><i>2</i><span><b>Only one</b>: confirm it</span></li><li><i>3</i><span><b>None saved yet</b>: create one, without leaving</span></li><li><i>4</i><span><b>Could not load</b>: try again, nothing is lost</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Compare up to five products, see only what differs</h3><p class="fdesc">Buyers compared spec sheets by hand. I cut what did not earn its place: "Add both" went, because every column already has its own action.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle" data-short="Compare">Compare up to five products, see only what differs</h3><p class="fdesc">Buyers compared spec sheets by hand. I cut what did not earn its place: "Add both" went, because every column already has its own action.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/compare-differences.webp" alt="Product comparison with only the differences shown"><span class="pin" style="--x:17%;--y:16.3%">1</span><span class="pin" style="--x:78%;--y:16.3%">2</span><span class="pin" style="--x:26.7%;--y:46.8%">3</span><span class="pin" style="--x:11.6%;--y:50%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Tabs</b> by type of information</span></li><li><i>2</i><span><b>Only differences</b> in one switch</span></li><li><i>3</i><span><b>One clear action</b> per product</span></li><li><i>4</i><span><b>Grouped rows</b>: specification, price, logistics</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle">Hundreds of partners, still readable</h3><p class="fdesc">Partner structures were two flat lists. I designed a tree with expand and focus. The prototype showed a big tree only fits at about 6% zoom, so "Expand all" stops at 40 cards, and says so.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
+    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle" data-short="Partner tree">Hundreds of partners, still readable</h3><p class="fdesc">Partner structures were two flat lists. I designed a tree with expand and focus. The prototype showed a big tree only fits at about 6% zoom, so "Expand all" stops at 40 cards, and says so.</p><span class="stat"><b class="live">Live</b> In production</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/zum-figma/tree-limit-blurred.webp" alt="Partner tree view with the 40-card notice (partner names blurred)"><span class="pin" style="--x:48%;--y:24.6%">1</span><span class="pin" style="--x:74.4%;--y:35.4%">2</span><span class="pin" style="--x:56%;--y:94.7%">3</span><span class="blurnote">Partner names blurred</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Find any partner</b> by name or code</span></li><li><i>2</i><span><b>Expand all</b> and Collapse all</span></li><li><i>3</i><span><b>The limit is on the view, never on the data</b>, and the screen says it</span></li></ul></div>
   </div>
 </div></section>
@@ -588,7 +639,7 @@
 
 <!-- WHO + HOW -->
 <section><div class="wrap">
-  <h2 class="cap stitle rv">Who did what</h2>
+  <h2 class="cap stitle rv">My role and the team</h2>
   <div class="who rv">
     <div class="me"><h3 class="xh4" data-was="h4">Me · only designer</h3><ul><li>Audit of the old portal</li><li>User flows and every screen</li><li>The design system, built and maintained</li><li>Specs for developers, build checks</li></ul></div>
     <div><h4>The team · Scrum</h4><ul><li>The product owner</li><li>A business analyst</li><li>4+ developers</li><li>QA</li></ul></div>
@@ -673,10 +724,10 @@
     feats[0].before(sw); sw.append(tabs, stack, nav);
     const btns = feats.map((f, i) => {
       const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
-      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const tt = f.querySelector('.ftitle'), t = (tt && (tt.dataset.short || tt.textContent)) || 'Feature';
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
       b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
-      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      b.title = tt ? tt.textContent.trim() : ''; b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
       tabs.append(b); stack.append(f); return b;
     });
     nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
@@ -702,6 +753,35 @@
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
     show(0);
   });
+})();
+</script>
+<script id="rana-pins-js">
+(() => {
+  const place = () => document.querySelectorAll('.stage[data-pins] .screen').forEach(sc => {
+    const pins = [...sc.querySelectorAll(':scope > .pin')]; if (!pins.length) return;
+    sc.querySelectorAll('.pdot,.pline').forEach(n => n.remove());
+    const W = sc.clientWidth, H = sc.clientHeight, G = 28, S = parseFloat(getComputedStyle(pins[0]).width) || 26;
+    pins.forEach(p => {
+      const x = parseFloat(p.style.getPropertyValue('--x')) / 100 * W, y = parseFloat(p.style.getPropertyValue('--y')) / 100 * H;
+      const d = { left: x, right: W - x, top: y, bottom: H - y };
+      const side = Object.keys(d).reduce((a, b) => d[a] <= d[b] ? a : b);
+      const dot = document.createElement('i'); dot.className = 'pdot'; dot.style.cssText = p.getAttribute('style'); sc.append(dot);
+      const ln = document.createElement('i'); ln.className = 'pline'; sc.append(ln);
+      p.classList.add('out');
+      if (side === 'left' || side === 'right') {
+        const px = side === 'left' ? -G - S / 2 : W + G - S / 2;
+        p.style.left = px + 'px'; p.style.top = (y - S / 2) + 'px';
+        const a = side === 'left' ? px + S : x, b = side === 'left' ? x : px;
+        ln.style.cssText = `left:${a}px;top:${y - .5}px;width:${Math.max(0, b - a)}px;height:1px`;
+      } else {
+        const py = side === 'top' ? -G - S / 2 : H + G - S / 2;
+        p.style.left = (x - S / 2) + 'px'; p.style.top = py + 'px';
+        const a = side === 'top' ? py + S : y, b = side === 'top' ? y : py;
+        ln.style.cssText = `left:${x - .5}px;top:${a}px;height:${Math.max(0, b - a)}px;width:1px`;
+      }
+    });
+  });
+  addEventListener('load', place); addEventListener('resize', () => requestAnimationFrame(place)); place();
 })();
 </script>
 </body>

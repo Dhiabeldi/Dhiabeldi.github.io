@@ -392,6 +392,25 @@
   .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
   .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
 </style>
+<style id="rana-pins">
+  /* numbered markers sit outside the screenshot, a thin line points to the spot (Rana, note 3) */
+  .stage[data-pins]{padding:clamp(34px,3.4vw,48px)!important}
+  .stage[data-pins] .screen{overflow:visible!important}
+  .stage[data-pins] .screen>img{border-radius:10px}
+  .stage[data-pins] .duo{overflow:visible}
+  .pin.out{left:auto;top:auto;margin:0;transform:none!important;opacity:1!important;z-index:4}
+  .pdot{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.35);z-index:3;pointer-events:none}
+  .pline{position:absolute;background:#3ddc97;z-index:3;pointer-events:none;opacity:.9}
+</style>
+<style id="rana-tabs">.ftab{max-width:none!important}.ftab span{overflow:visible!important;text-overflow:clip!important}</style>
+<style id="rana-hover">
+  a .ic,button .ic{transition:transform .2s ease}
+  a:hover>.ic,button:hover>.ic,a:hover>svg.ic,a:focus-visible>.ic{transform:translateX(3px)}
+  .pcase,.pjfoot a,.fnext{text-decoration:none;background-image:linear-gradient(#3ddc97,#3ddc97);background-size:0 1.5px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s ease,color .2s}
+  .pcase:hover,.pjfoot a:hover,.fnext:hover{background-size:100% 1.5px;color:#3ddc97!important}
+  .dock a:not(.cv):not(.here){border-radius:99px;transition:background .2s,color .2s}
+  .dock a:not(.cv):not(.here):not(.name):hover{background:rgba(255,255,255,.08)}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
 <meta name="description" content="Which ad made the sale? Tracking and attribution plus Campaign Enhancer, designed by the only designer.">
 <link rel="canonical" href="https://dhiabeldi.github.io/case-mintveo.html">
@@ -468,31 +487,31 @@
   <h2 class="cap stitle rv">Project 1 · <span class="mint">Tracking &amp; Attribution</span></h2>
   <p class="lead rv">The store's own orders are the truth. Every screen starts from them and puts the ad platforms' claims next to them. I redesigned the UI of every page, from onboarding to the activity log, and designed Attribution and Customer Journey end to end. Screens below are from the live demo store.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">Connected in three steps, with nothing hidden</h3><p class="fdesc">Connecting ad accounts is where trust is won or lost. The screen spots which platforms the store already uses and says plainly what Mintveo reads and what it never touches.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle" data-short="Connect">Connected in three steps, with nothing hidden</h3><p class="fdesc">Connecting ad accounts is where trust is won or lost. The screen spots which platforms the store already uses and says plainly what Mintveo reads and what it never touches.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-01-connect.webp" alt="Connect your ad platforms, step 1 of 3" loading="lazy"><span class="pin" style="--x:2.5%;--y:12%">1</span><span class="pin" style="--x:76.8%;--y:25%">2</span><span class="pin" style="--x:23.2%;--y:58%">3</span><span class="pin" style="--x:60.4%;--y:58%">4</span><span class="pin" style="--x:23.8%;--y:96%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Three steps</b>: ad platforms, all set, your numbers</span></li><li><i>2</i><span><b>Found on your store</b>, so the right ones come first</span></li><li><i>3</i><span><b>What Mintveo reads</b>: spend, clicks, campaign names</span></li><li><i>4</i><span><b>What it never does</b>: touch orders, message customers, see payments</span></li><li><i>5</i><span><b>One platform is enough</b> to continue</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Real sales next to what the platforms claim</h3><p class="fdesc">The overview opens on the store, not on the ads. Platform numbers stay visible, one line under the real total, and the first moves wait on the right.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle" data-short="Real vs claimed">Real sales next to what the platforms claim</h3><p class="fdesc">The overview opens on the store, not on the ads. Platform numbers stay visible, one line under the real total, and the first moves wait on the right.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Overview with store sales and Next Moves" loading="lazy"><span class="pin" style="--x:16.5%;--y:26%">1</span><span class="pin" style="--x:16.5%;--y:34%">2</span><span class="pin" style="--x:50.6%;--y:42%">3</span><span class="pin" style="--x:66%;--y:51%">4</span><span class="pin" style="--x:60%;--y:14%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Store sales</b> from real orders: 862,264 SAR</span></li><li><i>2</i><span><b>Ad platforms claim</b> 1,061,360, one line below</span></li><li><i>3</i><span><b>By source</b> or <b>sales vs claims</b>, one switch</span></li><li><i>4</i><span><b>2 fixes, 9 money moves</b>, ready to open</span></li><li><i>5</i><span><b>Tracked days only</b>, so earlier days never mix in</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">Every sale credited once</h3><p class="fdesc">Four platforms claim 165,100 SAR. The store traced 63,830 to ads. One table shows both, per platform, as a neutral ratio: not an accusation, a fact to act on.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle" data-short="Credited once">Every sale credited once</h3><p class="fdesc">Four platforms claim 165,100 SAR. The store traced 63,830 to ads. One table shows both, per platform, as a neutral ratio: not an accusation, a fact to act on.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-03-claims.webp" alt="Ad platform claims vs real sales table" loading="lazy"><span class="pin" style="--x:44%;--y:15%">1</span><span class="pin" style="--x:56%;--y:15%">2</span><span class="pin" style="--x:87%;--y:15%">3</span><span class="pin" style="--x:17.5%;--y:39%">4</span><span class="pin" style="--x:83%;--y:57%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Sales claimed</b> by each platform</span></li><li><i>2</i><span><b>Real sales</b> traced to real orders</span></li><li><i>3</i><span><b>2.5× the real</b>: the gap in plain words</span></li><li><i>4</i><span><b>Untracked campaigns</b> stay out of ROAS, and the screen says why</span></li><li><i>5</i><span><b>Role in the journey</b>: who starts sales, who closes them</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Every order, with the path that led to it</h3><p class="fdesc">I designed Customer Journey so an owner can open any order and see each touch before it, in time order. Where a step cannot be proven, the screen says so.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle" data-short="Order paths">Every order, with the path that led to it</h3><p class="fdesc">I designed Customer Journey so an owner can open any order and see each touch before it, in time order. Where a step cannot be proven, the screen says so.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-04-journey.webp" alt="Order detail with the path to the order" loading="lazy"><span class="pin" style="--x:36.8%;--y:24%">1</span><span class="pin" style="--x:36.8%;--y:33%">2</span><span class="pin" style="--x:15%;--y:42%">3</span><span class="pin" style="--x:67.8%;--y:16%">4</span><span class="pin" style="--x:15%;--y:88%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>The first click</b>: a Snapchat ad, 7 minutes before</span></li><li><i>2</i><span><b>This order</b>, with the basket</span></li><li><i>3</i><span><b>The customer</b>: new or repeat, city, device, browser</span></li><li><i>4</i><span><b>Show everything</b> or only ads</span></li><li><i>5</i><span><b>Nothing is guessed</b>: what was matched, and how</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle">A tracked link for every ad, post and creator</h3><p class="fdesc">Most sales had no trail because the links had none. Mintveo Links gives each ad, newsletter and creator its own link, then shows the orders each one brings.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle" data-short="Tracked links">A tracked link for every ad, post and creator</h3><p class="fdesc">Most sales had no trail because the links had none. Mintveo Links gives each ad, newsletter and creator its own link, then shows the orders each one brings.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-05-links.webp" alt="Mintveo Links with clicks, orders and sales per link" loading="lazy"><span class="pin" style="--x:36.6%;--y:21%">1</span><span class="pin" style="--x:76.5%;--y:21%">2</span><span class="pin" style="--x:17%;--y:33%">3</span><span class="pin" style="--x:41.6%;--y:44%">4</span><span class="pin" style="--x:91%;--y:58%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>People who clicked</b>, robots left out</span></li><li><i>2</i><span><b>Sales from links</b>: paid, organic, creators</span></li><li><i>3</i><span><b>Needs a look</b>: a link with no clicks in 4 days</span></li><li><i>4</i><span><b>Paid, organic, influencers</b>, one tab each</span></li><li><i>5</i><span><b>Working</b> or not, per link</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">06</span><div><h3 class="ftitle">Fix first, then move money</h3><p class="fdesc">A budget move on broken tracking moves money on a wrong number. Next Moves always lists the fixes first, and each card carries its reason and the steps to do it.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">06</span><div><h3 class="ftitle" data-short="Fix first">Fix first, then move money</h3><p class="fdesc">A budget move on broken tracking moves money on a wrong number. Next Moves always lists the fixes first, and each card carries its reason and the steps to do it.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-mintveo/tr-06-nextmoves.webp" alt="Next Moves with fixes and money moves" loading="lazy"><span class="pin" style="--x:17.8%;--y:22%">1</span><span class="pin" style="--x:18.4%;--y:37%">2</span><span class="pin" style="--x:29%;--y:50%">3</span><span class="pin" style="--x:45.4%;--y:39%">4</span><span class="pin" style="--x:86%;--y:80%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>2 fixes, 9 money moves</b>, counted up top</span></li><li><i>2</i><span><b>Fix first</b>, always on top</span></li><li><i>3</i><span><b>Money moves</b> after, with the amount</span></li><li><i>4</i><span><b>The why</b> in one paragraph, then how to do it</span></li><li><i>5</i><span><b>Open in Snapchat Ads Manager</b>: the next step is one click</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">07</span><div><h3 class="ftitle">Every screen in English and Arabic</h3><p class="fdesc">Arabic is my first language, so I check each mirrored page as a reader: the sidebar moves to the right, the chart reads right to left, numbers and product names keep their own direction.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
+    <div class="fhead rv"><span class="fno">07</span><div><h3 class="ftitle" data-short="EN + AR">Every screen in English and Arabic</h3><p class="fdesc">Arabic is my first language, so I check each mirrored page as a reader: the sidebar moves to the right, the chart reads right to left, numbers and product names keep their own direction.</p><span class="stat"><b class="live">Live</b> Tracking &amp; Attribution demo</span></div></div>
     <div class="stage rv">
       <div class="ltog2" id="ltog2" role="group" aria-label="Screen language"><i></i><button type="button" class="on" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button></div>
       <div class="screen lflip" id="lflip"><img src="assets/case-mintveo/tr-02-overview.webp" alt="Overview in English"><img class="top" src="assets/case-mintveo/tr-07-overview-ar.webp" alt="Overview in Arabic, right to left"></div>
@@ -509,15 +528,15 @@
   <h2 class="cap stitle rv">Project 2 · <span class="mint">Campaign Enhancer</span></h2>
   <p class="lead rv">The campaign side of Mintveo: live campaigns graded on the real number, with clear calls to keep, cut or scale while the budget is still running.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">08</span><div><h3 class="ftitle">Locked until it is true</h3><p class="fdesc">A model needs data before it can be trusted. Attribution opens at 100 tracked sales and 7 days, and the screen says exactly what is left.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="fhead rv"><span class="fno">08</span><div><h3 class="ftitle" data-short="Locked states">Locked until it is true</h3><p class="fdesc">A model needs data before it can be trusted. Attribution opens at 100 tracked sales and 7 days, and the screen says exactly what is left.</p><span class="stat">Working prototype · 10 versions</span></div></div>
     <div class="stage rv" data-pins><div class="screen crop" style="--ar:1600/500"><img src="assets/case-campaign-enhancer/ce-05-gate.webp" alt="Attribution gate with one condition left"><span class="pin" style="--x:23%;--y:38%">1</span><span class="pin" style="--x:42%;--y:37%">2</span><span class="pin" style="--x:76%;--y:54%">3</span><span class="pin" style="--x:76%;--y:74%">4</span><span class="pin" style="--x:87%;--y:70%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Counting live</b> from day one</span></li><li><i>2</i><span><b>One condition left: 3 more days</b>, not a vague "not yet"</span></li><li><i>3</i><span><b>Tracked sales</b> 264 of 100, met</span></li><li><i>4</i><span><b>Days of tracking</b> 4 of 7</span></li><li><i>5</i><span><b>Attribution</b> opens in 3 days</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">09</span><div><h3 class="ftitle">Neutral claims, never accusations</h3><p class="fdesc">Platforms can under-claim too, so over, under and match are three equal cases. Each figure is a pair: what Mintveo measured, and what the platform reports.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="fhead rv"><span class="fno">09</span><div><h3 class="ftitle" data-short="Neutral claims">Neutral claims, never accusations</h3><p class="fdesc">Platforms can under-claim too, so over, under and match are three equal cases. Each figure is a pair: what Mintveo measured, and what the platform reports.</p><span class="stat">Working prototype · 10 versions</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-campaign-enhancer/ce-08-adcard.webp" alt="Ad card with paired figures"><span class="pin" style="--x:43%;--y:41%">1</span><span class="pin" style="--x:59%;--y:47%">2</span><span class="pin" style="--x:42%;--y:64%">3</span><span class="pin" style="--x:39%;--y:89%">4</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Mintveo above</b>, the platform claim below</span></li><li><i>2</i><span><b>= or ≠</b>, never red</span></li><li><i>3</i><span><b>From real orders</b>: value, returns, average order</span></li><li><i>4</i><span><b>16 ads</b>, drag the card or use the arrow keys</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">10</span><div><h3 class="ftitle">One tap to act, with the reason on the card</h3><p class="fdesc">Fix the tracking first, then move money. A move is only safe when the evidence travels with it, so every card carries its data and asks to confirm.</p><span class="stat">Working prototype · 10 versions</span></div></div>
+    <div class="fhead rv"><span class="fno">10</span><div><h3 class="ftitle" data-short="One-tap actions">One tap to act, with the reason on the card</h3><p class="fdesc">Fix the tracking first, then move money. A move is only safe when the evidence travels with it, so every card carries its data and asks to confirm.</p><span class="stat">Working prototype · 10 versions</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-campaign-enhancer/ce-10-deck.webp" alt="Recommendation card deck"><span class="pin" style="--x:35%;--y:31%">1</span><span class="pin" style="--x:33%;--y:38%">2</span><span class="pin" style="--x:37%;--y:53%">3</span><span class="pin" style="--x:59%;--y:70%">4</span><span class="pin" style="--x:35%;--y:79%">5</span></div><ul class="legend" style="--n:4"><li><i>1</i><span><b>Money</b> or <b>Fix</b>, one tag</span></li><li><i>2</i><span><b>The move in one line</b>: trim TikTok 30%</span></li><li><i>3</i><span><b>What the data shows</b>, on the card</span></li><li><i>4</i><span><b>Dismiss or apply</b></span></li><li><i>5</i><span><b>Swipe</b>, 6 recommendations in a deck</span></li></ul></div>
   </div>
 </div></section>
@@ -610,7 +629,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <h2 class="cap stitle rv">Who did what</h2>
+  <h2 class="cap stitle rv">My role and the team</h2>
   <div class="who rv">
     <div class="me"><h3 class="xh4" data-was="h4">Me · only designer</h3><ul><li>Research and problem framing, with the PO</li><li>UI and flows, both projects</li><li>Brand and design system</li><li>mintveo.com, the marketing site</li><li>Campaign Enhancer working prototype</li></ul></div>
     <div><h4>The team</h4><ul><li>The PO: product input and priorities</li><li>One developer: the build</li></ul></div>
@@ -677,10 +696,10 @@
     feats[0].before(sw); sw.append(tabs, stack, nav);
     const btns = feats.map((f, i) => {
       const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
-      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const tt = f.querySelector('.ftitle'), t = (tt && (tt.dataset.short || tt.textContent)) || 'Feature';
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
       b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
-      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      b.title = tt ? tt.textContent.trim() : ''; b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
       tabs.append(b); stack.append(f); return b;
     });
     nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
@@ -706,6 +725,35 @@
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
     show(0);
   });
+})();
+</script>
+<script id="rana-pins-js">
+(() => {
+  const place = () => document.querySelectorAll('.stage[data-pins] .screen').forEach(sc => {
+    const pins = [...sc.querySelectorAll(':scope > .pin')]; if (!pins.length) return;
+    sc.querySelectorAll('.pdot,.pline').forEach(n => n.remove());
+    const W = sc.clientWidth, H = sc.clientHeight, G = 28, S = parseFloat(getComputedStyle(pins[0]).width) || 26;
+    pins.forEach(p => {
+      const x = parseFloat(p.style.getPropertyValue('--x')) / 100 * W, y = parseFloat(p.style.getPropertyValue('--y')) / 100 * H;
+      const d = { left: x, right: W - x, top: y, bottom: H - y };
+      const side = Object.keys(d).reduce((a, b) => d[a] <= d[b] ? a : b);
+      const dot = document.createElement('i'); dot.className = 'pdot'; dot.style.cssText = p.getAttribute('style'); sc.append(dot);
+      const ln = document.createElement('i'); ln.className = 'pline'; sc.append(ln);
+      p.classList.add('out');
+      if (side === 'left' || side === 'right') {
+        const px = side === 'left' ? -G - S / 2 : W + G - S / 2;
+        p.style.left = px + 'px'; p.style.top = (y - S / 2) + 'px';
+        const a = side === 'left' ? px + S : x, b = side === 'left' ? x : px;
+        ln.style.cssText = `left:${a}px;top:${y - .5}px;width:${Math.max(0, b - a)}px;height:1px`;
+      } else {
+        const py = side === 'top' ? -G - S / 2 : H + G - S / 2;
+        p.style.left = (x - S / 2) + 'px'; p.style.top = py + 'px';
+        const a = side === 'top' ? py + S : y, b = side === 'top' ? y : py;
+        ln.style.cssText = `left:${x - .5}px;top:${a}px;height:${Math.max(0, b - a)}px;width:1px`;
+      }
+    });
+  });
+  addEventListener('load', place); addEventListener('resize', () => requestAnimationFrame(place)); place();
 })();
 </script>
 </body>

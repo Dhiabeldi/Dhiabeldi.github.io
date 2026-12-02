@@ -428,6 +428,25 @@
   .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
   .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
 </style>
+<style id="rana-pins">
+  /* numbered markers sit outside the screenshot, a thin line points to the spot (Rana, note 3) */
+  .stage[data-pins]{padding:clamp(34px,3.4vw,48px)!important}
+  .stage[data-pins] .screen{overflow:visible!important}
+  .stage[data-pins] .screen>img{border-radius:10px}
+  .stage[data-pins] .duo{overflow:visible}
+  .pin.out{left:auto;top:auto;margin:0;transform:none!important;opacity:1!important;z-index:4}
+  .pdot{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.35);z-index:3;pointer-events:none}
+  .pline{position:absolute;background:#3ddc97;z-index:3;pointer-events:none;opacity:.9}
+</style>
+<style id="rana-tabs">.ftab{max-width:none!important}.ftab span{overflow:visible!important;text-overflow:clip!important}</style>
+<style id="rana-hover">
+  a .ic,button .ic{transition:transform .2s ease}
+  a:hover>.ic,button:hover>.ic,a:hover>svg.ic,a:focus-visible>.ic{transform:translateX(3px)}
+  .pcase,.pjfoot a,.fnext{text-decoration:none;background-image:linear-gradient(#3ddc97,#3ddc97);background-size:0 1.5px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s ease,color .2s}
+  .pcase:hover,.pjfoot a:hover,.fnext:hover{background-size:100% 1.5px;color:#3ddc97!important}
+  .dock a:not(.cv):not(.here){border-radius:99px;transition:background .2s,color .2s}
+  .dock a:not(.cv):not(.here):not(.name):hover{background:rgba(255,255,255,.08)}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
 <meta name="description" content="A visitor pass that knows its time. Two apps for iOS and Android, designed from zero.">
 <link rel="canonical" href="https://dhiabeldi.github.io/case-zentry.html">
@@ -503,15 +522,15 @@
   <h2 class="cap stitle rv">App 1 · <span class="mint">the visitor's pass</span></h2>
   <p class="lead rv">ZUMZentry, for visitors and hosts. Designed like a consumer app: two big choices, then the pass.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">A pass that knows its time</h3><p class="fdesc">An all-day pass is a key. Each pass works around its meeting, with a grace window for early and late arrivals, and it says so in one sentence, so nobody learns the rule at the scanner.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle" data-short="Timed pass">A pass that knows its time</h3><p class="fdesc">An all-day pass is a key. Each pass works around its meeting, with a grace window for early and late arrivals, and it says so in one sentence, so nobody learns the rule at the scanner.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-app-04-home.webp" alt="Visitor home with the upcoming meeting" loading="lazy"><span class="pin" style="--x:4%;--y:51%">1</span><span class="pin" style="--x:4%;--y:58.5%">2</span><span class="pin" style="--x:95%;--y:72%">3</span></div><div class="screen phone"><img src="assets/case-zentry/zn-app-03-access-pass.webp" alt="Access pass with QR code" loading="lazy"><span class="pin" style="--x:14%;--y:72%">4</span><span class="pin" style="--x:4%;--y:93%">5</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Active</b>, the pass is live now</span></li><li><i>2</i><span><b>"Valid between 09:45 and 10:15"</b>: the rule, on the card</span></li><li><i>3</i><span><b>Expired</b> once the window closes</span></li><li><i>4</i><span><b>One QR</b>, full screen, ready for the scanner</span></li><li><i>5</i><span><b>Keep it safe</b>: saved, never shared</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Invitations go both ways</h3><p class="fdesc">Hosts invite, and visitors can request a visit too. A request stays a request until a host accepts, declines or reschedules it, and every state is said in plain words.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle" data-short="Two-way invites">Invitations go both ways</h3><p class="fdesc">Hosts invite, and visitors can request a visit too. A request stays a request until a host accepts, declines or reschedules it, and every state is said in plain words.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-app-07-meeting-list.webp" alt="Meeting timeline with states" loading="lazy"><span class="pin" style="--x:60%;--y:23%">1</span><span class="pin" style="--x:56%;--y:50%">2</span><span class="pin" style="--x:72%;--y:66%">3</span><span class="pin" style="--x:71%;--y:88%">4</span></div><div class="screen phone"><img src="assets/case-zentry/zn-app-08-meeting-info.webp" alt="Meeting details with accept and decline" loading="lazy"><span class="pin" style="--x:4%;--y:88%">5</span><span class="pin" style="--x:4%;--y:96%">6</span><span class="pin" style="--x:96%;--y:96%">7</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Your timeline</b>, day by day</span></li><li><i>2</i><span><b>Waiting validation</b>: a request, not a pass yet</span></li><li><i>3</i><span><b>Active</b>: accepted, the pass works</span></li><li><i>4</i><span><b>Declined</b>, said plainly</span></li><li><i>5</i><span><b>Reschedule</b> instead of a phone call</span></li><li><i>6</i><span><b>Accept</b> or <b>decline</b>, the host decides</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">Scheduled in three steps, with a backup host</h3><p class="fdesc">Hosts get sick or stuck in traffic. Every visit carries a host and a secondary host, so a visitor never waits with nobody responsible, and the extra field stays inside a three-step flow counted on screen.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle" data-short="Scheduling">Scheduled in three steps, with a backup host</h3><p class="fdesc">Hosts get sick or stuck in traffic. Every visit carries a host and a secondary host, so a visitor never waits with nobody responsible, and the extra field stays inside a three-step flow counted on screen.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-app-05-search-recipient.webp" alt="Find the recipient, step 1" loading="lazy"><span class="pin" style="--x:11%;--y:17%">1</span><span class="pin" style="--x:90%;--y:27%">2</span></div><div class="screen phone"><img src="assets/case-zentry/zn-app-06-meeting-creation.webp" alt="Schedule the meeting, step 3" loading="lazy"><span class="pin" style="--x:92%;--y:13%">3</span><span class="pin" style="--x:88%;--y:26%">4</span><span class="pin" style="--x:20%;--y:36.5%">5</span><span class="pin" style="--x:8%;--y:76%">6</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Step 1 of 3</b>, always visible</span></li><li><i>2</i><span><b>Find the host</b> by email</span></li><li><i>3</i><span><b>Three steps</b>, counted on screen</span></li><li><i>4</i><span><b>The host</b>, filled in</span></li><li><i>5</i><span><b>The office</b> and room</span></li><li><i>6</i><span><b>Confirm and proceed</b>: one button, one way on</span></li></ul></div>
   </div>
 </div></section>
@@ -520,15 +539,15 @@
   <h2 class="cap stitle rv">App 2 · <span class="mint">the building's record</span></h2>
   <p class="lead rv">ZentryStaff, for the people at the door. The admin depth lives here, in a second app with the same shell, so the visitor side stays light.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Scan, the other half of the pass</h3><p class="fdesc">Staff sign in once, with biometrics if they want, and the scanner is one tap from home. Visitors never need an account.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle" data-short="Scan">Scan, the other half of the pass</h3><p class="fdesc">Staff sign in once, with biometrics if they want, and the scanner is one tap from home. Visitors never need an account.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-stf-02-login.webp" alt="Staff login with biometrics" loading="lazy"><span class="pin" style="--x:14%;--y:23%">1</span><span class="pin" style="--x:75%;--y:88%">2</span></div><div class="screen phone"><img src="assets/case-zentry/zn-stf-03-qr-scan.webp" alt="Scan and decode the QR pass" loading="lazy"><span class="pin" style="--x:90%;--y:44%">3</span><span class="pin" style="--x:50%;--y:74%">4</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Every meeting, one click</b>: the promise of the app</span></li><li><i>2</i><span><b>Biometrics</b>, no password at the desk</span></li><li><i>3</i><span><b>The pass</b>, read in the frame</span></li><li><i>4</i><span><b>Scan with camera</b>: one button</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle">The record, as a working list</h3><p class="fdesc">The record the manager needs is the same list staff already use every day: my meetings, invitations and the rest, each with its state and its people.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">05</span><div><h3 class="ftitle" data-short="Visit record">The record, as a working list</h3><p class="fdesc">The record the manager needs is the same list staff already use every day: my meetings, invitations and the rest, each with its state and its people.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-stf-05-meeting-list.webp" alt="Staff meeting list" loading="lazy"><span class="pin" style="--x:50%;--y:21.5%">1</span><span class="pin" style="--x:70%;--y:55%">2</span><span class="pin" style="--x:70%;--y:71%">3</span></div><div class="screen phone"><img src="assets/case-zentry/zn-stf-06-meeting-info.webp" alt="Meeting details for staff" loading="lazy"><span class="pin" style="--x:88%;--y:52%">4</span><span class="pin" style="--x:88%;--y:79%">5</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>My meetings, invitations, others</b>: three tabs</span></li><li><i>2</i><span><b>Invited</b>, waiting on an answer</span></li><li><i>3</i><span><b>Active</b>, inside the window</span></li><li><i>4</i><span><b>Organizer, visitor, office</b>: who and where</span></li><li><i>5</i><span><b>Reschedule, accept, decline</b> from the record</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">06</span><div><h3 class="ftitle">Multi-office from the first screen</h3><p class="fdesc">One company, several buildings in several countries. Offices and employees are part of the staff profile, not a later admin page.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
+    <div class="fhead rv"><span class="fno">06</span><div><h3 class="ftitle" data-short="Multi-office">Multi-office from the first screen</h3><p class="fdesc">One company, several buildings in several countries. Offices and employees are part of the staff profile, not a later admin page.</p><span class="stat"><b class="test">In testing</b> App Store · Google Play</span></div></div>
     <div class="stage rv" data-pins><div class="phones"><div class="screen phone"><img src="assets/case-zentry/zn-stf-07-profile.webp" alt="Staff profile" loading="lazy"><span class="pin" style="--x:60%;--y:47%">1</span><span class="pin" style="--x:60%;--y:56%">2</span></div><div class="screen phone"><img src="assets/case-zentry/zn-stf-08-offices.webp" alt="List of offices" loading="lazy"><span class="pin" style="--x:78%;--y:23%">3</span><span class="pin" style="--x:58%;--y:34%">4</span><span class="pin" style="--x:72%;--y:40.5%">5</span></div></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>My offices</b>, from the profile</span></li><li><i>2</i><span><b>My employees</b>, next to it</span></li><li><i>3</i><span><b>Add an office</b>, top right</span></li><li><i>4</i><span><b>Every office</b>: city and country</span></li><li><i>5</i><span><b>Edit or remove</b>, on the row</span></li></ul></div>
   </div>
 </div></section>
@@ -580,7 +599,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <h2 class="cap stitle rv">Who did what</h2>
+  <h2 class="cap stitle rv">My role and the team</h2>
   <div class="who rv">
     <div class="me"><h3 class="xh4" data-was="h4">Me · only designer</h3><ul><li>Research and problem framing</li><li>Every screen and flow, both apps</li><li>Brand and design system</li></ul></div>
     <div><h4>The team</h4><ul><li>The PO: priorities, with me</li><li>The developers: the build and the store releases</li></ul></div>
@@ -635,10 +654,10 @@
     feats[0].before(sw); sw.append(tabs, stack, nav);
     const btns = feats.map((f, i) => {
       const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
-      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const tt = f.querySelector('.ftitle'), t = (tt && (tt.dataset.short || tt.textContent)) || 'Feature';
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
       b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
-      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      b.title = tt ? tt.textContent.trim() : ''; b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
       tabs.append(b); stack.append(f); return b;
     });
     nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
@@ -664,6 +683,35 @@
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
     show(0);
   });
+})();
+</script>
+<script id="rana-pins-js">
+(() => {
+  const place = () => document.querySelectorAll('.stage[data-pins] .screen').forEach(sc => {
+    const pins = [...sc.querySelectorAll(':scope > .pin')]; if (!pins.length) return;
+    sc.querySelectorAll('.pdot,.pline').forEach(n => n.remove());
+    const W = sc.clientWidth, H = sc.clientHeight, G = 28, S = parseFloat(getComputedStyle(pins[0]).width) || 26;
+    pins.forEach(p => {
+      const x = parseFloat(p.style.getPropertyValue('--x')) / 100 * W, y = parseFloat(p.style.getPropertyValue('--y')) / 100 * H;
+      const d = { left: x, right: W - x, top: y, bottom: H - y };
+      const side = Object.keys(d).reduce((a, b) => d[a] <= d[b] ? a : b);
+      const dot = document.createElement('i'); dot.className = 'pdot'; dot.style.cssText = p.getAttribute('style'); sc.append(dot);
+      const ln = document.createElement('i'); ln.className = 'pline'; sc.append(ln);
+      p.classList.add('out');
+      if (side === 'left' || side === 'right') {
+        const px = side === 'left' ? -G - S / 2 : W + G - S / 2;
+        p.style.left = px + 'px'; p.style.top = (y - S / 2) + 'px';
+        const a = side === 'left' ? px + S : x, b = side === 'left' ? x : px;
+        ln.style.cssText = `left:${a}px;top:${y - .5}px;width:${Math.max(0, b - a)}px;height:1px`;
+      } else {
+        const py = side === 'top' ? -G - S / 2 : H + G - S / 2;
+        p.style.left = (x - S / 2) + 'px'; p.style.top = py + 'px';
+        const a = side === 'top' ? py + S : y, b = side === 'top' ? y : py;
+        ln.style.cssText = `left:${x - .5}px;top:${a}px;height:${Math.max(0, b - a)}px;width:1px`;
+      }
+    });
+  });
+  addEventListener('load', place); addEventListener('resize', () => requestAnimationFrame(place)); place();
 })();
 </script>
 </body>

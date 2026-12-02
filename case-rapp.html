@@ -449,6 +449,25 @@
   .abk,.pjk,.ctk{font:500 12px/1.4 ui-monospace,Consolas,monospace!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important}
   .abk b,.pjk b,.ctk b{color:var(--ink);font-weight:600}
 </style>
+<style id="rana-pins">
+  /* numbered markers sit outside the screenshot, a thin line points to the spot (Rana, note 3) */
+  .stage[data-pins]{padding:clamp(34px,3.4vw,48px)!important}
+  .stage[data-pins] .screen{overflow:visible!important}
+  .stage[data-pins] .screen>img{border-radius:10px}
+  .stage[data-pins] .duo{overflow:visible}
+  .pin.out{left:auto;top:auto;margin:0;transform:none!important;opacity:1!important;z-index:4}
+  .pdot{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 3px rgba(61,220,151,.35);z-index:3;pointer-events:none}
+  .pline{position:absolute;background:#3ddc97;z-index:3;pointer-events:none;opacity:.9}
+</style>
+<style id="rana-tabs">.ftab{max-width:none!important}.ftab span{overflow:visible!important;text-overflow:clip!important}</style>
+<style id="rana-hover">
+  a .ic,button .ic{transition:transform .2s ease}
+  a:hover>.ic,button:hover>.ic,a:hover>svg.ic,a:focus-visible>.ic{transform:translateX(3px)}
+  .pcase,.pjfoot a,.fnext{text-decoration:none;background-image:linear-gradient(#3ddc97,#3ddc97);background-size:0 1.5px;background-position:0 100%;background-repeat:no-repeat;transition:background-size .25s ease,color .2s}
+  .pcase:hover,.pjfoot a:hover,.fnext:hover{background-size:100% 1.5px;color:#3ddc97!important}
+  .dock a:not(.cv):not(.here){border-radius:99px;transition:background .2s,color .2s}
+  .dock a:not(.cv):not(.here):not(.name):hover{background:rgba(255,255,255,.08)}
+</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%238b5cf6%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Helvetica%2CArial%2Csans-serif%27%20font-size%3D%2742%27%20font-weight%3D%27700%27%20text-anchor%3D%27middle%27%20fill%3D%27%2314082b%27%3ED%3C%2Ftext%3E%3C%2Fsvg%3E">
 <meta name="description" content="A logo redraw and a design system for dealership service teams, light and dark, delivered as coded tokens.">
 <link rel="canonical" href="https://dhiabeldi.github.io/case-rapp.html">
@@ -536,19 +555,19 @@
   <h2 class="cap stitle rv">Components <span class="mint">that do real work</span></h2>
   <p class="lead rv">The parts of the system that carry the product. Each one shows every state, in light and dark.</p>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle">Every used car, on one board</h3><p class="fdesc">Reconditioning is where money waits: every day a car is not on the lot costs the dealer. One list shows each car in its five steps, how long it has been stuck against the goal, the blocker in words, and one button to move it on.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="fhead rv"><span class="fno">01</span><div><h3 class="ftitle" data-short="Car board">Every used car, on one board</h3><p class="fdesc">Reconditioning is where money waits: every day a car is not on the lot costs the dealer. One list shows each car in its five steps, how long it has been stuck against the goal, the blocker in words, and one button to move it on.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-05-recon-board.webp" alt="Recon board with seven cars in five steps" loading="lazy"><span class="pin" style="--x:3.5%;--y:17%">1</span><span class="pin" style="--x:25%;--y:40%">2</span><span class="pin" style="--x:60%;--y:41.5%">3</span><span class="pin" style="--x:18%;--y:44.5%">4</span><span class="pin" style="--x:82%;--y:41.6%">5</span><span class="pin" style="--x:85%;--y:91%">6</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Time to frontline</b>: the number the dealer watches</span></li><li><i>2</i><span><b>Five steps</b>, the late one in red</span></li><li><i>3</i><span><b>Days in the step</b> against the goal</span></li><li><i>4</i><span><b>The blocker, in words</b>: waiting for parts</span></li><li><i>5</i><span><b>Next: Detail</b>, one click, with Undo</span></li><li><i>6</i><span><b>Frontline-ready</b>, the only green on the board</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle">Who has time, at a glance</h3><p class="fdesc">Unassigned jobs come first, oldest due on top. Each technician gets a column with hours booked against hours available. Drag a job onto someone and both columns recalculate.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="fhead rv"><span class="fno">02</span><div><h3 class="ftitle" data-short="Team time">Who has time, at a glance</h3><p class="fdesc">Unassigned jobs come first, oldest due on top. Each technician gets a column with hours booked against hours available. Drag a job onto someone and both columns recalculate.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-06-technician-workload.webp" alt="Technician workload columns" loading="lazy"><span class="pin" style="--x:12%;--y:7%">1</span><span class="pin" style="--x:38%;--y:12%">2</span><span class="pin" style="--x:57%;--y:12%">3</span><span class="pin" style="--x:15%;--y:46%">4</span><span class="pin" style="--x:88%;--y:27%">5</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Unassigned</b>, oldest due first</span></li><li><i>2</i><span><b>6.5 of 8 h</b>, 1.5 h free</span></li><li><i>3</i><span><b>1.5 h over</b>, said in red</span></li><li><i>4</i><span><b>Due 15:00</b>, red when it is close</span></li><li><i>5</i><span><b>No jobs yet. Drop one here.</b> The empty state is an instruction</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle">A form that says what is missing</h3><p class="fdesc">Opening a repair order is the first thing a service advisor does with a customer at the desk. The form names what is left, in plain words, and keeps the keyboard in charge.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="fhead rv"><span class="fno">03</span><div><h3 class="ftitle" data-short="Smart form">A form that says what is missing</h3><p class="fdesc">Opening a repair order is the first thing a service advisor does with a customer at the desk. The form names what is left, in plain words, and keeps the keyboard in charge.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
     <div class="stage rv" data-pins><div class="screen tallscreen"><img src="assets/case-rapp/rapp-08-form-layout.webp" alt="New repair order form with errors" loading="lazy"><span class="pin" style="--x:59%;--y:4.7%">1</span><span class="pin" style="--x:79%;--y:14%">2</span><span class="pin" style="--x:52%;--y:32%">3</span><span class="pin" style="--x:70%;--y:26.7%">4</span><span class="pin" style="--x:80%;--y:47%">5</span><span class="pin" style="--x:50%;--y:87%">6</span><span class="pin" style="--x:70%;--y:95.6%">7</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>Fix 2 fields</b>, each one a link</span></li><li><i>2</i><span><b>1 of 2 required</b>, per section</span></li><li><i>3</i><span><b>The error says what to do</b>, not what went wrong</span></li><li><i>4</i><span><b>Optional</b> is the label, not required</span></li><li><i>5</i><span><b>16 / 17</b>: a VIN has 17 characters</span></li><li><i>6</i><span><b>Two big choices</b> instead of a dropdown</span></li><li><i>7</i><span><b>Ctrl + Enter</b> to create</span></li></ul></div>
   </div>
   <div class="feat">
-    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle">Notifications that say something</h3><p class="fdesc">Early versions had a coloured icon on every notification. They looked designed and said nothing. Now an icon appears only when something needs action, and related updates fold into one line.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
+    <div class="fhead rv"><span class="fno">04</span><div><h3 class="ftitle" data-short="Notifications">Notifications that say something</h3><p class="fdesc">Early versions had a coloured icon on every notification. They looked designed and said nothing. Now an icon appears only when something needs action, and related updates fold into one line.</p><span class="stat"><b class="live">Delivered</b> To the client's developers</span></div></div>
     <div class="stage rv" data-pins><div class="screen"><img src="assets/case-rapp/rapp-07-notification-panel.webp" alt="Notification panel and empty state" loading="lazy"><span class="pin" style="--x:20.5%;--y:23.7%">1</span><span class="pin" style="--x:22.5%;--y:41.5%">2</span><span class="pin" style="--x:30%;--y:47.5%">3</span><span class="pin" style="--x:57%;--y:28.5%">4</span><span class="pin" style="--x:31%;--y:75%">5</span></div><ul class="legend" style="--n:3"><li><i>1</i><span><b>For me</b>, with a count</span></li><li><i>2</i><span><b>1 more update on RO 48213</b>, folded</span></li><li><i>3</i><span><b>30 min past its promised time</b>: the only clock icon</span></li><li><i>4</i><span><b>You are all caught up</b>, and what we will tell you</span></li><li><i>5</i><span><b>Declined</b>, the only red</span></li></ul></div>
   </div>
 </div></section>
@@ -631,7 +650,7 @@
 </div></section>
 
 <section><div class="wrap">
-  <h2 class="cap stitle rv">Who did what</h2>
+  <h2 class="cap stitle rv">My role and the team</h2>
   <div class="who rv">
     <div class="me"><h3 class="xh4" data-was="h4">Me · only designer</h3><ul><li>Research</li><li>Logo directions and the redraw</li><li>Brand rules</li><li>Design system, documentation and coded tokens</li></ul></div>
     <div><h4>The client</h4><ul><li>The choice at every step, and feedback</li><li>Their developers: the product build</li></ul></div>
@@ -707,10 +726,10 @@
     feats[0].before(sw); sw.append(tabs, stack, nav);
     const btns = feats.map((f, i) => {
       const no = (f.querySelector('.fno') || {}).textContent || String(i + 1).padStart(2, '0');
-      const t = (f.querySelector('.ftitle') || {}).textContent || 'Feature';
+      const tt = f.querySelector('.ftitle'), t = (tt && (tt.dataset.short || tt.textContent)) || 'Feature';
       const b = document.createElement('button'); b.type = 'button'; b.className = 'ftab'; b.setAttribute('role', 'tab');
       b.id = 'ft' + gi + '-' + i; f.id = f.id || 'fp' + gi + '-' + i; f.setAttribute('role', 'tabpanel'); f.setAttribute('aria-labelledby', b.id); b.setAttribute('aria-controls', f.id);
-      b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
+      b.title = tt ? tt.textContent.trim() : ''; b.innerHTML = '<b>' + no.trim() + '</b><span>' + t.trim() + '</span><i></i>';
       tabs.append(b); stack.append(f); return b;
     });
     nav.innerHTML = '<span class="fcount"></span><button type="button" class="fnext">Next feature ' + ARR + '</button>';
@@ -736,6 +755,35 @@
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && auto) show(cur); else { clearTimeout(timer); btns[cur] && btns[cur].classList.remove('run'); } }, { threshold: 0.35 }).observe(stack);
     show(0);
   });
+})();
+</script>
+<script id="rana-pins-js">
+(() => {
+  const place = () => document.querySelectorAll('.stage[data-pins] .screen').forEach(sc => {
+    const pins = [...sc.querySelectorAll(':scope > .pin')]; if (!pins.length) return;
+    sc.querySelectorAll('.pdot,.pline').forEach(n => n.remove());
+    const W = sc.clientWidth, H = sc.clientHeight, G = 28, S = parseFloat(getComputedStyle(pins[0]).width) || 26;
+    pins.forEach(p => {
+      const x = parseFloat(p.style.getPropertyValue('--x')) / 100 * W, y = parseFloat(p.style.getPropertyValue('--y')) / 100 * H;
+      const d = { left: x, right: W - x, top: y, bottom: H - y };
+      const side = Object.keys(d).reduce((a, b) => d[a] <= d[b] ? a : b);
+      const dot = document.createElement('i'); dot.className = 'pdot'; dot.style.cssText = p.getAttribute('style'); sc.append(dot);
+      const ln = document.createElement('i'); ln.className = 'pline'; sc.append(ln);
+      p.classList.add('out');
+      if (side === 'left' || side === 'right') {
+        const px = side === 'left' ? -G - S / 2 : W + G - S / 2;
+        p.style.left = px + 'px'; p.style.top = (y - S / 2) + 'px';
+        const a = side === 'left' ? px + S : x, b = side === 'left' ? x : px;
+        ln.style.cssText = `left:${a}px;top:${y - .5}px;width:${Math.max(0, b - a)}px;height:1px`;
+      } else {
+        const py = side === 'top' ? -G - S / 2 : H + G - S / 2;
+        p.style.left = (x - S / 2) + 'px'; p.style.top = py + 'px';
+        const a = side === 'top' ? py + S : y, b = side === 'top' ? y : py;
+        ln.style.cssText = `left:${x - .5}px;top:${a}px;height:${Math.max(0, b - a)}px;width:1px`;
+      }
+    });
+  });
+  addEventListener('load', place); addEventListener('resize', () => requestAnimationFrame(place)); place();
 })();
 </script>
 </body>
