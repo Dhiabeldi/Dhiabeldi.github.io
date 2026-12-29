@@ -486,6 +486,24 @@
 <meta name="twitter:image" content="https://dhiabeldi.github.io/assets/og-card.png?v=3">
 <meta name="theme-color" content="#0c0c0c">
 <script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ywg9bs8ksl");clarity("set","site","github");</script>
+<style id="first-screen">
+/* Problem / What I did / Result beside the title, project facts in one strip below (29 Dec 2026) */
+.hero .hgrid{margin-bottom:38px}
+.hero .hgrid .lead{margin-top:22px;max-width:38ch}
+.par{margin:0;border-top:1px solid rgba(255,255,255,.22)}
+.par>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.par dt{font:600 14px/1.55 "Inter Tight",sans-serif;color:var(--muted);padding-top:2px}
+.par dd{margin:0;font-size:18px;line-height:1.45;color:rgba(242,242,240,.86)}
+.par dd b{color:var(--ink);font-weight:600}
+.par .par-r dt{color:#3ddc97;padding-top:11px}
+.par .par-r strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,3.6vw,54px);line-height:1;color:#3ddc97;margin-bottom:8px}
+.hero .over{grid-template-columns:repeat(6,auto);justify-content:space-between;column-gap:24px;border-top:0;margin:0 0 5vh}
+.hero .over div,.hero .over div:nth-child(odd){padding:0;border:0;max-width:200px}
+.hero .over b{font-size:15px;line-height:1.35;display:block}
+@media(max-width:1100px){.hero .over{grid-template-columns:repeat(3,1fr);row-gap:20px;justify-content:stretch}}
+@media(max-width:820px){.hero .hgrid{gap:24px;margin-bottom:30px}.hero .hgrid .lead{margin-top:16px;max-width:none}}
+@media(max-width:560px){.par>div{grid-template-columns:1fr;gap:3px;padding:13px 0}.par dt,.par .par-r dt{padding-top:0}.par dd{font-size:16.5px}.par .par-r strong{font-size:40px;margin:3px 0 6px}.hero .over{grid-template-columns:1fr 1fr;column-gap:18px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -500,20 +518,22 @@
 <header class="hero"><div class="wrap">
   <div class="meta rv"><b>RAPP Frontline</b> · freelance · dealership service platform · case 4 of 4</div>
   <div class="hgrid">
-    <h1 class="cap htitle rv">One system,<br><span class="mint">every bay.</span></h1>
-    <div class="rv">
-      <p class="lead">RAPP Frontline helps car dealerships run their service lane. They had a wordmark and nothing else. In 3 weeks I redrew the logo and built <b>a design system their developers can ship from directly</b>, on a desktop, a workshop tablet and a phone.</p>
-      <div class="over" style="margin-top:22px">
+    <div class="rv"><h1 class="cap htitle">One system,<br><span class="mint">every bay.</span></h1>
+      <p class="lead">Software that helps car dealerships run their service lane.</p></div>
+    <dl class="par rv">
+      <div><dt>Problem</dt><dd>They had a wordmark and nothing else: no colour, type or spacing rules for developers to build from.</dd></div>
+      <div><dt>What I did</dt><dd>Redrew the logo and built <b>a design system developers can ship from directly</b>, for desktop, workshop tablet and phone.</dd></div>
+      <div class="par-r"><dt>Result</dt><dd><strong>52</strong>components in 3 weeks, delivered to the client's developers with the tokens in code.</dd></div>
+    </dl>
+  </div>
+  <div class="over rv">
         <div><small>My role</small><b>Product designer, freelance, alone</b></div>
         <div><small>Timeline</small><b>October 2026 · 3 weeks</b></div>
         <div><small>Client</small><b>Decided at every step</b></div>
         <div><small>Platforms</small><b>Desktop, workshop tablet, phone</b></div>
         <div><small>Delivered as</small><b>HTML docs + coded tokens</b></div>
         <div><small>Scope</small><b>Logo, brand rules, DS</b></div>
-      </div>
-    </div>
   </div>
-  <div class="kpis rv"><div><b>3</b><span>weeks, logo to design system</span></div><div><b>52</b><span>components: 15 + 20 + 17</span></div><div><b>59</b><span>contrast pairs checked</span></div><div><b>Code</b><span>tokens.css, not a picture</span></div></div>
   <div class="rhero rv">
     <div class="rlogo2"><img src="assets/hero-proof/rapp-logo-white.png" alt="RAPP Frontline logo"></div>
     <div class="screen"><img src="assets/case-rapp/rapp-04-colour-roles-light-dark.webp" alt="The same repair order card, menu and status chips in light and dark mode"></div>
